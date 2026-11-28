@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-11-29",
+  "time": "00:20",
+  "summary_md": "### WLFI暴落の余波とBTC弱気\n- WLFIが一時60%安、USD1もデペッグ（一時0.94 USDT）。「usd1建のbtcわろた」などのネタも出た\n- Justin Sunの、WLFIを「循環融資・インサイダー売却・資産凍結」と非難する投稿が共有された（https://fixvx.com/justinsuntron/status/2126577582841954410/ja ）\n- 21:43、BinanceがWLFIの無期限先物ポジションを自動クローズした件（https://x.com/worldlibertyfi/status/2126656770705699066 ）\n- Jadoodooの「WLFIで資金の87%が消えた」報告（https://x.com/jadoodoo/status/2126637623976574980 ）に「全力だったのか」と反応が集まった\n- BTCは「200MA割れでトレンドは下」「横作ってまた下」との見方。0時には「WLFI、ここから下ヒゲ回収しないか？」の声\n（サンプル太郎、Do Kwontum Breakthrough、DEG）\n\n### Binance緊急基金（SAFU）7,500BTC移動とADL論\n- Kalshi：Binanceが緊急基金から7,500BTC（約4.47億ドル）を移動（https://x.com/kalshi/status/2126637054574604347 ）\n- 「規制要件でUSDC比率を上げるため。5億USDCをSAFUに入れて、目標は10億」との解説があった\n- BlockBeatsのADL解説（https://x.com/BlockBeatsAsia/status/2126617105047109678 ）。「OI $165Mなので被害は大きくない」という見方\n- 「嘘板・嘘流動性」「インチキナンス」とBinanceを疑う声。CZ恩赦との絡みを勘ぐる意見も\n（Albert、サンプル太郎、だって人間だもの）\n\n### 規制・米政府閉鎖・トランプ関連資産\n- クラリティ法案は止まったが「変な規制が入らずむしろ良かった」。「ジーニアス法は通ったのに」とも\n- 「DATやBTC担保ローン勢が一度飛ばないとトレンド転換しない」という意見\n- 米政府閉鎖で「月曜は日経も道連れ」との予想。SBIの障害でレバレッジETFを売り抜けられなかった嘆き\n- Trump Mediaの2025年5月の10億ドル転換社債（https://x.com/solidintel_x/status/2126671179637305678 ）。TRXやCROもまとめて売るべきかという話\n（だって人間だもの、Cryptron、Yajusenpai.hl）\n\n### 雑談・その他\n- ネクドロ（エアドロ）期待ネタ（https://x.com/BtcSleep/status/2126585716897714185 ）。「非公式チェッカー盛りすぎ」\n- 「10ドルを10万ドルにするチャンスを逃した」スクショいじり（https://x.com/8128z/status/2126578355478884645 ）\n- 「一度も取引しなかった人がトレード大会に勝った」（https://x.com/Crypto_Zh0u/status/2126605099535585311 ）、Aster関連の投稿\n- ハイリキ（Hyperliquid）にライトモードが追加された。Manic社のFlash Optionsアルファテストへのお礼投稿もあった\n（Yajusenpai.hl、kakipi、まーちゃん）\n\n---\n*対象：11/28 16:24:59より後〜11/29 0:16。人間109件（11/28分108・11/29分1）。DOMのメッセージをスクロールしながら1件ずつ数えた（Discord検索は使っていない）。CB Terminalまとめ（ボット）2件は除外。スレッドはなし。*",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 109
+ },
+ {
   "source": "deg-ai",
   "date": "2026-11-29",
   "time": "00:10",

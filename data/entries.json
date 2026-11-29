@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-11-30",
+  "time": "00:10",
+  "summary_md": "### GoogleアカウントBAN騒動（Antigravity利用）\n- Antigravity使用者のGoogleアカウントがBANされたという報告が共有された。「メインのアカウントで使うのは危ない」「アカウントを分散している」という声が出た\n- Googleの担当者は以前「AntigravityのBANはGoogleアカウントに影響しない」と言っていたので、嘘だったのかという指摘。「AGがGeminiに、GeminiがGoogleアカウントに影響する」というオチと「Googleを信じるな」で締め\n- リンク: https://x.com/adwd118/status/2126870766516064466 ／ https://x.com/itsnoahd/status/2126815531189596363 ／ https://x.com/_mohansolo/status/2122421560212611393\n（ハムスター将軍、TheCat小屋ずん前小屋ずん、juiCYMod）\n\n### DSH（DeepSeek Harness）で秘密鍵が漏れたという主張\n- .envに置いた秘密鍵がツール出力に含まれてアップロードされたという投稿について。「悪意のあるルーターに抜かれただけでは」「変なAPIを使っていたのでは」と懐疑的な見方が出た\n- リンク: https://vxtwitter.com/0xaa_science/status/2126966729406607698\n（だって人間だもの、namazu@打倒！井村ファンド）\n\n### YouTube長尺で100万再生、収益化停止の傾向\n- ずがーん氏が長尺動画（20〜25分、平均視聴6分台）で100万再生を達成。ショートで伸びた題材に合わせて作り、来たコメントを取り入れて完全版にした。テンポ調整、Geminiでの言葉直し、離脱ポイントつぶし、自作3D図などを工夫。ただし収益化前だった\n- 「収益化前の1Mは惜しい」「YouTubeは天才が次々現れる」という反応。構図ルールをskillに入れる案も出た\n- 今週収益化停止が多かったチャンネル（歴史系やAI動物の嘘動画も対象）、ショートフィードに載らなくなった話も\n- リンク: https://x.com/samgrows/status/2126746080716988765 ／ https://fixupx.com/ponzponz15/status/2126833711715160157\n（ずがーん、toshi_攻殻すきすきだいすき、NINO）\n\n### その他の雑談・共有\n- 防衛省サイバーコンテストU-25の優勝報告: https://x.com/shiosa1t/status/2126979732692734243\n- 知識が2023年8月で止まったAIに「今の首相は山本太郎」と教える遊び、AI Slop動画、Markov Robotics、茜ちゃんへのセクハラネタ\n- リンク: https://fixupx.com/MAZIGNPBWC425/status/2126736950749254083 ／ https://x.com/AIslop_/status/2126814172587639066 ／ https://fixupx.com/markovrobotics/status/2126389768267419793\n（みよの、Arcana Aschenbrenner、なぞこい）\n\n*対象: 11/29 15:36:43より後〜11/30 0:05、人間57件（11/29分56件・11/30分1件）。DOMで1件ずつ数えた件数（Discord検索は使っていない）。ボット0件、スレッドなし。*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 57
+ },
+ {
   "source": "deg-stock",
   "date": "2026-11-30",
   "time": "00:00",

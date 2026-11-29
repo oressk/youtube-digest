@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-11-30",
+  "time": "00:20",
+  "summary_md": "## ハイリキS3エアドロ「ネクドロ」と日本人除外・KYC懸念\n- 16時のエアドロ発表は「ネクドロ（2027）」で、期待外れや「待ち続けて5年」といった声、バーン論・TGE2周年の話が出た\n- tradexyz（xyz）のエアドロが来ても日本人は貰えないのでは、という議論。「日本人ポイントホルダー実質バーン」「KYC導入→BAN→エアドロ」などの自虐も\n- Manic（100倍でも清算ラインが厳しい）、Extended／$XTEN配布（11/30上場予定）の話題も後から出た\n- 共有: 蒼井そらコイン（BNB Chainのミーム） https://x.com/pancake_crypto0/status/2126671293789642858 、$XTEN https://x.com/tippy_crypto/status/2126983233938264164\n（ない、越前、KANI Stable）\n\n## BTC急落・8週連続陰線と5万ドル台への警戒\n- 17:24ごろBTCが約1,000ドル急落。「5万ドル前半が見えてきた」「51,000ドル付近に利確指値」、ドテンショートの声\n- DEGが週足陰線の記録を解説（最長9週は2022年のTerra崩壊時、今は確定7週で歴代2位）。SOL10か月連続陰線、ETHの連続陰線にも言及\n- Binanceでの2,000万ドルBTC投げ売り、CZがNetflixのFTX作品に法的措置を検討、という話題\n- 共有: https://x.com/TedPillows/status/2126957972282540327 、 https://x.com/WatcherGuru/status/2126711258695245952 、 https://hypurrscan.io/address/0xefe4c06b6d310978bead596e1798a4fc1d9d194b#txs\n（KANI Stable、サンプル太郎、DEG）\n\n## 量子売り・ポリマーケット・年収500万論とDEG配信\n- 「量子コンピュータパニック暴落を待って買いたい」「量子売りきてる」など量子耐性への不安。BTC現物ETFの売られ方も話題に\n- ポリマーケットの「2027年までにSHA-256が置き換わるか」「イエス再臨」市場を紹介\n- DEGの「年収500万円でどうすんの」持論に反応多数。19:52〜21:05はDEGの配信中雑談（資料へのダメ出し、ノンアルネタ）\n- 共有: https://polymarket.com/ja/event/will-bitcoin-replace-sha-256-before-2027\n（shu、KANI Stable、DEG）\n\n## 22時台のHYPE急騰とドテンロング、週足陽線期待\n- 22:22ごろHYPEが急騰し「これがエアドロか！」「ドテンロング!」と盛り上がり。BTCも「60k」の声\n- Anthropic関係者の暗号解読開示グループの投稿が「やばそう？」と共有され、「脆弱性驚き屋」との冷静な反応も\n- SaylorのX投稿「The dots add up.」に「買ってるのセラおじだけ」。深夜は週足陽線まであと1,000ドル強、「HYPE70までは戻す」との見方\n- 共有: https://x.com/choblin29/status/2127014306990723527 、 https://x.com/saylor/status/2127032751249392051 、 https://x.com/dxrnell/status/2126956010669785588\n（Haru_imori、サンプル太郎、マンボウさん）\n\n---\n対象: 11/29 16:29:25より後〜11/30 00:25:14。コメント数は人間約674件（11/29分約662・11/30分12、CB Terminalまとめ2件除外）。スクロールでDOMを数えた概数（Discord検索は未使用）。件数が多いため主要4話題に絞って要約。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 674
+ },
+ {
   "source": "deg-ai",
   "date": "2026-11-30",
   "time": "00:10",

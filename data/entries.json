@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-stock",
+  "date": "2026-11-30",
+  "time": "18:00",
+  "summary_md": "### 物価高・外食費と稼ぎ方\n- 食料品の値上げ（減税終了後の負担増）、ファミレスやランチ代の高騰、エンゲル係数の話\n- 南アフリカの年収との比較、「稼がないと死ぬ」、月50万円の配当生活・FIREの話\n（ハムスター将軍、くまさんドル円おさわり、まとめ職人）\n\n### ANTの急騰とAI・半導体株\n- ANT（Anthropic関連）が93→94→95と高値を更新し、adminのANTロングは−20万ドルから+1万ドルまで戻した\n- 日経平均が6万円台に乗り、キオクシアが急騰。古河電工・SK・イビデン・ソフバン・Meta・サカナAIや、Opus 5.6・MuseなどAIモデルの話も\n- リンク: https://x.com/kgbukabu/status/2127247377291706700 / https://x.com/cfenghub/status/2125792113656746197 / https://x.com/metabolic23/status/2127259584255644093 / https://x.com/stock_unknown/status/2127259879954149395 / https://x.com/sak_07_/status/2127270629523202529\n（jugulis、admin、MEGA）\n\n### 植田総裁発言、韓国・台湾株高、月末の下げ\n- 植田氏の日本株発言と、韓国・台湾株の急上昇\n- 15:26ごろキオクシアが急落し、引け後の日本株も下落。米株（SPX・ナス100・MSTR）、銀・金の急落、MSCIリバランス説や月末要因を議論\n- IPO・TOB関連（スマートニュース、NOTA、データホライゾン、WHIHD）のニュースも流れた\n- リンク: https://x.com/FirstSquawk/status/2127262104579436789 / https://x.com/min_fx/status/2127263110205718966 / https://x.com/Bank_of_Japan_j/status/2127251295853559871 / https://news.yahoo.co.jp/articles/3501588d9762fd6594e131950c7294caa2ab4588 / https://x.com/LorisTools/status/2127023558010282179 / https://x.com/news9111/status/2127288582532731165 / https://x.com/news9111/status/2127290710588297671 / https://x.com/xRINGx/status/2127289296432558215\n（MEGA、jugulis、namazu）\n\n### 月次成績報告とBloomberg速報bot\n- namazu氏が今月+419万円と報告（第3週に−3000万円まで落ちたが月末に回復）。HDD売却益の課税ネタやNT倍率低下の話、namazuファンドの月次レポート共有も\n- リンク: https://news.yahoo.co.jp/articles/eb21636e58ee75e96ebf7a7d445c4e0cbe708b30\n- mmk氏がBloombergの速報をOCRで流すbotをテスト中で、webhookを依頼する流れ\n（namazu、mmk7636、admin）\n\n### 円安・介入とトランプ\n- 円安と円売り介入、積立の是非、米軍機の費用（670億円）やトランプの話\n- リンク: https://x.com/trader_fulllev8/status/2127287221661393233 / https://x.com/jonelmer/status/2126857955509178395\n（越前、jaga）\n\n---\n※コメント数（約479件）はDiscord検索ではなく、スクロールしてDOMで数えた概数です（BOT/APPを1件除外、スレッドは未確認）。表示名の一部は不確かです。",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 479
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-11-30",
   "time": "16:20",

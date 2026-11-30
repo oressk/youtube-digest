@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-11-30",
+  "time": "18:10",
+  "summary_md": "## Muse・音声AIの小ネタと創作ストーリー\n- Museの音声ネタ動画（fxtwitter共有）が話題に。ただし音声はMuseではなさそうとの指摘も\n- 「AIが恋人役→実は既婚者」という長文の創作ストーリーが投稿され、Muse解禁を待つ声\n- fableさんがNeonに音の評価をさせて揉めた話（後に謝罪）\n- 共有: https://fxtwitter.com/Tifnoc_Ol/status/2126897715963654633\n（Gula、だって人間だもの、namazu）\n\n## TTSのアクセント問題とElevenLabs\n- 長尺台本で橋・箸・端のアクセントをどう直すか。日本語話者設定は効かない、Fish Audioは高低指定できるが高い、Klingは単語単位で直せない\n- VOICEVOX→Speech to Speech案には「元のイントネーションがそのまま出る」と反対意見。リテイク3回で直らなければ言い換える、表記（数字・かな）でも変わる\n- ElevenLabsのブラックフライデー年契約、効果音の良さ。Fish Audio Drama-3-Japaneseは流暢、ローカル実行はint4でも22GB\n- VOICEVOXをOpusに任せると漢字の誤読や助詞の読みが直らないことがある\n- 共有: https://www.youtube.com/shorts/V4TIrE5syug\n（なぞこい、ハムスター将軍、おぢおぢさん）\n\n## Antigravity BAN騒動へのGoogle公式の言及\n- Googleが誤検知と説明し、規約違反は該当サービスだけ停止、SMS認証で復旧できるとの情報\n- 「メインのアカウントで使わないのが無難」「何も解決していない」との反応\n- 共有: https://fxtwitter.com/kabumaru555/status/2127252080767447552\n（Gula、てつ、namazu）\n\n## AI YouTubeの収益化とおぢおぢさんの目利き\n- AIで作ったYouTubeチャンネルを1か月で5つ立ち上げ、5つ目が約1週間で収益化した例。ショート収益が初任給を超えたかもという報告も\n- botter・トレーダー系YouTubeの強さ。ウォレット追跡系などで伸ばせる見込み\n- おぢおぢさんがフォローしているかどうかを新規プロジェクトを見る目安にする話\n- 共有: https://x.com/antsu_0jisun/status/2127312078969110845 、 https://x.com/laiso/status/2127211280385872336\n（YOU、なべ、juiCYMod）\n\n---\n※ コメント数はスクロールして1件ずつ数えた値です（Discord検索は未使用。ボット0件、スレッドなし）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 63
+ },
+ {
   "source": "deg-stock",
   "date": "2026-11-30",
   "time": "18:00",

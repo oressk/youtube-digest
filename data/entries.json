@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-11-30",
+  "time": "12:10",
+  "summary_md": "### ① GoogleアカウントBANの恐怖（ファミチキBAN）\n- うみゆき氏の投稿：Googleペイでファミマのフライドチキンを買っただけでGoogle垢BAN、登録者6万のYouTube垢も凍結という話（https://x.com/umiyuki_ai/status/2127170527399981307）\n- 「サービスごとにアカウントを分けないと使えない」→「作りすぎて全BAN」のオチ\n（だって人間だもの、てつ）\n\n### ② Gemini 4 Neonの勢い\n- OpenRouterで単日トークン量がClaude Opus 5.5を逆転（11/28に407B→910B）との投稿（https://x.com/casualstudy023/status/2127113195668312121）\n- 「Gemini 4 NeonでBloomberg端末を無料GitHubリポジトリ2つで再現」投稿（https://x.com/carm1nee/status/2126861887430099262）に「世はAI海賊の時代」、ワークフローを知りたい声、Three.jsの投稿共有\n（ハムスター将軍、だって人間だもの、Gula）\n\n### ③ ストレージとGoogle AI Proの枠\n- Google AI ProはGemini枠が独立、家族共有5アカウントで理論上6倍という投稿（https://x.com/Jackson77li/status/2126823704269066479）\n- 5TB HDDかSSDか問題。動画生成の巨大ファイルはAI Pro付属の5TBに自動バックアップするパイプラインを作った、MacBookのSSD寿命の方が心配との話\n（てつ、ハムスター将軍、wz）\n\n### ④ AI発想ネタと音声生成\n- 「もしも『お母さん』の声が毎回100倍になったら」系のAI動画ネタ（https://fixupx.com/motimoti_seizin/status/2127009684397883588）、最近この系統がよく流れてくるとの声\n- ElevenLabsでアクセントが違う単語が多い悩みに、キャラ設定を日本語話者にし、言語ごとに同じ声質の別設定を作るとよいという助言\n（Arcana Aschenbrenner、なぞこい、ハムスター将軍）\n\n※対象：11/30 02:31:59より後〜12:02:56の25件（スクロールで1件ずつ数えた、ボット0件、スレッドなし）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 25
+ },
+ {
   "source": "deg-stock",
   "date": "2026-11-30",
   "time": "12:00",

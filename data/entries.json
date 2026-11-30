@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-11-30",
+  "time": "23:59",
+  "summary_md": "### GoogleアカウントBAN騒動とAntigravity\n- Googleペイでファミチキを買っただけでGoogle垢BAN・YouTube垢凍結という投稿、「サービスごとにアカウントを分ける」→「作りすぎて全BAN」のオチ\n- 夜にはGoogle公式がAntigravity BANを誤検知と説明、SMS認証で復旧可能との情報に「メインで使わないのが無難」。オーケストレーター使用時のトークン課金の注意点も共有\n（だって人間だもの、てつ、Gula）\n\n### Gemini 4 Neonの勢い\n- OpenRouterの単日トークン量でClaude Opus 5.5を逆転、Bloomberg端末の再現投稿に「AI海賊の時代」。「非公開APIでのベンチは詐欺」との冷ややかな声も\n（ハムスター将軍、だって人間だもの、Gula）\n\n### TTSのアクセント問題と音声AI\n- 長尺台本で橋・箸・端のアクセントをどう直すか。ElevenLabsのキャラ設定、Fish Audio、VOICEVOXの読み誤りなど比較、リテイクで直らなければ言い換える\n（なぞこい、ハムスター将軍、おぢおぢさん）\n\n### AI YouTubeの収益化とストレージ\n- AIで1か月に5チャンネル立ち上げ5つ目が約1週間で収益化した例、botter・トレーダー系YouTubeの強さ\n- Google AI Proの枠と5TB自動バックアップ、HDDかSSDか問題\n（YOU、なべ、てつ）\n\n### その他：リーマン予想解説・Codex誤検知\n- AIによるリーマン予想関連の証明が45ページの解説になった動画、Codexが配列外アクセス調査を「不正アクセス」と誤検知した話\n（NINO、きょ@ダイエット）\n\n---\n※ 対象: 11/29 23:59〜11/30 23:58:59（JST）。コメント数は counts.jsonl の各回の11/30分の合計（ボット除外・スレッド返信含む）。各回でDOMを1件ずつ数えた件数です（ボット0件）。最も盛り上がったのは18時の回（12:10〜18:02、63件）。",
+  "title": "1日まとめ",
+  "comment_count": 116,
+  "daily": true
+ },
+ {
   "date": "2026-11-30",
   "time": "19:00",
   "videos": [

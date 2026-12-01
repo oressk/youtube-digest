@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-02",
+  "time": "00:10",
+  "summary_md": "### Black Friday系AIツールのセール・契約談義\n- KlingのBFセール（6.5ドル）、ElevenLabsのBF（8.25ドル、年払いのみ割引）、Tripoの大幅割引など、各所のセールで契約したくなる話\n- ElevenLabsは契約したが使いこなせていない、Grantsに未応募、Proプランにした、APIクレジットの翌月持ち越しの有無（Tripoは消えるのか）など\n- Kling4.0とSeedance2.5の比較への疑問、Klingの招待コード共有（https://kling.ai/h5-app/invitation?code=7B2S7XUX249U）\n- Tripoでシャチが作れなかった話、近いうちにエージェント側が進化してTripo級の3D生成ができそう、Anthropicも取り入れてきそうとの見立て\n（ハムスター将軍、hare、てつ）\n\n### Antigravity利用規約の更新\n- Google Antigravityの利用規約ページを共有し「ついにきたか」（https://antigravity.google/terms）\n（てつ）\n\n### OpenAIの損失とAI界隈の雑感\n- 「OpenAIの四半期損失は$ANTの生涯営業損失より大きい」というX投稿を共有（https://x.com/saso_capital/status/2127636633264496997）、「OpenAIどこ目指してんだ」\n- AIで調査は速くなったが人間の理解速度がボトルネック、収益化停止をよく見かけるという話\n（ハムスター将軍、gorillapower、Gula）\n\n### TTS・無検閲LLMのリンク共有\n- TTSの最終地としてVoxCPM2を紹介するX投稿（https://x.com/jrpj2010/status/2127426436961313164）\n- CrowLLMがDeepSeek-V4-Flash-0731-Uncensoredを超低価格で提供（https://x.com/crowllmapi/status/2127529568487547155）\n（juiCYMod、TheCat小屋ずん前小屋ずん）\n\n---\n対象: 12/01 18:05より後〜12/02 00:07（人間33件：12/01分32・12/02分1、ボット0件、スクロールで1件ずつ数えた。Discord検索は未使用。23:49〜23:51の連投は発言者の帰属に多少ずれがあるかもしれない）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 33
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-02",
   "time": "00:00",

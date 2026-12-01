@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-02",
+  "time": "06:10",
+  "summary_md": "### 動画生成AIのプラン選び（Dreamina／Seedance・ElevenLabs）\n- Dreaminaのキャンペーンに乗りたいが、Seedance 2.5を使うなら月25,000円コースでないと厳しいのか、という悩み\n- 前回話題のKling招待コードへの「遅い」というツッコミ\n- ElevenLabs Proに上げた話に「何に使う？ クオリティはそんなに変わる？」と質問\n（hare、Ghints (ぎんつ)）\n\n### Laravel Rust 登場\n- Laravelがルーティング・モデル・キュー・認証を1バイナリにまとめたRust版を発表、スループット18倍とのこと https://x.com/laravel/status/2127832722509107467\n- 「PHPじゃないLaravelはもはや…」との感想\n（だって人間だもの）\n\n### Amazonのオープンウェイトモデル\n- Amazonが米国発のオープンウェイトモデルを公開、DeepSWEで74.2%という投稿 https://x.com/kimmonismus/status/2127830217989197963\n- 「Kimiが上に行けるベンチマークはなぁ…」と評価に懐疑的\n（TheCat小屋ずん前小屋ずん）\n\n---\n対象: 12/02 00:07:59より後〜05:01:59の人間6件（スクロールで1件ずつ数えた、ボット0件）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 6
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-02",
   "time": "06:00",

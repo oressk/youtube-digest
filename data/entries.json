@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-01",
+  "time": "23:59",
+  "summary_md": "### AI音声・声の副業と収益化\n- AIに声を提供して月数万円という副業の投稿から、紹介者が商材屋系と分かり「そっ閉じ」。AIクローン声への違和感も\n- ずがーんさんが自分の声をAIで割り付けた長尺動画で200万再生・**収益化達成**。TTSの最終地としてVoxCPM2の紹介も\n（ずがーん、だって人間だもの、DEG）\n\n### Antigravity規約更新とGemini\n- Antigravityの規約が更新され、他のハーネスからAGYハーネスを呼べるようになったと「やったぁ」。夜には規約ページの共有に「ついにきたか」\n- Geminiの使用量リセット、「Geminiが検索しないのが面倒」という話\n（aruru、てつ、ハムスター将軍）\n\n### Black FridayのAIツールセール\n- Kling・ElevenLabs・Tripo・Seedanceなどのセールで契約したくなる話、APIクレジットの持ち越しやKling 4.0とSeedance 2.5の比較\n- 3D生成はエージェント側がすぐ追いつきそうとの見立て\n（ハムスター将軍、hare、てつ）\n\n### Codex Cloud・推論プロバイダーとAIバブル\n- Codex Cloudのブラウザ／デスクトップ操作対応に「ローカル軽視」、無規制モデルのホスティングは儲かる論や個人ホストLLMの話\n- OpenAIの四半期損失、廃倉庫を「データセンター」に改名するネタ、AI商材の多さに「AIとはマイニング」。Steam Nextフェス中止とインディー飽和も\n（gorillapower、hare、ハムスター将軍）\n\n---\n※コメント数は各回の記録（counts.jsonl）の合計。各回はスクロールで1件ずつ数えた値で、一部は概数を含む（ボット除外）。",
+  "title": "1日まとめ",
+  "comment_count": 105,
+  "daily": true
+ },
+ {
   "date": "2026-12-01",
   "time": "19:00",
   "videos": [

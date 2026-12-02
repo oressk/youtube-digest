@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-stock",
+  "date": "2026-12-02",
+  "time": "12:00",
+  "summary_md": "### バフェット氏死去の報と市場の反応\n- 08:01のBerkshire発表以降、朝から昼まで話題の中心に。BRK.Bの下落、後継体制、「ビットコインは馬鹿」発言の遺言ネタ、遺産、マック朝食の思い出など\n- リンク: https://x.com/cb_terminal/status/2127900874261307636 ／ https://www.reuters.com/jp/economy/industry/TREY2KRWKJJUDBDN7BLUDJKLTY-2026-12-01/\n（越前、iamyamada、DEG）\n\n### 日本株の寄り付きと半導体\n- 日経上昇、キオクシアが1万円超え、アドバンテスト・太陽誘電・古河電工など半導体関連が中心\n- 東京海上は「弱い」との声、DEGは「オプション売り、無事助かった」。昼前は「にっけえ弱」と失速気味\n- DEGが東証プライム売買代金8.26兆円・空売り比率43.8%の売買動向を共有\n（jugulis、mmk7636、DEG）\n\n### ドル円160円台と円安\n- 朝から「ドル円やば」、160円突破後は「163まで見とこ」など円安進行への警戒\n（肉彦、jugulis、hexe）\n\n### 米決算とNVDA関連（早朝）\n- MRVL（売上・EPSとも予想並みで「微妙か」）、OKTA、MDBの決算速報（X転送）\n- NVDA副社長の休暇入り報道、SPXの200日線奪還\n（dote、hexe）\n\n### その他\n- 11:58 Amazonの人員削減報道（Reuters）、国内メガバンクのシンセティックCDO・SRTの話、忘年会ネタ\n（キム氏、hexe）\n\n---\n※対象は12/02 06:01:59より後〜12:02の投稿。コメント数はスクロールしてDOMから抽出・重複除去した概数（BOT/APP・X転送bot 20件除外、スレッドなし、Discord検索は未実施）。",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 325
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-02",
   "time": "08:20",

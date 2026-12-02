@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-02",
+  "time": "23:59",
+  "summary_md": "### 生成AIツールのBFセール選び\n- Kling・Seedance・Dreamina・ElevenLabs・Tripoなどのセールをどれ買うか終日議論。生成はKlingに任せSeedanceは保留、Tripoの「ドラゴンガール」にツッコミも\n- Colabが使えない、動画2本でプランを使い切るなど使用量の悩み\n（ハムスター将軍、hare、gorillapower）\n\n### アカウントBANと規約\n- Antigravityの規約とharness-in-harnessでの停止報告、ClaudeのBANで連携Duetが使えなくなった件\n- AIが止まるリスクからローカルGPUの価値を見直す声\n（ハムスター将軍、てつ、gorillapower）\n\n### 新モデル・新製品\n- Amazonのオープンモデル「Ergo」（1.1兆パラメータMoE）、Sakana AIアプリ公開、Metaのキーホルダー型端末「ミューズ」（4万8000円）に賛否\n（iamyamada、wz、DEG）\n\n### YouTube収益化の報告\n- 長尺動画で収益化できた報告に祝福、YouTubeの報奨金オファーとYPP条件の解説\n（cuma、なべ、なぞこい）\n\n---\n※12/02（12/01 23:59〜12/02 23:58:59）の5回分の集計。コメント数はcounts.jsonlの合計99件（各回がスクロールで1件ずつ数えた値、ボット0件）。AIのマーカーは最終投稿時刻の12/02 23:44:59で、0:10の回は記録・公開済みのため、23:45〜23:58:59は投稿なしと判断しDiscordは追加で読んでいない。",
+  "title": "1日まとめ",
+  "comment_count": 99,
+  "daily": true
+ },
+ {
   "date": "2026-12-02",
   "time": "19:00",
   "videos": [

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-03",
+  "time": "06:10",
+  "summary_md": "### Sakana AIのLLMルーターとハーネスへの評価\n- VCの人がSakanaの人に「Claudeとの違いは？」と聞いてスルーされた、というX投稿が共有された（https://x.com/maru56/status/2128069708557513045）\n- 「LLMルーターだと分かっていないのにVCを名乗るのは妙」というツッコミ\n- Sakanaが社内で使っていたであろう、各モデルをつなぐ仕組みをハーネスかプロキシとして出してほしい、という声\n- モデルの性能が上がった今、Sakanaのハーネスは通用するのか。プロンプトで縛りすぎると効率が悪いのでは、という疑問も出た\n（だって人間だもの、ハムスター将軍、NINO）\n\n### Neonのeffort設定・使用枠\n- 「Neonのeffortはどんな作業でどれを使っているか」という質問に、「調整せずに使っている」「xhigh thinking」と回答が分かれた\n- carbonを使ったらすぐ枠がなくなった、という報告\n（Ghints（ぎんつ）、NINO、Gula）\n\n### その他\n- 「仮想通貨で稼いだbotter、YouTubeに行く」というX投稿の転送（https://x.com/5000e12/status/2128106792450396594）\n- GitHubの障害、Kimi K2.6はもう化石か、という一言\n（YOU、NINO、TheCat小屋ずん前小屋ずん）\n\n*件数はスクロールして1件ずつ数えた。Discord検索は使っていない。12/02 23:44の境界の投稿1件は前回に数えたので除外。*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 13
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-03",
   "time": "06:00",

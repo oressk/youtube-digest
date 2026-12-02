@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-02",
+  "time": "12:10",
+  "summary_md": "### AmazonのオープンモデルErgo\n- ジェフ・ベゾス氏がAmazonの新しいオープンモデル「Ergo」を発表（1.1兆パラメータのMoE、トークンあたりアクティブ550億、商用利用・ファインチューニング可、自前ハードやBedrockで実行可）。https://x.com/jeffbezos/status/2127828099622695164\n- 関連記事 https://qiita.com/s3kzk/items/13c482f46ff4cadeff6e への反応は「日本語は弱いか」。\n（iamyamada）\n\n### 画像生成とGrok Botのトークン削減\n- NovelAIはうまく使いこなせず、やはりgpt-imageが良いという声。ただしガードレールにはそこそこ弾かれる。\n- Grok Botの定期実行が、タイマーによる途中確認から正確なトリガー方式に変わり、トークン消費が減ったという話題。https://x.com/baconbrix/status/2127829681835794866\n（連鎖阻止、wz）\n\n### Antigravityの規約とBAN騒動\n- 「ClaudeからNeonを呼べるのか」という質問から議論に。規約では呼び出してよく、BANされてもAntigravityだけと書いてあるが、アカウントごとBANされた人はまだいるとのこと。\n- 規約で認められたはずのharness-in-harness（antigravity-cliをompで包む使い方）で停止された報告が共有された（https://x.com/GazeWindward/status/2127628097457373326 ）。停止はAgyのみで、本人は復活できた模様。「BANはミスでは」「落ち着くまで様子見」「Google周りは怖くて使えない」という声。\n- Google One系の半額セールについて：新規半額を待つ声、既存半額が多すぎて新規分が売り切れたという噂（根拠不明）、セールは30日までと思っていたら終わっていた、Ultraは半額対象外なので入っても損した感はない、など。\n（Ghints (ぎんつ)、てつ、ハムスター将軍）\n\n### Tripoのセールと「ドラゴンガール」\n- ゲームの8言語対応や効果音の品質の話から、TripoのBFセールで迷っているという話題に。ギャラリーの「ドラゴンガール」に「欧米人倒錯しすぎ」とツッコミ。https://studio.tripo3d.ai/ja/3d-model-gallery/dragon-girl\n- 「女体化カメさんだ」（https://studio.tripo3d.ai/3d-model/dragon-girl-character-with-green-skin-and-yellow-orange-armor-anime-s-745c4ecd-24dc-4e0d-8f03-dea55c0c5e31 ）、ぷよぷよのアレを連想、などのネタで盛り上がった。\n（ハムスター将軍、sashimisoba、TheCat小屋ずん前小屋ずん）\n\n---\n対象：12/02 05:01:59より後〜11:58の人間33件（スクロールで1件ずつ数えた。ボット0件、Discord検索は未実施、スレッドは未確認。08:59〜11:33は投稿なし）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 33
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-02",
   "time": "12:00",

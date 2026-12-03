@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-04",
+  "time": "00:10",
+  "summary_md": "### 無検閲LLMの使い勝手\n- OrcaRouterで無検閲モデルを使うにはCyber Tier申請が必要か、クリプト払い・捨てウォレット入金できる無検閲サービスはありがたい、という話\n- GLM 5.3 Abliteratedはポン出しだと癖がある（「共産党フレーバー？」の冗談も）\n（連鎖阻止、だって人間だもの）\n\n### Claude Codeの日本語出力とAIツール雑談\n- claude.mdに「絶対遵守☆日本語出力」と書いてしまったという共感ネタ\n- Gemini CLIを試し忘れていた、Claude Codeを先月使い始めて「革命が起きてる」という初心者の声\n（hare、juiCYMod🦀、bellwood）\n\n### AI映画の制作コストとショート動画\n- Higgsfield Film Festivalで20万ドルを獲った3分ワンショットAI映画のパイプライン解説（https://x.com/arminn_ai/status/2127881608040415627）。「クッソ金かかってそう」「クオリティすごい」\n- 入賞級作品は評価期間に奨学金的クレジットが出るので実費は300ドルくらいのイメージ、との補足\n- 「3週間で再生数50」と動画の伸び悩み自虐も\n（てつ、hare、alp）\n\n### 生成AIリーク系YouTube\n- 生成AI系のリークが流れてきそうなYouTubeチャンネル「AI Tracker」（リーク系Discord管理者運営）を共有：https://youtube.com/@aitrackerbot\n（gorillapower）\n\n※コメント数は12/03 17:43:59より後〜23:55の21件（スクロールで1件ずつ数えた、ボット0件、スレッドなし）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 21
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-04",
   "time": "00:00",

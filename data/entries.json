@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-04",
+  "time": "08:20",
+  "summary_md": "### BTC急落後のリバウンドと「ここから半値か」論争\n- 54ドル台（54k）を付けた後にリバウンド、55k復帰を狙う動き。出来高の多さに注目\n- 「底打ちか、ここでショートか」で意見が割れる。「米株のほうが熱い」との声も\n（ない、intel.outside、Haru_imori）\n\n### ZEC急騰とアルトの相対的な強さ\n- ZECが682ドル→987ドル付近まで上昇し、1000ドルが意識される。「BTC世代交代してZECでいいのでは」との冗談も\n- HYPEも強く、BTCだけが弱い「アルト相対強」の見方\n（sekami0716、intel.outside）\n\n### 量子耐性・暗号解読懸念と市況\n- 「暗号が破られるならhttpに戻ればいい」「量子耐性ブーム」「デジタルゴールド（笑）」といった皮肉\n- CoinbaseのCode Red宣言、古いウォレットの覚醒（原因は裁判か）など\n- 共有: [WatcherGuru](https://x.com/WatcherGuru/status/2128600789266624752) / [mert](https://x.com/mert/status/2128579419837272291) / [nikitabier](https://x.com/nikitabier/status/2128539378649641145) / [drakefjustin](https://fixvx.com/drakefjustin/status/2128545577956782355/ja) / [samjrule](https://fixupx.com/samjrule/status/2128565434274181483) / [okkucrypto](https://x.com/okkucrypto/status/2128521859671204344) / [Lupin1the9Third](https://x.com/Lupin1the9Third/status/2128606795409309713) / [nook_ethereum](https://x.com/nook_ethereum/status/2128553755113312429) / [OnchainLens](https://x.com/OnchainLens/status/2128628217187909673)\n（Do Kwon(1st year in prison)、だって人間だもの、shu）\n\n### OI・FR・ETFフローと買い場\n- ETH/BTCのOI増加とFR悪化の分析、ETFフローを見ながら買い場を探る\n（ジンジャー、だって人間だもの、sekami0716）\n\n### トランプのリーク発言と利下げ観測\n- 「利下げの演出が始まった」、タカ派発言を事前に伝えていたのかという疑問\n（nnf、DEG）\n\n---\n対象: 12/04 00:34:59より後〜08:22:52、人間146件（スクロールでDOMを1件ずつ数えた概数、BOT（CB Terminalまとめ）1件除外、スレッドなし）",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 146
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-04",
   "time": "06:10",

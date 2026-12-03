@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-04",
+  "time": "00:20",
+  "summary_md": "### 量子耐性（PQC）ショックでBTC急落\n- 米テック8社とNSAのポスト量子暗号移行の共同声明、Cloudflare CEO発言、Solanaの2027/3/31までの量子耐性導入が引き金に\n- BTCは5.6万→5万ドル割れ。「量子を言い出すのは底打ち間近」「FUDかガチか」「PoWなのでコンセンサスは大丈夫」と議論、サトシのBTC凍結の是非も\n- 「今回の底は？」投票は5万ドル・4万ドルが各25%\n- 銘柄：BTC、SOL、STRK（+26〜50%）、ETH、NEAR、ZEC（SPHINCS署名導入）、QRL、ALGO\n- リンク：[MrketInsider](https://x.com/MrketInsider/status/2128368317941583918)、[Solana](https://x.com/solana/status/2128392754850054634)、[Cloudflare](https://x.com/Cloudflare/status/2128465067951665343)、[Saylor](https://x.com/saylor/status/2128496979781058717)、[Kobeissi](https://x.com/kobeissiletter/status/2128503466175922676)、[Jihan Wu](https://x.com/jihanwu/status/2128419823738823031)\n（nnf、だって人間だもの、iamyamada）\n\n### イーロン発言「戦犯」ネタと大口の動き\n- イーロンの「Ur btc is safe (for now)」に「戦犯」ツッコミ\n- 休眠アドレス移動（Whale Alert）とサトシ関連の憶測、THORファウンダー捜索報道\n- トム・リー氏のBitmine自社株買い、Ethereum Foundationの売却、Plume USDの約10%デペグ\n- 銘柄：BTC、ETH、HYPE、THOR、Plume USD\n- リンク：[Elon](https://fixupx.com/elonmusk/status/2128373091260633307)、[Whale Alert](https://x.com/whale_alert/status/2128402301337440545)、[jpthor](https://x.com/jpthor/status/2128406698486632817)、[Lookonchain](https://x.com/lookonchain/status/2128469774879568347)、[Yahoo!ニュース](https://news.yahoo.co.jp/articles/cb6f3725fdd9294d6a74ac1e864f9d7966766d55)\n（iamyamada、Do Kwon(1st year in prison)、DEG）\n\n### ストラテジー含み損と清算マップ\n- ストラテジーの3.2兆円含み損、「100k以下で買えるラストチャンス」、「ビットコイナー反省会」\n- 清算マップ共有、「OIが新高値で良くない」との声\n- リンク：[YouTube](https://www.youtube.com/watch?v=J6tjbfvSaZ8)、[Coinglass](https://legend.coinglass.com/chart/T3ZVf77t)、[liquiditymapper](https://liquiditymapper.com)\n（サンプル太郎、くまさんドル円おさわり、邪悪なネコ🦀）\n\n### ロング・ショート実況と損益（21〜22時台がピーク）\n- 清算・証拠金追加、HYPEのFR高、ZEC急伸の実況\n- DEGさんの+2,500万円利確報告（[X](https://x.com/DEG_2020/status/2128486739115491793)）、「朝までに5万ドル割れ」予想\n（KANI Stable、MAGIGAG、DEG）\n\n### 脱線雑談\n- Monacoin（MONABAR）の昔話、半減期・4年サイクル論、「12/3を忘れない」、もみじ銀行の記事、食事の話など\n（邪悪なネコ🦀、MaskJiro、越前）\n\n---\n対象：12/03 16:28:59より後〜12/04 00:34の人間約2,431件（12/03分約2,387・12/04分約44）。スクロールでDOMを1件ずつ集めた概数（重複除去あり）、Discord検索は未実施。CB Terminalまとめ（APP）2件を除外。スレッドなし。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 2431
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-04",
   "time": "00:10",

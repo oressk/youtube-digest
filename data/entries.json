@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-03",
+  "time": "23:59",
+  "summary_md": "### YouTube収益化・AI動画制作\n- YouTubeの報奨金オファーとYPPの仕組み考察、てつ氏のショート収益化達成とパクられ対策（人とAIの役割分担整理）\n- Higgsfield Film Festival受賞のワンショットAI映画のパイプラインとコスト談義\n（てつ、ずがーん、なぞこい）\n\n### 無検閲LLMとGPU\n- 無検閲モデルサービス探し（CrowLLM、OrcaRouterのCyber Tier、GLM 5.3 Abliterated）、RTX PRO 6000の値下がりとホスティング\n（連鎖阻止、だって人間だもの、Gula）\n\n### AIツールの使い勝手\n- Sakana AIのLLMルーター評価、Neonのeffort設定・使用枠、Claude Codeの日本語出力ネタとGemini CLI\n（NINO、hare、ハムスター将軍）\n\n### アプリ・懸賞とMeta「ミューズ」\n- パクリアプリのSNS急上昇とアプリ販売の今、Museで懸賞bot（「共有地の悲劇」）、Metaのキーホルダー型AI端末\n（だって人間だもの、ハムスター将軍、DEG）\n\n---\n※1日のコメント数は各回の記録（counts.jsonl）の合計109件（06:10回13・12:10回33・18:10回42・翌0:10回21）。ボット0件。AIのマーカーは最終投稿時刻の12/03 23:55だが、翌0:10回が0時台まで読んで23:55以降に12/03分の投稿がないことを確認済みのため、Discordは読んでいない。",
+  "title": "1日まとめ",
+  "comment_count": 109,
+  "daily": true
+ },
+ {
   "date": "2026-12-03",
   "time": "19:00",
   "videos": [

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-03",
+  "time": "16:20",
+  "summary_md": "### BTC急落とクリプト冬の悲観\n- 「BTCゴミ」「4万台見れるか」と悲観ムード。FOMC前の警戒、「今年上がったのは7〜8月だけ」\n- SOXLのボラはBTCの4倍、MEXCでBTCが半額で売られているという話も\n（Haru_imori、サンプル太郎、魚くんさん）\n\n### 量子計算と楕円曲線暗号への懸念\n- Filippo ValsordaによるNSA勧告の解釈（ML-KEM／ML-DSA、ポスト量子移行）が共有される\n- BTC旧アドレスが全部抜かれる可能性、ソフトフォークで凍結できるか。ZECは耐量子zk移行で比較的安全か、ETH・SOLは対応できてもBTCは厳しいという意見\n- nnfが「ブラックスワン」「コロナ級、逃げろ」と煽り、DEGは「直ちに問題なくても将来懸念自体がショート有利」\n- リンク: https://x.com/eastdakota/status/2128329678633287903 ／ https://x.com/eastdakota/status/2128381823898337691 ／ https://x.com/whale_alert/status/2128346775333245262\n（nnf、ハムスター将軍、DEG）\n\n### トレード実況とアルト\n- サンプル太郎がBTC・HYPEのロングを繰り返し（「12/1安値割れでロング諦め」「緩マーチンで5.5BTCロング」）、greenは「BTCフルレバロング」、Albertは50倍ショートのピラミッディング\n- 12/2のBTC ETF流入は +$190.2M。VANA・PURR・NEARなどアルトの話題も\n（サンプル太郎、Albert、邪悪なネコ）\n\n### イーロン発言・テスラ・金（夕方）\n- イーロンの発言で相場が動いたとの反応、「テスラ売るぞ」。BTC「5万割れ」「4万台」の声、「現物ゴールド全ツ」「戻り売り正解」\n- DEGが株チャンネルとの位置を戻したとアナウンス\n- リンク: https://x.com/btcsleep/status/2128383911671861441 ／ https://finance.biggo.jp/news/7b6fb7da-25f2-4d29-b8ad-b119512c65c7\n（てつ、邪悪なネコ、DEG）\n\n---\n対象: 12/03 08:19:59より後〜16:28、約478件（DOMから数えた概数、BOT/APP 1件除外、スレッドなし）。Discord検索は未使用。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 478
+ },
+ {
   "date": "2026-12-03",
   "time": "16:00",
   "videos": [

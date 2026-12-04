@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-05",
+  "time": "00:20",
+  "summary_md": "### BTCの5万ドル割れ攻防と急落\n- 16時台後半からBTCが5万ドルを試す展開。17:24ごろ「さよなら50k」、17:34〜36に急リバウンド後に再び下落し、18時台にも下げ。CB Terminalまとめでは一時5万50ドル\n- 「ショート返して」「BTCロング・ALTショート」などポジション報告が続出。BTC・SOL・BNB・ZEC・NEAR・HYPE・MSTR/MSTU・STRCなどが話題に\n（ない、KANI Stable、アルエ）\n\n### 量子耐性とサトシのBTC問題\n- GoogleのP-256関連の予告、Cardano創設者によるサトシのBTCへの警告、Hyperliquidの耐量子化発表、ヴィタリックのEVM移行の話\n- 「サトシのBTCを凍結するか」「フォークするか」やECC解読コストを議論。19時台のイーロンの投稿には「自作自演？」との反応\n- リンク: https://x.com/HyperliquidX/status/2128757622732197970 ／ https://x.com/cryptojptrans/status/2128749591512203420 ／ https://x.com/cryptojptrans/status/2128621632662986973 ／ https://x.com/sou_btc/status/2128710949544817121 ／ https://x.com/crypto_banter/status/2128739255421731268 ／ https://x.com/elonmusk/status/2128796425622552680\n（アルエ、arthurOmanko、nnf）\n\n### トレジャリー企業（MSTR・メタプラ・STRC）への懸念\n- 「STRC爆散」、メタプラネットの投げ売り、機関投資家の動向を心配する声\n（アルエ、邪悪なネコ🦀、ハムスター将軍）\n\n### 夜の雑談と流動性ヒートマップの共有\n- 夜は米国株と金が強いという話やネタ雑談。17:29に投票「命名」（19票）\n- 23:59〜0:16ごろ、無料・オープンソースのBTC流動性ヒートマップ https://liquiditymapper.com/ （GitHub: Karlheinzniebuhr/LiquidityMapperFast）が共有された\n（サンプル太郎、Haru_imori、gorillapower）\n\n---\n※対象は 12/04 16:24:59より後〜12/05 00:28。コメント数は約822件（12/04分 約792・12/05分 約30）。投稿が多く、スクロールで数えた概数（Discord検索は未実施）。ボット（CB Terminalまとめ2件）は除外。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 822
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-05",
   "time": "00:10",

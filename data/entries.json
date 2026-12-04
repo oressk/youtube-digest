@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-04",
+  "time": "18:10",
+  "summary_md": "## 18:10（12/04 11:57より後〜16:51、37件）\n\n### MuseでカビュウやMoneyForward連携を代用\n- カビュウ代を浮かせるためMuseに作らせる話。マネックスのデータが取れず解約した人も\n- マネフォ連携でMetaに「全てを握られてる」、もうGoogleに握られてるから同じ、という冗談\n（みよの、juiCYMod🦀）\n\n### デザインモデルGestaltとAIの3D制作\n- デザインベンチで大差トップの謎モデルGestaltは実在した: https://gestalt.stream/d（https://vxtwitter.com/AdamHoltererer/status/2128463894452855161）\n- サリーのAI無茶ぶり「Gemini 4 Neon×Blender」で3Dシマエナガを作る動画: https://www.youtube.com/watch?v=rBxn2cC8x38\n（TheCat小屋ずん前小屋ずん、Gula）\n\n### Steam新作の8割が同接10人未満、総クリエイター時代\n- AUTOMATONの報道（https://x.com/AUTOMATONJapan/status/2128691217202614780）で供給過多の話に\n- 娯楽にあふれた良い時代・全員がクリエイターという肯定派と、ドパガキ向けショート的な量産コンテンツへの冷めた見方\n- 小銭を稼ぐならゲーム制作者向けのアセット販売、AIに消費させる・良いコンテンツは学習データに、といった案も\n（カメ、namazu@打倒！井村ファンド、なぞこい）\n\n### 国産LLM「PHOTON 35B A3B」とAIの税務処理\n- フルスクラッチの国産LLM。Gemma 4 26B A4Bを26項目中21項目で上回り、推論は約8倍速いとの発表: https://x.com/yuma_1_or/status/2128663396082221446\n- 「フラッグシップが35Bでオープンウェイトでもないのか」「富士通なら下請けが動いていそう」という反応\n- 確定申告の領収書処理をAIに任せたら、間違いが多くて税理士に怒られた話: https://x.com/nomizooone/status/2121254446512668854 ・ https://x.com/nomizooone/status/2128445674987663730\n（namazu@打倒！井村ファンド、なぞこい、カメ）\n\n### その他\n- Google Labsのゲームを生成するPillowfort（既出）: https://fxtwitter.com/GoogleLabs/status/2128554301614420249\n- ADAMさんが自作のランキング動画を共有: https://www.youtube.com/watch?v=eeJc8bi5zlo\n\n*件数はスクロールで1件ずつ数えたもの（ボット0件、スレッドなし）。*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 37
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-04",
   "time": "18:00",

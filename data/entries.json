@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-05",
+  "time": "23:59",
+  "summary_md": "### Qwen4・MiniMax M4などモデル動向とローカルLLM\n- Qwen4 35B A3Bの日本語の怪しさ（「ルー大柴風」）と無検閲版で簡体字混入が減った話、YASAKANIがRTX 5090で最大952tok/s\n- MiniMaxの「M4.1が近く登場、Opus 5.5との差は縮まる」発言、中華モデルのクオリティへの感心\n（だって人間だもの、Toshico、TheCat小屋ずん前小屋ずん）\n\n### GoogleのAI Proファミリープラン改悪\n- 支払者以外は有料モデルが使えなくなり「実質大幅値上げ」「いつものGoogle」の反応。Ultraの特典で元が取れるとの意見も\n（wz、ｱﾆｿﾝDJほったて小屋、みよの）\n\n### Claudeの新機能（Projects・Duet）の評価\n- ClaudeCodeの新ProjectsとDuetの連携で動画の監修提出を回す運用が好評な一方、夜は「考えが浅すぎる」「effortが低すぎる」と不満も\n（ロングパチンカス将軍、雑魚）\n\n### YouTube・AI動画とヒカキン系ショート\n- 初のSuper Thanks、長尺の自動広告、バズの伸び方。AI動画の共有や、ヒカキンが入試数学を解くショート（「数キン」「整キン」）の雑談\n（なぞこい、なべ、キム氏）\n\n### SSD・ケースとAIエージェント用PC\n- ブラックフライデーでのLexar 4TB・OWCケース購入とケースの値段。AIエージェントに砂場用ミニPCを渡して稼がせる案\n（ロングパチンカス将軍、なぞこい、マイナー次郎）\n\n---\n※コメント数はcounts.jsonlの各回合計（各回はスクロールで1件ずつ数えた値、ボット0件、スレッドなし）。",
+  "title": "1日まとめ",
+  "comment_count": 55,
+  "daily": true
+ },
+ {
   "date": "2026-12-05",
   "time": "19:00",
   "videos": [

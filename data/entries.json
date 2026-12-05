@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-05",
+  "time": "12:10",
+  "summary_md": "### GoogleのAI Proファミリープラン変更に不満\n- 11月末からAntigravity向けProファミリープランが変更され、支払者以外はNeon/Carbonなど有料モデルが使えず基本モデルのみに（Xトレンド共有: https://x.com/i/trending/2128966771134611499 ）\n- 「ファミリーで使っていた人は大幅値上げ」「Googleを信じるな」「いつものGoogle」との反応。Ultraの特典（Colab 1000CU、GCPクレジット、YouTube Premium等）で元が取れるという意見も\n- AntigravityをヤッチョGPT化して会話する遊びの共有（ https://x.com/izutorishima/status/2128896329262973120 ）\n（wz、ｱﾆｿﾝDJほったて小屋、みよの）\n\n### YouTube動画の収益・再生数の話\n- 初のSuper Thanks、長尺動画の自動広告が20分で5回入る驚き\n- ミリオン動画は1か月後も日2000再生、ショートの積み上げでリアタイも増える、バズると十倍に\n（なぞこい、なべ、mmrr）\n\n### Qwen4・MiniMax M4などモデル動向\n- Qwen4 35B A3Bは量子化なしでも日本語がルー大柴風との声、日本語強化・無検閲版で簡体字混入が約9割減（ https://x.com/soyaakinohara6/status/2128956221134881136 ）\n- MiniMaxのRyanLee氏「M4は始まり、RLのスケール手法を見つけた、M4.1が近く登場、Opus 5.5との差は縮まる」（ https://x.com/RyanLeeMiniMax/status/2129012679625097600 ）。3Dの強さは強化学習の成果と期待\n（TheCat小屋ずん前小屋ずん、Toshico）\n\n### Code to Video（Vibe Video）\n- コードで動画を作る分野が注目との投稿（ https://x.com/Saccc_c/status/2128368640344924161 ）に、「コード動画が流行るとBANされやすそう」との反応\n（なぞこい）\n\n*コメント数はスクロールで1件ずつ数えた値（ボット0件・スレッドなし）。*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 27
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-05",
   "time": "12:00",

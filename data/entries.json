@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-05",
+  "time": "16:20",
+  "summary_md": "### BTC急落と底値談義\n- 一時4万1,689ドルまで下落、1日で20%近い下げで「LUNAショック並み」との声\n- 底はどこか（3.5万・3万ドル説）、レバロング清算、トレジャリー企業破綻の連鎖懸念、Strategyの含み損3.7兆円、メタプラ下落\n- 銘柄: BTC、HYPE、ZEC、BCH、ANT、メタプラネット\n- リンク: https://x.com/sou_btc/status/2128930627198333378 / https://x.com/metaplanet0/status/2128754439343558841 / https://x.com/coin_post/status/2129012678471602622 / https://x.com/BullTheoryio/status/2128928204098564459 / https://cb-terminal.dev/ja/topic/46fbc535-4644-4ecf-aed9-c588930d85ac\n（DEG、nnf、越前）\n\n### 量子コンピュータ脅威と「サトシのBTC」\n- 量子耐性署名への移行で署名サイズが64バイト→2〜3KBに増え手数料上昇、ハードフォークの可能性、サトシのコイン売却懸念\n- 「量子ショック146」というVIX風の指標ネタ\n- リンク: https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707 / https://x.com/yurumazu/status/2129069433599799345\n（越前、だって人間だもの、邪悪なネコ🦀）\n\n### ZECロング論とHYPEの強さ\n- 「ZECの方が期待値が高い」、本格的匿名コインとしての評価\n- HYPEのエアドロなしは英断かバカか（投票は五分五分）、手数料の話、ANTロング×BTCショートが最適ペアだった説\n（nnf、mmk7636、DEG）\n\n### 米株への波及と規制・税制\n- SPX下落、米株が遅れて下げるかの観測、月曜11:00（JST）からの米株23時間取引\n- 税制改正前にクリプトが終わるか、金融庁、2028年の売却予定、SOXL\n（アルエ@あなたのリスニング年齢：７８、DEG、マツ）\n\n### 忘年会ネタと取引所リスク雑談\n- 「忘年会を送別会/解散会に」ネタ、取引所の流出リスク、レジャー創業者の誘拐話、BTC担保・GMO板の高値\n（花咲天使、KANI Stable、DEG）\n\n---\n※コメント数1,855件は12/05 08:28:01より後〜16:32の人間の投稿をスクロールでDOMを数えた概数（Discord検索は未実施、CB Terminalまとめ1件除外、スレッド返信は未確認）。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 1855
+ },
+ {
   "date": "2026-12-05",
   "time": "16:00",
   "videos": [

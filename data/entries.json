@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-06",
+  "time": "08:20",
+  "summary_md": "### 量子暗号FUDとBTC急落、OpenAI・Anthropic共同声明\n- 0:30〜4:00台が中心。BTCは5万割れ→4.1万割れ、「4万割れ必至」の声も。FOMC前の売りに量子ネタが理由付けされたとの見方\n- Binanceの量子対策での資産移動、Bitcoin Coreの量子耐性署名の話題。2:23頃は「底打ち確定」と盛り上がるも情報錯綜（CEOのツイ消し）\n- OpenAI・Anthropicの暗号に関する共同声明（NIST耐量子標準に影響なし、移行を2027年前半に前倒し）\n- リンク: [OpenAI声明](https://openai.com/index/joint-statement-recent-advances-cryptography/) / [Anthropic声明](https://www.anthropic.com/news/joint-statement-cryptography) / [Saylor](https://x.com/saylor/status/2129236686974718114) / [cryptorover](https://x.com/cryptorover/status/2129219124257857753) / [休眠BTC](https://whale-alert.io/dormants/bitcoin) / [Hyperliquidクジラ](https://x.com/bitmexsen/status/2129165990940537104)\n（邪悪なネコ🦀、しろくろべあー🐻、gorillapower）\n\n### 下げ相場のポジションと買い場論\n- 「土日で約20%下落」、ロング意欲、「買い場が近い」「32Kは行かないかも」「年明けに買うか」\n- ETHがFTX破産日の価格を下回った話、HYPE 60ドル、ストラテジー原因説（[リンク](https://x.com/makoto_mura/status/2129055662227525904)）、「本震は月曜」\n（Zaku、サンプル太郎、shu）\n\n### サナエトークン補償とその他銘柄\n- 補償は88.7%完了との情報。STRK・ZEC・nullmaskの話題\n（Yajusenpai.hl、Meclizine、Arcana Aschenbrenner）\n\n### マイニング採算と朝の値動き\n- マイナーの損益分岐点割れ（[リンク](https://x.com/pwt2011/status/2129032278340935900)）\n- 8時台は「あんま下がらなくなった」「底打ちか」。VariationalがOLP Vaultから2,000万ドル移動（[リンク](https://x.com/bythegentleman/status/2129251232183128352)）\n（shu、DEG、gorillapower）\n\n---\n※対象は 00:28:58 より後〜08:27:45。コメント数はスクロールで読み込んだ投稿を投稿IDで重複排除して数えた概数（±3）。BOT（CB Terminal）1件除外、スレッドなし。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 137
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-06",
   "time": "06:10",

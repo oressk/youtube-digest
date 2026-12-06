@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-06",
+  "time": "12:10",
+  "summary_md": "### Claude Duetの配布状況とAIツールの利用枠リセット\n- Duetが届かないという声に、申し込み後2〜3日で届いたという報告が続いた。Teamsアカウントは対象外と判明し、パーソナルプランへの課金を検討する声も出た\n- Antigravity（agy）とGeminiの利用枠リセットを喜ぶ投稿。「最近の作業ではopusよりneonの方が良く、agyの使用量が溶ける」という感想も\n- 安野氏の配信が「使い方がスマートで参考になった」と話題に\n（Ghints、aruru、Gula）\n\n### Hy3D 3.6（Tencent Hunyuan）の画像1枚→3Dモデル生成\n- 画像1枚から3Dモデルを作ったテストを共有: https://fxtwitter.com/Yokohara_h/status/2129060383189332308\n- リリース告知: https://x.com/TencentHunyuan/status/2127381848011731395\n- 生成された機体を「ACのクレスト社みたい」「構造的説得力とロマンを両立したシルエット」と評価\n（TheCat小屋ずん、ｱﾆｿﾝDJほったて小屋）\n\n### イケハヤ氏の非属人YouTube商材とAI製ゲーム論\n- 商材の告知を共有: https://x.com/IHayato/status/2129020436784832615 。「マネタイズがうまい」「煽りでは右に出る者がいない」との声\n- 「解説動画で儲かるならこんなもの売らない」「流行りものの0→1商材で回収するのが本業」と冷めた見方。DEGさんは「1480円の商材が1個売れていくら儲かるんだ」とコメント\n- 「売れないゲームはAIで作ったに決まってる」への返しを共有: https://x.com/HnVdgnc/status/2129165918379094127\n（なぞこい、ADAM、namazu）\n\n---\n*コメント数はスクロールで1件ずつ数えた（Discord検索は使っていない）。BOT/APP投稿0件、スレッドなし。*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 28
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-06",
   "time": "08:20",

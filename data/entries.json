@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-06",
+  "time": "23:59",
+  "summary_md": "### Claude Duet・Sonnet 5.6と利用枠の話\n- Duetの配布は申し込み後2〜3日、Teamsは対象外。Claude Projects・Duetの「effortが低すぎる」不満\n- 夜は「sonnet 5.6 is insane」ポストで盛り上がり、Opus 5.5への不満から早期リリース待望。Gemini・Antigravityの枠リセットのタイミングに「見てるなコイツ」\n（Ghints (ぎんつ)、Gula、ロングパチンカス将軍）\n\n### Gemini/Antigravity CLIでの開発運用\n- Gemini desktopにDriveを接続しリポジトリzipでレビュー・開発を任せる、チャットは枠が減らないがCLIはかなり減る。Gemini 4 Neonのサブエージェント・スウォームのポスト、museの認証ループ解決\n（なぞこい、NINO、てつ）\n\n### 5.4億円チャットボットを1時間で再現・イケハヤ商材\n- 安野氏が行政相談チャットボット相当をライブで約1時間で作った件に「時給5.4億円」など皮肉。イケハヤ氏の非属人YouTube商材には冷めた見方\n（だって人間だもの、なぞこい、Arcana Aschenbrenner）\n\n### ローカルLLM・3D生成・ハードウェア\n- Qwen4-35B-A3Bの日本語混入（ルー大柴問題）にパッチで改善、Hy3D 3.6で画像1枚→3Dモデル、4TB SSDの選び方\n（マイナー次郎、TheCat小屋ずん、ロングパチンカス将軍）\n\n### 個人制作と売上報告\n- 今月の売上100本超えで「AIの餌代を越えた」。museで企画→Gemini改善→Claude実装、絵はNovelAIという制作フロー、画像生成ツールの使い分け\n（パンダマン、連鎖阻止、みよの）\n\n---\n集計: counts.jsonl の 2026-12-06 分の合計（00:10回1・06:10回15・12:10回28・18:10回11・翌00:10回33）。ボット0件、スレッドなし。",
+  "title": "1日まとめ",
+  "comment_count": 88,
+  "daily": true
+ },
+ {
   "date": "2026-12-06",
   "time": "19:00",
   "videos": [

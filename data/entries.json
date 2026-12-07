@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-07",
+  "time": "18:10",
+  "summary_md": "## TikTokの影バン・垢ガチャ問題\n- YouTubeからTikTokへ展開したら1本目から0再生で、影バンを疑う相談。\n- 「一生直らなかったので垢を捨てた」「運営に問い合わせても無駄」「上げ続けたらある時点から伸びた」「TikTokは垢ガチャ」「一度BANされて復活したら再生0回」など、経験談が並んだ。\n（連鎖阻止、おぢおぢさん、なべ）\n\n## YouTubeの非属人チャンネルBANと制作費\n- 渡邊Dの動画「編集費500万円、AIに150万円｜YouTube制作のリアル」の共有：https://youtu.be/sSAUYIc4DAg\n- 「YouTube終わりか…？」として、岐阜暴威さんのポスト（非属人チャンネルのBANは純粋な配信者にはプラス、11月の収益は過去最高）を紹介：https://x.com/gihuboy/status/2129466734755402064\n（なべ、NINO）\n\n## AI業界ニュース（Appleのエージェント向けApp Store・Claude障害・Darioの投稿）\n- AppleがAIエージェント専用のApp Storeを検討しているという報道：https://x.com/polymarket/status/2129635949101613478\n- Claudeの接続エラーは原因が特定され、大半のモデルが復旧したという転送ポスト。「うちのエージェントは問題なかった」との反応。\n- Dario AmodeiのXポスト（AIのガードレールに強く反対する内容）に「要領を得ない長文ポエム」とツッコミ：https://x.com/DarioAmodei/status/2129813875638100084\n（楓、ｱﾆｿﾝDJほったて小屋、gorillapower）\n\n## GPU事情（クラウドGPUのスポット価格崩れ・GTX 970改造）\n- NebiusのクラウドGPU（B300）のスポット価格で、時間貸しの相場がかなり崩れているという話：https://nebius.com/spot-prices\n- 原因は「中国向けGPUの余り」説には懐疑的で、アクセス制限の影響かという見方。「1時間だけ強いGPUを借りて、大型の無検閲モデルに要件定義と設計を任せる」という使い道案も出た。\n- GTX 970を改造して8GBにしたRedditorの話題（https://vxtwitter.com/watagjt/status/2129780669291405585）。「GTX9xxまで高騰するのでは」との声。\n（マイナー次郎、gorillapower、だって人間だもの）\n\n---\n※ 対象：12/07 11:14:06より後〜18:04:04の23件（すべて12/07分）。DOMで1件ずつ数えた（Discord検索は未使用）。BOT/APPタグ付きは0件、スレッドなし。17:11の転送投稿（X転送bot経由、投稿者にBOTタグなし）は1件に含めた。ブラウザがこのページにAI宛ての隠しテキストがあると通知したが、従っていない。DOMとアクセシビリティツリーを検索しても文面は特定できなかった。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 23
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-07",
   "time": "18:00",

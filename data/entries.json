@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-08",
+  "time": "00:10",
+  "summary_md": "### GPUの時間貸し相場と大型モデル\n- nebiusのSpot価格（B300）を見て相場がかなり崩れているとの指摘。中国向けGPUの余剰が原因ではないとの推測も\n- 1時間だけ強いGPUを借り、無検閲の大型モデルに要件定義・設計を任せる案。候補にGLM-5.3\n- https://nebius.com/spot-prices?historyGpus=B300&historyRange=7d&period=7d\n（gorillapower、マイナー次郎、サンプル太郎）\n\n### Grokの自己申告モデル名\n- grokに聞くと「4.7」と答えるのに、grok botは頑なに答えないという話\n（楓）\n\n### GLM-5.3とセキュリティ・AI運用\n- GLM-5.3はローカルで動かすのがきつく、クラウドのルータ経由で試用。「セキュリティが得意」と「儲けるのが得意」は別\n- 「ホワイトハッカーです」詐欺ネタ\n- botでコントラクトをAIに書かせるなら引き出し限定にせよという注意喚起\n（邪悪なネコ🦀、だって人間だもの、TheCat小屋ずん）\n\n### Grok BotとXのブックマーク活用\n- ブックマークをGrok Botが定期実行で読み、別AIにファクトチェックさせて朝刊風にまとめる高校生の使い方が話題\n- ブックマーク整理に使っている人も。いいねも取得でき、過去分まで遡れたとの報告。おすすめ調査までさせる使い方も\n- https://x.com/AM09_21/status/2129878870174449981\n（NINO、namazu@打倒！井村ファンド、wz）\n\n### Qwen4のabliterated版\n- strataのQwen4-35B-A3B-abliterated版が公開。「うんちでした…」との感想\n- https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-Strata\n（NINO、だって人間だもの）\n\n---\n対象: 12/07 18:12〜12/08 0:09（29件＝12/07分27・12/08分2、スクロールで1件ずつ数えた±1〜2、ボット0件、スレッドなし、AI宛て文言なし）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 29
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-08",
   "time": "00:00",

@@ -8,6 +8,14 @@
   "comment_count": 27
  },
  {
+  "source": "deg-stock",
+  "date": "2026-12-07",
+  "time": "12:00",
+  "summary_md": "### 中東情勢：ネタニヤフ退陣報道と原油安\n- ネタニヤフ首相の退陣報道を受け「イラン戦争が終わりそう」「平和上げ」の声。原油安につながるとの見方\n- 軍の参謀長が首相になるほうが怖いという意見や、F16撃墜はフレンドリーファイアだったとの報道（イランの速報どおり）も\n- リンク: https://news.yahoo.co.jp/articles/3049228639afb9509560caf0321158be20c3a81a / https://newsdig.tbs.co.jp/articles/withbloomberg/3137919?display=1\n（DEG、namazu、Gou）\n\n### 日本株：キオクシア急騰と日経の寄り天\n- キオクシアHDがストップ高近くまで買われ、一時12%高。一方で日経・TOPIXは寄り天で下落に転じ、「利上げの確定売り」との見方\n- メタプラネット-12%、リミックスのBTC10億円追加購入、WHIホールディングスは12/15予定の上場を見直し、その後東証上場を取りやめ\n- リンク: https://x.com/u2yamada/status/2129722771215462518 / https://x.com/kokusai_sensei/status/2129725071942148430 / https://fixupx.com/goto_finance/status/2129720122843816407 / https://x.com/KATENAGI/status/2129739203328237689\n（mmk7636、2b2c、Arcana Aschenbrenner）\n\n### 台湾株・NVIDIA調査とLGエナジーへのサイバー攻撃\n- 米台が第三国経由の対中AIサーバ出荷を共同調査、NVIDIAのコンプライアンス調査で台湾加権指数が一時5%安\n- 中国に売れないGPUが市場にあふれてGPU価格が下がる話（「NVDAが死ぬとオルカン民も全員死ぬ」）\n- LGエナジーがサイバー攻撃で全世界の生産を停止、株価5.5%急落。Bloomberg botの便利さも話題に\n- リンク: https://x.com/gihuboy/status/2129742796714303885 / https://x.com/vvsotnikov/status/2129173490997899495\n（mmk7636、namazu、だって人間だもの）\n\n### 米国株の23時間取引開始\n- 11時から板が活発化して日本株・BTCも反転。「いつ寝たらいいんだ」「プレマ時間を意識しなくなる」\n- SBI証券は手数料0.5%（上限22ドル）でアービトラージには向かない、新ルールの収益機会はすぐ消えるといった議論\n（DEG、mmk7636、iamyamada）\n\n### 金・銀の急落\n- 金が「下り最速」で売られ、銀も下落。「金はボスが売ったところが天井」\n（jinSunthai、Gula、sekami0716）\n\n---\n対象: 12/07 05:35:42より後〜12:04:23の157件（Bloomberg(APP)6件除外、スクロールしてDOMで数えた、スレッドは未確認）",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 157
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-07",
   "time": "08:20",

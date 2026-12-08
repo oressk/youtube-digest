@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-08",
+  "time": "18:10",
+  "summary_md": "### GeminiとClaudeの比較・乗り換え談義\n- Geminiアプリは使用枠がなかなか減らず、Antigravity（agy）より多いという声\n- 「Claudeは寄り添ってくれない、解約するか」に「でも彼は優しい」と返す流れ。Sonnetの新版を待つ声も\n- Claude Desktopではsonnet xhighのeffortが30、Claude Codeでは15と表示される。ルーティングの違いを疑う声\n（ziban、なぞこい、てつ）\n\n### 3万円クラスのAIサブスク、コスパ比較\n- ITmedia AI＋「3万円のAIサブスクで最もコスパがいいのは？」を共有 https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/\n- 特典が多いGoogleが最強という意見の一方、YouTube Premium Liteは普通に広告が出る、Google Home PremiumはNest Camを使う人向け、という指摘\n- 「特典をLLMの利用枠に替えられるなら」「Gemini ProでYouTube Premiumにできるアドオンが安ければ」という要望\n（mmrr、だって人間だもの、なぞこい）\n\n### その他\n- X投稿の共有 https://vxtwitter.com/riazhossanisman/status/2130123354296533126 、「岐阜暴威」の雑談\n（だって人間だもの、カメ）\n\n*対象は12/08 11:24:46〜13:49の13件。スクロールで1件ずつ数えた。ボット0件、スレッドなし。13:50以降は投稿なし。*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 13
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-08",
   "time": "18:00",

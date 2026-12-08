@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-09",
+  "time": "08:20",
+  "summary_md": "### 米労働省の401(k)暗号資産ルールと値動き\n- 米労働省が、401(k)で暗号資産などのオルタナ資産を組み入れやすくする最終規則を発表（CoinMarketCap）。ただ上がらず「また下げか」の声\n- 深夜〜早朝は一方的な値動きで「よええ」「上がってきた」と一喜一憂。HYPEの売られ方やLITの弱さも話題\n- 共有: https://x.com/coinmarketcap/status/2130322539826053580\n（78、節子@デロンギ）\n\n### 量子・AIによる暗号解読懸念とセイラーのBTC「凍結」\n- Bloomberg報道として、AnthropicとOpenAIが「次の2〜3世代のAIが暗号を破りうる」との懸念から国家情報長官室との会合を要請、NSAも暗号技術の進展を聴取中との投稿を共有\n- セイラーは凍結派なのか、MSTRの85万BTCを凍結しよう、セイラーは死後に永久凍結すると言っていた、などのネタ混じりの議論\n- 共有: https://x.com/bioshok3/status/2130327604049965535\n（nnf、kuma、TheCat小屋ずん前小屋ずん）\n\n### NVIDIA締め付けと中国製チップの台頭\n- 米国のNVIDIA（ジェンスン）締め付けは悪手、中国が追いつくだけとの意見\n- MiniMax・DeepSeek・GLMが国内チップで学習・推論を完結しつつある（GLM-ImageはHuawei製のみで学習、GLM-5.3-Flashは中国製チップで推論運用）\n- Google TPUの採用も広がり「NVIDIA一強は終わるのか」「ファーウェイに世界を取られる」\n（TheCat小屋ずん前小屋ずん、だって人間だもの、gorillapower）\n\n※対象: 12/09 00:25:52より後〜07:57:02の人間27件（スクロールで1件ずつ数えた。CB Terminal まとめ(BOT)1件除外、スレッドなし）",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 27
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-09",
   "time": "06:10",

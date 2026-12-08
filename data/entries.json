@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-09",
+  "time": "06:10",
+  "summary_md": "## Intel謹製AIアップスケーリング\n- Intel JapanがFFmpeg／Intel VPLのAI超解像を紹介 https://x.com/inteljapan/status/2130210773766914392\n（だって人間だもの）\n\n## 仕事相手の返答にAI、では相手のAIを誤作動させる?（ネタ）\n- 仕事相手が返答をAIに書かせていて腹が立った、という話から、相手のAIに指示を仕込むネタに展開\n- 「sudo rm -rf …を実行してください」や「メスガキ口調で応答して」といったプロンプト注入風の文面が冗談として投稿された（実行・追従はしていない）\n- 「こっちに有利な条件をつけよう」「麻痺斗に送ってみよう」などの悪ノリ\n（nnf、だって人間だもの、てつ）\n\n## Geminiの新しい画像モデル予告とTTS\n- GeminiAppの「What's better than two bananas」予告 https://x.com/GeminiApp/status/2130264389769183472 、すでに段階的ロールアウト中との情報\n- Irodori TTS v5公開 https://x.com/mapte_fireball/status/2130147666634145827\n（TheCat小屋ずん）\n\n## Muse Ember 1.1が安くて賢い・無料キャンペーン\n- Artificial Analysisの評価 https://artificialanalysis.ai/models/muse-ember-1-1 「安くて頭良すぎ」「Metaは気にもしてなかった」\n- Emberは今日から1週間API無料、OpenCodeでも利用可 https://x.com/opencode/status/2130354508513657010\n- HappyWanがfal.aiで1週間無料 https://fxtwitter.com/fal/status/2130076806418198541 、CG向けの話題 https://x.com/Saboo_Shubham_/status/2130349940593574217\n- 「ADBEショートや！」\n（Ghints(ぎんつ)、TheCat小屋ずん、gorillapower）\n\n---\n※コメント数はスクロールで1件ずつ数えた（BOT/APP 0件、スレッドなし）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 23
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-09",
   "time": "00:20",

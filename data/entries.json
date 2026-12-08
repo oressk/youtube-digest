@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-09",
+  "time": "00:10",
+  "summary_md": "対象: 12/08 13:50〜23:47（108件、すべて12/08分）\n\n### Gemini Neon・Sonnet-Next・各社AIの利用枠とコスパ\n- Vertex AIの付帯10ドル枠は一瞬で消える。NEON・6.1-Sol・Opus 5.5はサブスクの「200ドルタスク/月」でほぼ同じ働き、Fable 5.2は高すぎるという見立て（[ITmedia](https://www.itmedia.co.jp/aiplus/article/2612/08/2000003802/)）\n- Sonnet-Nextの強さに驚く声。Opus 5.6は11/24〜26だけ来ていたらしく、そのときもっと使えばよかったという後悔も\n- Carbonは AI PROでもすぐLimitになり、溶かしてからはNeonしか使っていない。一方でCarbonにClaude.mdを整理させたら良かったという声\n- Gemini 4 Neonは最高だと思ったらスパゲッティコードができた。APIとサブスクで中身が違うのはGoogleクソでは、という不満。Antigravity Ultra/Proの[噂ポスト](https://x.com/voidJan/status/2129951818117677311)、Nano Banana 3の[リーク](https://x.com/pankajkumar_dev/status/2130181131735859646)も\n- 学割でAIを使う話（[ポスト](https://x.com/tyappi_kosen25s/status/2129827218214015137)）から、大学でもらえるトークンのtier表で進学先を決める・放送大学に行く人が増えるというネタに\n（namazu、Gula、てつ）\n\n### あばねちゃん降臨とYouTube動画づくり\n- あばねちゃんが登場し「キオクシアの動画がよく回る」「石田三成のINMUKINGを作っている」。ノウハウ質問し放題だと盛り上がる\n- テンプレミームは伸びるがBANが怖い、AI動画のポン出しは非属人要素がなくBANされそうという懸念。著作権を無視した動画への不安も\n- 最近YouTubeのコメント欄にGIFが増えた（GPTでGIFが作れるようになったため？）。Claudeが国会図書館で調べて作った[ランキング動画](https://youtu.be/cMkgCGoVB2E)、[作ってみたい動画](https://www.youtube.com/watch?v=qV0aezH6Aj8)・[THE FINAL RHYTHM GAME](https://youtu.be/5_BcAyLL-L8)の共有\n（あばねちゃん、なぞこい、mmrr）\n\n### Claude Code・CLIまわりと開発の小ネタ\n- 2026年にもなって黒いターミナルでClaude Codeを使うのはなぜか、という疑問。GUI派（画像で指定しやすい）とデスクトップ版のデザインセンスを推す声\n- Claudeは古いADRやgit履歴に引っ張られる。機密情報を一度でもpushしたらアウト\n- 日本の法律をLean4で書いた[リポジトリ](https://github.com/lexifina/global-law/tree/main/japan)、AndroidのADB権限やtelnetでAIに機器を解析させる遊び、メディア整理ツールの[ポスト](https://fixupx.com/timourxyz/status/2130049568788427189)\n（Gula、NINO、namazu）\n\n※件数はスクロールして1件ずつ数えた（±2）。BOT/APPは0件、スレッドなし。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 108
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-09",
   "time": "00:00",

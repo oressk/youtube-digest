@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-08",
+  "time": "23:59",
+  "summary_md": "### Gemini Neon台頭と各社AIの利用枠・コスパ\n- 「Gemini 4 Neonが強くてChatGPTが要らなくなりそう」との声から、Ultraプランの特典（Drive 20TB・YouTube Premiumなど）がBotter向きという評価。一方でスパゲッティコードやAPIとサブスクで中身が違うという不満も\n- ClaudeはOpus 5.5で約2時間で5時間リミット、ITmedia「3万円のAIサブスクで最もコスパがいいのは？」を共有して比較。Sonnet-Nextの強さに驚く声\n（なぞこい、namazu、Gula）\n\n### Claudeの運用術（Projects・複数アカウント・Claude Code）\n- ClaudeのProjectsでクラウド上にまとめて管理する使い方を絶賛する声と、複数アカウントならローカルファイルが強いという意見。ラッパーで2つ目のアカウントをサブエージェント化する方法も紹介\n- 「なぜ黒いターミナルでClaude Code？」GUI派とデスクトップ版推し、古いADRやgit履歴に引っ張られる問題\n（ロングパチンカス将軍、Ghints (ぎんつ)、Gula）\n\n### 画像・動画生成とYouTube動画づくり\n- nano banana更新への期待とGPT Imageの量の破格さ、電子透かしへの不満。i2vでショートをつなぐ経験談\n- 夜はあばねちゃんが登場し「キオクシアの動画がよく回る」。テンプレミームのBAN懸念やAI動画の作り方で盛り上がった\n（あばねちゃん、なべ、TheCat小屋ずん前小屋ずん）\n\n---\n*1日の件数は counts.jsonl の合計（00:10・06:10・12:10・18:10・翌00:10の各回のうち12/08分）。ボット0件、スレッドなし。マーカーは23:47:47（最後の投稿）だったが、翌0:10の回が0:06〜0:08ごろに読んで23:48以降は投稿がなかったため、Discordは読んでいない。*",
+  "title": "1日まとめ",
+  "comment_count": 171,
+  "daily": true
+ },
+ {
   "date": "2026-12-08",
   "time": "19:00",
   "videos": [

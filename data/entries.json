@@ -8,6 +8,14 @@
   "comment_count": 23
  },
  {
+  "source": "deg-stock",
+  "date": "2026-12-09",
+  "time": "06:00",
+  "summary_md": "### エヌビディア・MEGASPEEDの密輸疑惑と半導体\n- 米司法省がMEGASPEEDによるNvidiaチップ密輸ほう助を主張（Bloomberg/AP）。SMCIは2025年2月にMEGASPEEDを取引停止済みとの転送も\n- 公聴会でJensen Huangを追及した上院議員23人中19人がAnthropicから献金を受けていたというKalshiの投稿（x.com/Kalshi）\n- 「エヌビ vs ANT」の構図か、ANTのチップはGoogle TPU側という見方（tradingview.com、Benzinga記事）、TPUも結局TSMCで資源の食い合い、という議論\n- 公聴会でエヌビが負けるならAI・半導体の見方を変える必要あり、という声（gorillapower、NINO、kuma）\n\n### ANTの乱高下とAnthropicの暗号解読禁止\n- ANTが夜中に上がり、また下げる。「再暴走あるか」\n- AnthropicがClaudeを暗号解読の新手法づくりに使うことを禁止（Bloomberg）。OpenAIとAnthropicは量子耐性の実装に協力すべき、という声も（越前、トランプの出口、shu）\n\n### 米国市場の下げとトレードの話\n- 「アジアは嘘つき」、毎日ひどい値動きだという嘆き。QQQのプットを買ったつもりがコールだった失敗談\n- SMMTは全部なくなった（出来高が原因）、ハイリキの天然ガスFRが年率1500%（jugulis、Cryptron、asterKitten）\n\n### その他ニュース・リンク\n- 仏首相が社会保障法案の採決を回避、VWが約7,500人削減で約35億ドルの費用、Lululemonが靴事業から撤退しFY EPS見通しを下方修正、シティの同意命令継続、Culper ResearchのAppLovin($APP)空売り（Bloomberg・X転送bot）\n- 「ジム・クレイマーが前回生放送中にキレたのはリーマン直前」という投稿（x.com/hirosetakao）（分散化された新垣結衣）\n\n_コメント数はDOMをスクロールして1件ずつ数えた（±2）。Bloomberg・X転送botのAPP投稿17件は除外、スレッドなし、AI宛ての文言なし。_",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 27
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-09",
   "time": "00:20",

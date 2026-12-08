@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-08",
+  "time": "12:10",
+  "summary_md": "### Gemini Neon／Ultraプランの評価と各社AIの使い分け\n- Gemini Neonは税金まわりの整理や動画・画像の加工で評価が高く、「Opusが使えないと思い始めた」という声も出た\n- Ultraは特典（Googleドライブ20TB、YouTube Premium 6アカウント、Colab 1000CUなど）がBotter向きでコスパが良いという意見。Claude Ultra x20からの移行を考える人もいる\n- Claudeの3,000円プランはOpus 5.5を回すと約2時間で5時間リミットに達する。アーティファクトは優秀。3Dモデリング用途ではOpusが外せないという声\n- 研究系はどの最上位モデルもミスをするので、他社モデルにチェック役を任せるマルチブランド・マルチエージェントになるという指摘\n- YouTubeチャンネル運用での例：Claude 200ドルプランでカツカツ、Google AI Proでギリギリ、GPT Imageは20ドルで足りる\n（炎髪灼眼のほったて小屋 🏚️、なぞこい、TheCat小屋ずん前小屋ずん）\n\n### 画像生成と動画づくり（nano banana・GPT Image）\n- nano bananaが更新されればChatGPTから客を大きく奪う決定打になる、という期待。一方でGPT Imageは作れる量が破格なので切らないという声\n- GPT Imageは電子透かしのせいで手直ししにくいという不満\n- 以前は1枚の画像を5秒の動画（i2v）にしてつないでショートを作っていたので枚数が必要だった。今はSeedanceなどがあっても元の画像は大事、という経験談。img2imgで修正する派もいた\n（なべ、TheCat小屋ずん前小屋ずん）\n\n### Claudeの複数アカウント運用とSonnet-Nextの噂\n- projectsの作業場所をローカルに固定し、ラッパーを作って2つ目のアカウントにサインインする。1つ目のアカウントからサブエージェントとして作業を切り出させる方法の紹介（「規約上もオッケー」との説明）\n- Sonnet-NextがBlenderでコードだけを使ってモデリングしたという投稿の共有：https://x.com/Angaisb_/status/2130043331099177007\n（ロングパチンカス将軍、Ghints (ぎんつ)）\n\n### その他\n- Claude Opus・Codex・agyにAVの全歴史の調査を頼んでいるという話に「BANされそう」とツッコミ\n- XのOfficial Streaming Partnersの紹介：https://x.com/XCreators/status/2129986879978102812\n（ADAM、gorillapower）\n\n---\n対象：12/08 04:58:59より後〜11:24:45の42件。スクロールして1件ずつ数えた（BOT/APPは0件、スレッドなし）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 42
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-08",
   "time": "08:20",

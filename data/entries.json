@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-09",
+  "time": "00:20",
+  "summary_md": "### 相場の動きと「底打ち」議論（16:44〜19:30）\n- 夕方は下げ止まりからじわじわ上げて急に全戻し、というパターンへの愚痴。BTCは4.7万ドル台前後、「48k」の攻防\n- 「Bybitが最後に爆発して底になる」説、2023〜24年に似た動きとの声、MMの損失を心配する話も\n- 話題の銘柄：BTC、にゃー（NYAA）、ALGO、STRK、PEPE（強い）、NEAR、ZEC、HYPE\n（節子@デロンギ、John_Joh、Haru_imori）\n\n### 量子耐性（量子パニック）雑談（17:12〜19:00）\n- 量子耐性の記事が多すぎて「記事の耐性が先につく」とのネタ。ダイソン球の冗談も\n- 「どうせ全部に実装される」「量子耐性をつける前に価値がなくなるコインがほとんど」との見方\n（John_Joh、ない、gorillapower）\n\n### bot・AI・需給（19:40〜22:10）\n- くればサブ氏のbot利益1億円超え：https://x.com/clevloger_sub/status/2130217267980095586\n- にゃー氏のAnthropicセキュリティリスクヘッジ論：https://x.com/crypto_nyaaa/status/2129053114145886572\n- CMEのBTC先物建玉が約3年ぶりに50億ドル割れ（Velo）：https://x.com/velo_xyz/status/2130264431791952072 →「ETFが吸収し個人は売り尽くしたか」\n- HYPEは$60に11万HYPEの売り壁。XTEN・HYPE²は板が薄い。DATが生き残っていることへの不満、「出口48万ドルチキンレース」\n（サンプル太郎、John_Joh、だって人間だもの）\n\n### 年末BTC価格予想とセイラーのQuantum Panic論（22:34〜23:59）\n- SOU_BTCの「2027年元日のBTC価格当て」企画：https://fixupx.com/SOU_BTC/status/2130288933938622506 （回答は10万・12万・3万ドルなど）\n- セイラー「Quantum Panicの皮肉」：https://x.com/saylor/status/2130304706975072369 。本丸は「サトシのBTCを凍結するか」で、セイラーは凍結派らしい：https://x.com/saylor/status/2129651315781316977\n- セイラー破綻を願う心理の是非、4万ドル台でのMorpho大規模清算の話\n- Keith（keith_market）のシティ・ポジショニング：https://fxtwitter.com/keith_market/status/2130307978444382593\n（サンプル太郎、nnf、jaga）\n\n### グレースケール予告とアブダビ取引所（23:56〜00:25）\n- Grayscale「Something is coming soon... 12.9」：https://x.com/Grayscale/status/2130293864191885602 →「HYPE ETFか」\n- アブダビ証券取引所（ADX）にBTC・ETH信託商品が上場との資料：https://apigateway.adx.ae/adx/cdn/1.0/content/download/6218687 →「油パワー」「BTCはハラーム？」\n- 0:11「下げ再開」、「上がるふりして一瞬で下げるのが怖い」\n（gorillapower、nnf、節子@デロンギ）\n\n---\n対象：12/08 16:18:50より後〜12/09 00:25:52の116件（12/08分99・12/09分17、DOMをスクロールして1件ずつ数えた、CB Terminal(APP)2件除外、スレッドなし）",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 116
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-09",
   "time": "00:10",

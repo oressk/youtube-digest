@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-09",
+  "time": "16:20",
+  "summary_md": "対象: 12/09 07:57:02 より後〜16:26:25（人間123件、BOT 1件除外）\n\n### XPL崩壊・Stable系トークンの不調\n- Plasma XPLが急落、Discord閉鎖と上位ティア必要トークン増が話題（https://x.com/btcsleep/status/2130451305013612775）\n- Stableも3月にプライベートセール組のロック解除で同じ道か、「ステーブル系は全滅」との声\n- 「世界的CEX破綻まであと6日」ネタ、Bybit破綻ポストは2年に1回流れる、との冷めた反応\n（Albert、KANI Stable、ハムスター将軍）\n\n### GameStopのBTC全量売却・ETFフロー\n- GameStopが3,858 BTC（約3.29億ドル）を平均85,200ドルで売却（Lookonchain: https://x.com/lookonchain/status/2130483183066247553）、「ナイス損切り」\n- 12/8のBTC現物ETFは +4.18億ドルの純流入（IBIT +1.36億、FBTC +2.98億、GBTC −0.11億）（https://x.com/thepfund/status/2130538384276025789）→「下ネタ底」「サンタラリー」と盛り上がり、2017年「血のクリスマス」の回想も（https://x.com/Nishi8maru/status/1341030469362540544）\n- 仮想NISHI氏の現在のポジションへの疑問\n（DEG、邪悪なネコ、キム氏）\n\n### 決済L1「テンポ」の量子耐性連合\n- Coinbaseなど28社と量子耐性へ移行、2027年Q1までにインフラ移行計画（CoinPost: https://x.com/coin_post/status/2130491371613978880）\n- 名前から下ネタ大喜利で盛り上がる、テザー不参加の指摘も\n（nnf、John_Joh、邪悪なネコ）\n\n### Cloudflare FUD騒動\n- Cloudflare幹部の発言で同社株高・クリプト安→クリプト民が $NET のFUDで報復、「治安が悪すぎる」（https://x.com/based16z/status/2130473827427926368 、https://x.com/gumsays/status/2130451845978153052 、https://x.com/eastdakota/status/2130185082015305914）\n（ハムスター将軍、Do Kwon(1st year in prison)、gorillapower）\n\n### その他・相場\n- Manic Flash Optionsのトレード大会結果発表（優勝150 USDC）\n- 「2週間後にサトシの正体を明かす」投稿→毎週違う人が言っているので無視、とのツッコミ\n- CPI/FOMC待ちで横ばい見通し→16:08ごろBTCが垂直上げ、「上げたら売る勢が多い」「時間かけて4万ドル割れでいい」と拮抗、ニュースは特になし\n- メタプラネットを買ったという報告も\n（Haru_imori、John_Joh、DEG）\n\n※件数はDiscord検索ではなくスクロールで1件ずつ数えた値（±数件）。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 123
+ },
+ {
   "date": "2026-12-09",
   "time": "16:00",
   "videos": [

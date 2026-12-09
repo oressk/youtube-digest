@@ -33,6 +33,15 @@
   "daily": true
  },
  {
+  "source": "deg-crypto",
+  "date": "2026-12-09",
+  "time": "23:59",
+  "summary_md": "### BTCが5万ドルを回復、ショートが焼かれる\n- 16時台の垂直上げから、夜にかけて再び急騰し23:39に50kを突破。HYPEも強い\n- 「55〜56kに清算が溜まっている」「50kを超えたら52kで売り」「FOMCで40k台に戻りそう」と見方が割れる\n（Haru_imori、KANI Stable、サンプル太郎）\n\n### ETFフローとGameStopのBTC全量売却\n- 12/8のBTC現物ETFは+4.18億ドルの純流入で「サンタラリー」の声。GameStopは3,858BTCを平均85,200ドルで売却し「ナイス損切り」\n- 米労働省の401(k)で暗号資産を組み入れやすくするルールや、メタプラネットの米国事業開始も話題\n（DEG、邪悪なネコ、78）\n\n### 量子・AIによる暗号解読懸念とFUD\n- AnthropicとOpenAIが「AIが暗号を破りうる」として当局との会合を要請したとの報道。決済L1「テンポ」とCoinbaseなど28社の量子耐性連合も\n- 「量子コンピュータ13台でBTCを21秒で解読」系のポストには「カスすぎるFUD」とツッコミが相次ぎ、のちに削除。セイラーのBTC「凍結」をネタにした議論も\n（nnf、MaskJiro、サンプル太郎）\n\n### XPL崩壊・Stable系の不調とCloudflare FUD\n- Plasma XPLの急落とDiscord閉鎖を受け「ステーブル系は全滅」の声。Bybit破綻のうわさには冷めた反応\n- Cloudflare幹部の発言でクリプトが売られ、クリプト民が$NETのFUDで報復する騒ぎに\n（Albert、KANI Stable、ハムスター将軍）",
+  "title": "1日まとめ",
+  "comment_count": 507,
+  "daily": true
+ },
+ {
   "date": "2026-12-09",
   "time": "19:00",
   "videos": [

@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-09",
+  "time": "23:59",
+  "summary_md": "### Nano Banana 3の衝撃と活用\n- レイヤー分け、法線マップ・深度マップの算出、Real Pixel Artまでこなす「目の良さ」に驚きの声。「A」だけ作れば手書き風フォントができる？という話も\n- パーツ分けと深度マップでLive2D風アバターや疑似立体化を作るデモで盛り上がる。ゲームの試作や、ガクガクするフォント（GakugakuShiver.otf）の自作も\n（NINO、ハムスター将軍、TheCat小屋ずん）\n\n### 利用枠・プラン選び・アカウントBANの不安\n- 学生ProからGoogle AI Ultraに上げるべきか（特典を見るとbotterにはお得）。「5時間で14枚」などすぐ上限に達し、ChatGPTはまだ手放せない\n- Computer useで自動化するとGoogleアカウントがBANされ、Gmailの資産が全滅するのではという不安。ちゃんとやるならAPI\n（炎髪灼眼のほったて小屋、ハムスター将軍、てつ）\n\n### Sonnet NextとAIまかせの開発\n- Sonnet Next（effort: max）でブラウザで動く3Dモデリングを作ったらかなりの出来。ただし有機物は苦手\n- 「PRもマージもAIで、人は見た目チェックだけ」。tmuxでClaudeとGeminiに反論させ合う使い方、Gemini製アプリに脆弱性が多数という話も\n（てつ、なぞこい、bellwood）\n\n### Muse Ember 1.1・TTSなどの新ツール\n- Muse Ember 1.1は安くて賢く爆速、1週間API無料。Irodori-TTS v5の公開とv4.1との声の比較\n- Slay the Spire 2をAIで攻略して勝率99.8%、YouTubeの制作費のうちAIに150万円という動画も話題\n（TheCat小屋ずん、YOU、Ghints(ぎんつ)）\n\n### AIに雑な仕事をさせる人問題（ネタ）\n- 返事をAIに書かせる仕事相手や、夜中にAIまかせで的外れなSlackを送ってくる人への不満。「夜中なのは許すけど、中身が的外れなのはアウト」\n（nnf、てつ、hexe）",
+  "title": "1日まとめ",
+  "comment_count": 354,
+  "daily": true
+ },
+ {
   "date": "2026-12-09",
   "time": "19:00",
   "videos": [

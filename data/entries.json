@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-09",
+  "time": "12:10",
+  "summary_md": "### Nano Banana 3の活用（レイヤー分け・Live2D風アバター・GPT-image比較）\n- Nano Banana 3でのレイヤー分け紹介に「待望のやつが来た」との反応 https://fxtwitter.com/yugen_matuni/status/2130368934604054936\n- パーツ分け＋AntigravityでLive2D風アバター作成 https://x.com/de_nier_ai/status/2130450398960091426\n- GPT-image 2.6との比較 https://fxtwitter.com/maxxmalist/status/2130352597064466925 / https://fxtwitter.com/ZondarkAI/status/2130381504899666001\n- 無料枠は顔だけ作ってもすぐ制限。APIなら1枚5円程度か、ノベルゲーが作り放題、足りないのは人間の発想側、という話に\n（TheCat小屋ずん、みよの、なぞこい）\n\n### Muse Ember・Enpitsu-JA・YMM4などのツールとサブスク事情\n- Muse Ember 1.1はLuna/Haiku並みの位置づけで、安くて性能が良く、謎に爆速。ただ使っている人は少なそう\n- Enpitsu-JAのアップデート https://x.com/sa38_aojiru100/status/2130190115347853611 、YMM4_with_AI https://x.com/tarutaru247/status/2130237411536019619\n- GPTにも（新ドメインからの）メールが届いた話。Gemini Proの720円は学生限定で、Workspace Standardの方が安いか。ChatGPTは当分手放せない\n（YOU、wz、Ray）\n\n### YouTube制作の裏側とAI費用\n- 渡邊Dの「編集費500万円、AIに150万円」動画 https://youtu.be/sSAUYIc4DAg 。大手チャンネルの裏方の多さに驚く声、APIでの支払いはもったいないとの指摘\n- NanoBanana3＋Neonで2Dゲームを作る流れ。収益ならローカルLLMでのエロコンテンツか、という雑談\n（YOU、なぞこい、ADAM）\n\n### ゲームAI・TTSの話題\n- 『Slay the Spire 2』をAIで攻略して勝率99.8% https://automaton-media.com/articles/newsjp/20261209-483584/\n- Irodori-TTS v5とv4.1の声の比較 https://fxtwitter.com/OKAI_inin/status/2130428829894381781 で盛り上がる\n（TheCat小屋ずん、邪悪なネコ🦀、ADAM）\n\n※コメント数はスクロールして数えた（本文なしの投稿の扱いで±数件の誤差あり）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 60
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-09",
   "time": "08:20",

@@ -8,6 +8,14 @@
   "comment_count": 147
  },
  {
+  "source": "deg-stock",
+  "date": "2026-12-09",
+  "time": "18:00",
+  "summary_md": "対象: 12/09 12:03:59 より後〜18:02（人間 約120件、Bloomberg APP投稿8件は除外、スレッドなし）\n\n### NOT A HOTEL（NOTA）上場初日の失速と周辺の話\n- 公開価格1,430円→初値1,337円→終値1,176円（時価総額939億円）。日中に1,250〜1,300円付近まで戻す場面もあったが失速\n- 「ビジネスモデルが古い」との見方。法人で買って個人へ安く譲渡する使い方は税務で否認リスクが大きそうという指摘\n- 弟子が全員辞めた鮨屋とのコラボ（8万円/人）の話題。NIGO・裏原宿系ブランド（アトモス、human made、アンダーカバー）の売却や上場が続いている、という余談\n- リンク: https://x.com/sou_btc/status/2130461209711522034 / https://kabumatome.doorblog.jp/archives/66033997.html / https://x.com/moja99758134/status/2130539299007529141\n（namazu、2b2c、サンプル太郎）\n\n### ドル円161円台と円安への対応\n- ドル円は160.99→161.1。「止まらない」の声。日銀・植田総裁が15時から参院特別委に出席\n- ロイターのマクロスコープ「強まる円安、介入機運は高まらず」。白井さゆり教授の「円安阻止の姿勢を発信しきれていない」に「精神論」「気合が足りない」とツッコミ（片山さつき財務相をネタにする流れも）\n- FTの記事：日本が米国から5,500億ドルの資金拠出を求められ、ラトニック氏に抗議\n- リンク: https://www.reuters.com/jp/opinion/AJ3TF6EP6ZJHRKGVJN3UH725WM-2026-12-09/ / https://www.ft.com/content/2c1aacb3-bc09-496a-b599-cbe311c941e0\n（くまさんドル円、越前、wz）\n\n### FOMC前の様子見と日本株・個別のニュース\n- 日経平均の日中値幅は546円で、5月1日以来の狭さ。「誰も株やってない」。NVIDIAの10-Q、FOMC、Broadcom決算を織り込んで東証が開き、翌日はMSQ\n- 東電の外部資本提携はKKRとブラックストーンが有力（ロイター）。EQTがカカクコムへのTOB価格を3,750円に引き上げ。エニーカラー（5032）が今期経常を230億円に上方修正。FOLIOのIPO価格は780円。赤ちゃんヘルメットのBerryは上場中止\n- ベクトル（6058）の創業者が退任。株担保ローンが返せず別荘を売却という話題\n- メタプラネットが Superplanet 優先株の新株予約権を行使\n- リンク: https://x.com/stock_unknown/status/2130512772219937173 / https://s.kabutan.jp/stocks/5032/news/k202612090008/ / https://x.com/suan_news/status/2130552636973957477 / https://x.com/dylanleclair/status/2130525249922023705\n（mmk7636、無漏のkanji、jugulis）\n\n### 半導体まわり：NVIDIAは「中小企業」ネタ、メモリ価格、Cloudflare\n- 「NVIDIAは昔ゲーム用半導体を売る中小企業だった」というテレビの発言で大喜利（SONY・Appleも中小企業だった、など）\n- 文春「エヌビディアの中国女スパイ疑惑企業にソフトバンクが出資」\n- Shen氏「DRAMとNANDのスポット価格は下がり始める」に、NANDの下げがひどいとの反応\n- Cloudflareの障害のウワサは組織的な風説の流布では、という議論\n- リンク: https://x.com/kabutociti/status/2130516992717390315 / https://x.com/shenmacro/status/2130580087993156075\n（juiCYMod、hexe、gorillapower）\n\n### その他\n- ハイイールド債は2か月前の急落から戻っていない。GS・JPMなどの2027年見通しのまとめ（https://x.com/RohOnChain/status/2130371698428158378 ）\n- 銀は登録在庫の推移がバブル並みで、リースレートが主導（https://x.com/AlstxRoemeria/status/2130431080327201168 ）\n（きょ、無漏のkanji）\n\n※コメント数はスクロールで数えた概数です（Discord検索は使っていません）。",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 120
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-09",
   "time": "16:20",

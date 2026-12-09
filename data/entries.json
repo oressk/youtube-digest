@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-09",
+  "time": "18:10",
+  "summary_md": "### AIで雑な依頼をする人問題（Slack）\n- 夜中にAIまかせで的外れなSlackを送ってきた人に怒ったら謝られた、という話\n- 「夜中なのもノールックなのも許すけど、中身が的外れなのはアウト」で落ち着いた。AIを信頼しすぎる段階の人にありがち、という声も\n（nnf、てつ、hexe）\n\n### Google AI Ultra（学生プラン）の元は取れるか・CLIでのエージェント運用\n- 学生ProからUltra（月14,500円）に上げるべきか。GCP・Colab・Drive 20TB・YouTube Premium 6アカウントなどの特典を見ると、botterにはかなりお得という評価\n- tmuxでClaudeとGeminiに会話させて互いに反論させる使い方（同じモデル同士だと間違える箇所が似るため）。GUIかCLIかの好み、Antigravity CLI／gemini-api-cliの話\n- 複数エージェントをまとめるツールとしてPaseo・T3・Orcaの名前。リンク: https://paseo.sh/ 、https://github.com/google-gemini/gemini-api-cli\n（炎髪灼眼のほったて小屋、bellwood、Gula）\n\n### Nano Banana 3でフォント作り・家族の記録をデジタル化\n- Nano Banana 3は「A」だけ作れば残りの文字も生成できる？（https://youtu.be/Np09kWcQXzU）。母の手書き風フォントや、亡くなった祖母の日記からフォントを作るアイデア\n- 祖母の家を取り壊す前にiPhone（LiDAR付きのPro）とScaniverseで3Dスキャンし、Geminiでツアー動画にしたら喜ばれた話\n- 日記やライフログを残せば人格をコピーできる？という雑談。マイクロソフト社長がAI同士の「人間に理解できない言語」での対話に警告したというニュースも（https://news.yahoo.co.jp/articles/b1c2e17c68d76ed108a1eafa2b3e2d4a4e7147ef）\n（NINO、juiCYMod☕デロンギ当確、DEG）\n\n### Sonnet Next（サイレントな5.6？）のモデリング力\n- Sonnet Next（effort: max）に1〜2時間でブラウザで動く3Dモデリングを作らせたらかなりの出来。ただし生き物などの有機物は苦手らしい\n- 新しいセッションではNextに当たらなくなった。Opusはトークンを食うので、Sonnet maxで作業するほうがいいかという議論\n- 「PRもマージも全部AIで、人は見た目チェックだけ」「人間が勝てるのは目で見てボタンを押すことくらい」という声\n（てつ、なぞこい、NINO）\n\n---\n対象: 12/09 12:01:59より後〜18:01:30（人間の投稿147件、BOT/APPは0件、スレッドの返信なし）。※件数はスクロールして1件ずつ数えたもの",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 147
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-09",
   "time": "16:20",

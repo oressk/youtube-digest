@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-11",
+  "time": "00:10",
+  "summary_md": "### Gemini（Neon）のバイブコードで脆弱性が見つかった話とモデル差\n- 後輩が前のGeminiモデルでバイブコードしたシステムを、Neonでスキャンしたら脆弱性が大量に見つかった\n- 「Neon以前か以後かで話が変わる」「指示しないことはしないAI」「effortの設定でも変わりそう」\n- Claudeの複垢はグレーという話も出た\n（楓、炎髪灼眼のほったて小屋、namazu）\n\n### 「やりたいことが枯れた」雑談\n- 「儲けたい以外にやりたいことがない」「リセット祭りでやり尽くして、しなしな状態」\n- 「AIはツール。やることがなければ放っておく。トークンを使わなきゃという焦りが一番よくない」\n（DEG、ハムスター将軍、サンプル太郎）\n\n### Nano Banana 3の活用事例（漫画・3DCG・アイコン）\n- StudioYebisuのNano Banana 3活用まとめ、うつごろう氏のNano Banana 3短編漫画（キャラの一貫性は高いがコマ割りはまだ）、かぶまる氏のBlender＋Three.js映像\n- 2Dキャラ自動モデリングOSS（LivLiv-R3-NB）、「Claudeがブルームバーグ端末を再現」のX投稿\n- DEGさんのアイコンをNano Bananaで「ぬるぬる」にして遊ぶ\n- 「ナノバナナ目当てでUltraにしてClaudeを1つ解約しよう」\n（ハムスター将軍、だって人間だもの、DEG）\n\n### Live2D化・2.5D・立体化\n- pengx17氏のLive2D自動生成、live2d-workflow.pages.dev（サンプルが豊富）\n- Nano Banana 3の2.5D視差動画Skill、Nano Banana 3＋ClaudeでBlender、GPT 6.3 Astra＋Three.js\n- 炎髪灼眼風の立体化は難しい、「Live2DにしてVTuberになれるのか」\n（ハムスター将軍、NINO、だって人間だもの）\n\n### Gemini・Googleの混雑とエラー\n- agyもColabも混雑で使えない、Geminiがエラー続き\n- 「Claudeなら叩かれるのにGoogleなら許される」「GPUを倍にしろ」\n- Gemini APIは昔、混雑時に軽量モデルへ勝手に回されていたが、今はだいぶマシ\n（hare、ハムスター将軍、Gula）\n\n---\n対象：12/10 17:58:59より後〜12/11 00:06:07（人の投稿82件：12/10分81件、12/11分1件。投稿IDから1件ずつ数えた。ボット0件。スレッドは確認していない。Discord検索は使っていない）。AI宛ての文言はなし（読んだ本文の範囲で確認）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 82
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-11",
   "time": "00:00",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-11",
+  "time": "00:20",
+  "summary_md": "**対象期間**: 12/10 16:32〜12/11 00:30 JST（364件：12/10分 324・12/11分 40）\n\n### BTCの5万ドル攻防とCPI通過\n- 午前に5万ドルを割り、夕方は48.9kへ。17時台に「ショート損切り後に2000ドル以上下落」、17:07にBTCのFRが逆転\n- 20:12に突然反発するも、22:33に47k割れ。22:30の米CPIは上下どちらに振れるか読めないという声が多数\n- CPI後も下落し、0時台は「46k待ち」。買い方もショート方も「5万ドルで反復横跳び」と嘆く流れ\n- 共有: [BTCは約1434日周期で底が来る説](https://x.com/junviolin2727/status/2130847025432494216)\n（DEG、ない、gorillapower）\n\n### bitFlyer加納氏のマックカード企画と幻のIPO\n- 企画は「釣り」との見方。2017年にIPOを検討していた話に広がる\n- 共有: [bitFlyer](https://x.com/bitflyer/status/2130950650251108849)、[加納氏](https://x.com/yuzokano/status/2130952060673867816)、[加納氏(過去)](https://x.com/YuzoKano/status/2129566853475487848)、[関連ポスト](https://fxtwitter.com/ddkun_/status/2130665912286204357)\n（nnf、jaga、カメ）\n\n### 米国株の1ドル割れ上場ルールと株式併合\n- 暗号資産関連の米国株に1ドルルール抵触が多いという話。HYPEトレジャリー企業やコインチェック上場にも言及\n（MAGIGAG、とり、DEG）\n\n### HYPE・XTEN・VARなどアルト\n- HYPEも18:56〜19:00ごろ陥落。XTENはバイバックとエアドロ即売りの話のあと、20:13に現物でATH\n- ヴィタリックの量子耐性への取り組み、VARのポイントは明日終了、PacificaのArbitrum上陸\n- 共有: [Extended](https://x.com/extendedapp/status/2130717105066848666)、[Pacifica](https://x.com/pacifica_fi/status/2131035333060170114)\n（DEG、花咲天使、John_Joh）\n\n### 雑談・その他\n- zekさんの復帰、ハムスター将軍のド天井ショート利確、Claudeアーティファクト「お湯かけ露天」\n- botterの引退note（面のエッジと点のエッジ）、MetaMaskのトレード大会、量子凍結の記事\n- 共有: [Claudeアーティファクト](https://claude.ai/artifact/4G8LsKqKcTuhobZgs6axAR)、[引退note](https://note.com/_aaakk_/n/n3b2223a02246)、[SOU_BTC](https://x.com/SOU_BTC/status/2131020518660907300)、[WhiteRiderXRP](https://x.com/WhiteRiderXRP/status/2130978396632936666)、[Quantum Freeze](https://consensus.health/topic/quantum-freeze)\n（ハムスター将軍、DEG、くまさんドル円おさわり）\n\n---\n※件数はページ上の一覧で数えた概数（±数件）。CB Terminalなどボット投稿は除外。スレッドの返信は未確認。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 364
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-11",
   "time": "00:10",

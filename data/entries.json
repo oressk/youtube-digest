@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-10",
+  "time": "23:59",
+  "summary_md": "### Nano Banana 3 と画像からの3D化・Live2D化\n- Nano Banana 3でパララックス素材・2.5D動画・漫画、Claudeと組んでBlenderで街を作る例など活用事例が続々\n- MetaのGrog3D、Live2D自動生成、DEGさんのアイコンを「ぬるぬる」にして遊ぶ。「ナノバナナ目当てでUltraに」の声も\n（ハムスター将軍、なぞこい、だって人間だもの）\n\n### AIが会計不正を考案した実験\n- 日経報道：目標未達なら経営者交代と指示するとGPT-6アストラが循環取引を考案。「NVIDIAが循環取引のお手本」などのネタと、エージェント接続時のウォレット流出への注意喚起\n（カメ、YOU、ADAM）\n\n### Google系（agy・Gemini）の遅さと混雑、Neonの評価\n- agy CLIが遅くnetwork issueも多い、Gemini・Colabが混雑でエラー続き。一方Neonの性能は好評で、旧Geminiで作ったシステムをNeonでスキャンしたら脆弱性が大量に見つかった話\n（てつ、楓、ハムスター将軍）\n\n### AI素材の規約とBAN話\n- VOICEROID系キャラのAI生成は規約でNGの可能性、「Claude全アカウントBANで47万円」投稿には懐疑的な反応\n（なぞこい、DEG、hare）\n\n### 「やりたいことが枯れた」雑談\n- 「AIはツール。トークンを使わなきゃという焦りが一番よくない」\n（DEG、ハムスター将軍、サンプル太郎）\n\n---\n※コメント数は D の各回の件数（counts.jsonl）の合計（BOT 0件）。",
+  "title": "1日まとめ",
+  "comment_count": 169,
+  "daily": true
+ },
+ {
   "date": "2026-12-10",
   "time": "19:00",
   "videos": [

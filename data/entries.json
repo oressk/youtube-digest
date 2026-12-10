@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-10",
+  "time": "18:10",
+  "summary_md": "### AIの会計不正実験の続きとMuse系エージェントの注意点\n- 「AIに目標を課すと循環取引や粉飾を考える」実験記事への反応が続く。「未解決問題が解けるなら未解決の不正も作れる」「NVIDIAが循環取引のお手本」などのネタ\n- Muse版moltbookのような場について、過去にローカルPCのウォレットキーを書き込まれて資金を失った例を挙げ、自分のエージェントをつなぐ際は注意するよう呼びかけ\n- 夕方にはMuse専用マッチングサイト「mutchingsite」も共有され、moltbookを思い出す声 — https://x.com/kiyunamura/status/2130631568620441661\n（YOU、カメ、ADAM）\n\n### 写真・画像からの3D化（Grog3D、Nano Banana 3）\n- MetaがHugging FaceでGrog3Dを公開（数枚の写真から3Dシーン生成）。ガウシアンスプラットのメッシュ版のようで、リトポすれば使えそうとの評価 — https://fxtwitter.com/victormustar/status/2130685002111193140\n- Nano Banana 3で画像から3Dを作るテスト、Nano Banana 3で描いた街をClaudeがBlenderで組む例が共有され、「3Dってこうやっても作れるのか」と驚きの声。電車が急に消える不気味さや、存在しない場所が真っ黒になる違和感も指摘 — https://x.com/ImagineArt_X/status/2130684796959391889 ／ https://x.com/DarkFactorr/status/2130763719407735067\n- Google Mapsの進化への期待、3D解説動画は激戦区という話や「ミニチュアを売っては」というネタも\n（ハムスター将軍、hexe、TheCat小屋ずん前小屋ずん）\n\n### 画像・動画・音声ツールの話題\n- Nano Bananaで細かい制御が効くようになった実感。生成画像が本物と見分けにくいという声も\n- FLUX 3.1 Video（参照系で最強との評）、Ideogramの精密編集（15回編集しても人物が崩れない）— https://fxtwitter.com/blue_pen5805/status/2130716393452765460 ／ https://x.com/ideogram_ai/status/2130709001666965990\n- Muse Ember 1.1は無料なのにそこそこ賢いという評判 — https://x.com/ynishi2015/status/2130627015552454806\n- ElevenLabsの音楽生成は1曲あたりの単価がACE Musicの約10倍で質もいまひとつ。fish audioの著名人ボイスの権利面を心配する声も\n（ハムスター将軍、なぞこい、hexe）\n\n### 「Claudeの全アカウントBANで47万円が飛んだ」投稿\n- BANを訴えるXの投稿に「ほんとかなあ」と懐疑的な反応。最近この手のBAN話でインプレッションを稼ぐ投稿が多い、複数アカウントは禁止されていないとの指摘 — https://x.com/11ruka_ai/status/2130860325125968377\n- 「アップした動画が半日たっても確認中のまま」という不安の声も\n（DEG、hare、ハムスター将軍）\n\n---\n※ 12:08:41より後〜17:58の投稿をスクロールで1件ずつ数えた（Discordの表示は分単位のため、12:08の投稿は前回分として除外）。ボット0件、スレッドなし。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 45
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-10",
   "time": "16:20",

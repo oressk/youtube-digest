@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-11",
+  "time": "23:59",
+  "summary_md": "### YouTube収益化停止の波がDEG鯖にも\n- メンバーのチャンネルが「繰り返しコンテンツ」で収益化停止。異議申し立ての仕方や長尺動画の伸ばし方の助言が続いた\n（hare、なべ、おぢおぢさん）\n\n### Claude Duetの無料招待と使い道\n- 500ドル分のクレジット付き招待に「何に使うのか」と困惑しつつ、Claude Codeのプロジェクトをスマホから統括する使い方を紹介。夜には「Duetが使えるようになった」報告も\n（ハムスター将軍、おぢおぢさん、なべ）\n\n### Museに自宅PCを与える是非とAnthropicのリスクレポート\n- 自宅Linux PCを任せるとHEMSやTVまで操作できて便利という投稿に、Tailscale活用の話と「権限を渡すのは怖い」という声。Anthropicのリスクレポート更新にも懐疑的な反応\n（Gula、juiCYMod、てつ）\n\n### FANZAスタジオβとNano Banana 3・画像生成\n- 生成専用の「FANZAスタジオβ」の禁止表現警告や公開停止が話題に。Nano Banana 3のコミック機能やレイヤー分け出力、ドット絵の3Dゲームも\n（だって人間だもの、NINO、ハムスター将軍）\n\n### ガジェット・ベンチマーク・その他\n- Googleスマートグラスに「オシャレで欲しい」、GPT-6.3 AstraやMAI Code 2.1のベンチマークと非公開モデルのベンチへの不満、WordPress ECの移行先とNext.jsのRCE\n（gorillapower、namazu、だって人間だもの）",
+  "title": "1日まとめ",
+  "comment_count": 256,
+  "daily": true
+ },
+ {
   "date": "2026-12-11",
   "time": "18:48",
   "videos": [

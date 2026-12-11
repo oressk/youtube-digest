@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-12",
+  "time": "06:10",
+  "summary_md": "## Meta「Muse」と個人情報\n- MuseはMeta製だとTogetterで注意喚起（https://togetter.com/li/2781498 ）。個人情報はすでに証券会社や家政婦派遣会社などからも漏れていて「今さら」との声\n- 「母親の旧姓まで全部教えちゃった」ネタで盛り上がる\n（namazu、Arcana Aschenbrenner、NINO）\n\n## FANZAの生成AIサービスの使い勝手\n- 自動の強いモザイク、未成年NG、1枚30円で「需要あるのか」という投稿から（https://x.com/bonyoh1/status/2131250506052079847 ）\n- 実際に使った人の話: 太ももやパンツ越しでもモザイク、日本語の再現度はNovelAIより良い、公開審査は手動で18時以降は通らない、外部SNSへの公開はBANのおそれ、FANZAアカウントが消えると過去に買ったゲームの認証も通らなくなるリスク\n- 利用規約上はSNS投稿もいけるのでは、という指摘や、自動モザイクのフリーソフト（https://github.com/Curren-Chan/mosaic-studio/releases/tag/v1.1.0 ）も共有。「配慮しすぎて誰にも刺さらない」との評\n（juiCYMod、Gula、だって人間だもの）\n\n## 動画生成・TeslaのAI表示\n- Kling 4.5 Previewの瞳の表現力（https://fxtwitter.com/nbykos/status/2131291897218117801 ）、地元の人しか分からない「それっぽい」画像の生成\n- Tesla FSD V15.0.3の動画（https://www.youtube.com/watch?v=r_MBFB84SVw ）。新しいナビ画面のAI補正は車のカメラだけで生成しているのでは、という話\n- 早朝は「astra6.3きたか」の一言\n（hexe、邪悪なネコ🦀、Gula）\n\n※ 12/11 23:47:09より後〜12/12 05:20:41の約76件（ボット0件、スクロールで1件ずつ数えた推計±3、スレッドなし）。AI宛ての指示文は見つかりませんでした。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 76
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-12",
   "time": "06:00",

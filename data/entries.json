@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-11",
+  "time": "12:10",
+  "summary_md": "## Google Glassesとバッテリー\n- GeminiのGoogleスマートグラスに「普通にオシャレで欲しい」。最大9時間のバッテリー持ちにも驚きの声\n- リンク: https://glasses.google/\n（gorillapower、YOU）\n\n## Gemini Notebookのお手軽コミック\n- Nano Banana 3でコミックを作れる機能の告知（順次展開）。ただ、まだスタジオにコミックボタンが出ていない\n- リンク: https://x.com/gemini_notebook/status/2130352308068524537\n（hare）\n\n## 非公開モデルのベンチマークへの疑問\n- 未明のArtificial Analysis/Astraの投稿を受けて「また非公開モデルのベンチか」。Artificial Analysisの役割はそういうものではないはず、という不満\n（namazu）\n\n## ピクセルアートの3Dゲームとビジョンモデル\n- ドット絵キャラを3D空間に置いたテスト動画に「DOOMっぽい」などの反応\n- Open Vision Banana（画像生成モデルを認識・生成・編集向けに転用するオープンなレシピ）を紹介。「KEYENCEに対抗できるか」\n- リンク: https://x.com/jin01dev/status/2131133509624561896 ／ https://github.com/OpenVisionBanana\n（Gula、なぞこい、ハムスター将軍）\n\n## Ultraプランとapi課金の誘惑\n- Agyで分解数が出せず、Ultraが欲しくなってきた。api課金もありで「1000円で出力して10万円稼ぐぞ！」\n- 「Ultraにして金稼ぎネタを探させるのが良いかも」。5.5 opusと5.2 fableの差も気になるという話\n（Ghints、てつ、なぞこい）\n\n---\n対象: 12/11 04:09:59より後〜10:57（人の投稿20件、ボット0件、スクロールで1件ずつ数えた。04:09の境界の1件は前回の分として除外）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 20
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-11",
   "time": "12:00",

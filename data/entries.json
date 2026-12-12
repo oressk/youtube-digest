@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-12",
+  "time": "23:59",
+  "summary_md": "### GPT‑6.3 Astra 登場\n- 朝5時台の「astra6.3きたか」から終日の中心話題。公式発表（https://openai.com/index/introducing-gpt-6-3-astra/ ）、ベンチ・コスト・既定推論lowなどを議論\n- 「コスパが良い」と6.2-SolやOpusから乗り換える声、20分でゲームを作った例。一方で出力に中国語が混じる、動画・Live2Dでミスが多い、後でナーフされそうとの警戒も\n（てつ、hexe、NINO）\n\n### プラン・使用上限とCodexリセット\n- Plusはすぐ上限、$100/$200プランへの切り替え。13時のCodexグローバルリセットとリセチケットを使い切ろうと回す「トークン消費に追われるおじさん達」\n（zek、DEG、Gula）\n\n### モデルの使い分けと次の噂\n- Claudeは法務系や「狡猾に」で拒否しがち、Geminiは迎合が多いがレビュー役に。ブルー/レッドチームでモデルを分ける例\n- 「数日以内にOpus 5.6」の噂、Klingの進化\n（zek、ハムスター将軍、ハムエッグトースト）\n\n### 画像・3D・音楽生成と朝の話題\n- 深度マップ・法線マップのワークフロー、3D生成は一長一短、DEGのGIFが好評。音楽生成ACE Musicが高評価で「Sunoは死んだ」\n- 早朝はMetaの「Muse」と個人情報、FANZAの生成AIサービスの使い勝手\n（ハムエッグトースト、hare、juiCYMod）\n\n---\n※コメント数は各回の記録（counts.jsonl）の合計（12時の回は検索件数からの推計を含む）。BOT除外。",
+  "title": "1日まとめ",
+  "comment_count": 513,
+  "daily": true
+ },
+ {
   "date": "2026-12-12",
   "time": "19:00",
   "videos": [

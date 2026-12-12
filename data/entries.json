@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-12",
+  "time": "12:10",
+  "summary_md": "### GPT‑6.3 Astra 登場：性能・コスト・使える環境\n- 朝5時台の「astra6.3きたか」から、終日この話題が中心。ベンチマーク、コスト、既定の推論設定がlowである点などを議論\n- 公式発表: https://openai.com/index/introducing-gpt-6-3-astra/ 、サム・アルトマンの投稿: https://x.com/sama/status/2131471874437841004\n- 「動画と音声のネイティブ理解」の紹介（https://x.com/studio_yebisu/status/2131468956338995479）、CLI・デスクトップ・モバイルのどこで使えるか、Copilotではまだ使えない件\n- CAD用途の試用も。$100 Proに上げた人も（てつ、hexe、gorillapower）\n\n### プランと利用上限・Codexのリセット\n- Plusだとすぐ上限に達する、$200プランに戻すかという声。使用量3倍の解釈、Persistent mode、そのうちナーフされるという予想\n- Codexのリセットチケットと13時ごろのリセット（https://x.com/codex_resets/status/2131494362223644962）\n- 投票「今どんな気持ち？」（Astraロング！／おれにはGeminiがいる／どうせFable/Opusがまくるっしょ）は引き分けで終了（hexe、zek）\n\n### 次のモデルの噂と競合\n- 「数日以内にOpus 5.6が出る」という予告や、Klingの進化。関連投稿: https://x.com/ynishi2015/status/2131478150915977226 、https://x.com/ctgptlb/status/2131508442670227759（ハムスター将軍、hare、なぞこい）\n\n### AIでのゲーム・動画制作\n- Astra 6.3でゲームを作る例、ゲームボイスの改善、YMM4のMCPとシナリオ生成、動画を作り直すためのプロンプト例、AI実況、動画生成の話\n- 参考: https://x.com/manju_summoner/status/2131546948188659731 、https://x.com/soyukke_game/status/2131515043137368373（ハムスター将軍、Gula、なぞこい）\n- ほかに忘年会の景品や月収・課金の雑談もあり\n\n---\n※コメント数（約306件）は、Discord検索の12/12分382件から前回（06:10の回）の記録76件を引いた推計。BOT/APPの投稿は0件。スレッド返信なし。各投稿はスクロールで要旨として読み、1件ずつは数えていない。AI宛ての指示文は見つからなかった。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 306
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-12",
   "time": "12:00",

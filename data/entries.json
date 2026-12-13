@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-13",
+  "time": "23:59",
+  "summary_md": "### GPT 6.3 Astraの衝撃（ゲーム・3D・VFX）\n- 3行のプロンプトから長尺ゲーム、TripoのMCPを使った3D、VFXの並列作成などの事例が次々共有され「廃業です」「評価爆上がり」。Arena.aiのAgent Arena Indexで2位、コスパも話題\n- 「Astra slopなゲームが増えそう、早い者勝ち」。一方でイラストは苦手、使い方はfableから呼び出すのが便利という声\n（ハムエッグトースト、zek、DEG）\n\n### AIへの接し方とCodexの自動化\n- Codexの「おすすめ返信」が自分の口調を真似ているならパワハラ気質と思われているのでは、で盛り上がる。「よきにはからえ」丸投げ論\n- Codexが一晩でLive2Dアバターのパーツを作り直した（外注費10万円分）、郵便の集荷やe内容証明を任せる例。理解した段階で詰め切り、実装中によそ見させるな、という助言も\n（Ghints、DEG、zek）\n\n### AI作曲（Ace Music・Suno）\n- Ace Musicで作った曲は「ボカロ感」、Sunoとは同列ではないとの評価。Sunoでのアレンジ遊びや、Opusにプロンプトを作らせる手法\n（YOU、とむ、Goose）\n\n### 自作ゲーム公開とYouTube運用\n- AIで作った横スクロールアクション「CRYPTO CLASH!」が公開され「ボス戦が覚えゲー」。長尺動画が2日で1万再生、ショートが40万再生などYouTube運用の近況\n（Gula、Toshico、YOU）\n\n---\n※コメント数は各回の記録（counts.jsonl）の合計（12/13 18:10の回は約330件の概数を含む）。BOT除外。",
+  "title": "1日まとめ",
+  "comment_count": 447,
+  "daily": true
+ },
+ {
   "date": "2026-12-13",
   "time": "19:00",
   "videos": [

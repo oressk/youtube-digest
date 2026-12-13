@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-13",
+  "time": "12:10",
+  "summary_md": "### Astraの使い方とClaude・GPTの違い\n- 「persistent」は最初は盛り上がったが微妙、推論はxhighで十分という感想\n- fableからAstraを呼び出して得意な作業をさせるのが使いやすい\n- Astraは人の言葉を話せるようになったが癖が残る。Claudeは人っぽい挙動、GPTは「自然言語でプログラミング」に近いという比較\n- 利用枠のリセット（期限10分前）を使い忘れたという嘆きも\n（てつ、hexe）\n\n### GPU不要のTTSランタイム「irodori-cpu」\n- 逆瀬川（@gyakuse）氏が、Muse上でIrodori-TTSを高速に動かすGPU不要のランタイム「irodori-cpu」を公開したポストの共有\n- https://fxtwitter.com/gyakuse/status/2131687039250952540\n（TheCat小屋ずん前小屋ずん）\n\n### チケット確保と「目指せ10億」\n- チケットが間に合ったという報告（画像付き）から、「目指せ10億」「兆は目指さないの？」「めざせいっちょう！」の掛け合い\n（DEG、Arcana Aschenbrenner）\n\n---\n対象: 12/13 04:32〜08:34（11件、ボット0件、スレッドなし、スクロールで1件ずつ数えた）。08:35〜12:10は投稿なし。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 11
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-13",
   "time": "12:00",

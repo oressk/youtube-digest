@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-14",
+  "time": "06:10",
+  "summary_md": "### 自作ミニゲームの見せ合い\n- Gula の自作ゲーム（https://gula.pepper.jp/game01/ 、https://gula.pepper.jp/game02/ ）に「死亡エフェクトがえぐいw」などの反応\n- ハムエッグトーストが「30分でできたクソゲー」を共有（https://star-atlas-orbital-race.foamy-morel-9280.chatgpt.site/ ）。ゲームパッド対応の確認用に https://hardwaretester.com/gamepad も紹介された\n（ハムエッグトースト、Gula、Ghints）\n\n### AIと仕事・障害の話\n- AIでモデリングやプログラミングの仕事、新卒採用がどう変わるか。Claude Duet の話も\n- 共有リンク: https://x.com/Yokohara_h/status/2132110816250081477 、https://x.com/mainichi/status/2130777003833880630\n- セキュリティ事故、カオスエンジニアリング、職場のミスで起きた障害の体験談\n（ハムエッグトースト、Gula）\n\n### 就職・転職とGoogleの話（深夜の長い流れ）\n- どの会社・エンジニア職を目指すか。「林業は止めろ」がお約束のネタに\n- Googleに入る経路（「NTTデータ経由が黄金ルート」「社員と話せるイベントで仲良くなる」）、社食・英語力・東京オフィスの求人、CDN企業やAWSのレイオフ\n- AIを名乗って実は人力だったスタートアップの破産記事: https://www.gizmodo.jp/article/2611-builder-ai-bankruptcy-human-ai/\n（てつ、サンプル太郎、邪悪なネコ🦀）\n\n### AIツールの使い心地と新サービス\n- 6.3-Astra が長いコンテキストで固まる話、Codex の compacting の頻度。「codex音聴けるだけでproにしておく価値ある」\n- 無検閲モデルのテスト用プロンプトのポスト（https://x.com/kusurichan_/status/2132105787745206748 ）、OpenFace（https://openface.co/ ）に「どうなんじゃろこれ」\n（てつ、namazu、邪悪なネコ🦀）\n\n---\n対象: 12/14 00:00〜04:23（427件、Discord検索の件数。ボット0件、スレッド返信なし、AI宛ての文言なし）。要約はスクロールで流れを読んで作成（一部時間帯は流し読み）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 427
+ },
+ {
   "date": "2026-12-14",
   "time": "06:00",
   "videos": [

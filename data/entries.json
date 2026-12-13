@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-13",
+  "time": "18:10",
+  "summary_md": "### AIのおすすめ返信とAIへの接し方\n- Codexなどの「おすすめ返信」が自分の口調を予測しているなら、パワハラ気質だと思われているのでは、という話で盛り上がる\n- 「おすすめで進めていいが致命的な失敗は許さない」「よきにはからえ」など、AIへの丸投げ論。自動実行ループ案も\n- 妻から「無課金のチャッピーみたい」と言われた話や、AI漬けで疲れる・ジムでリセットする話\n（Ghints、ハムエッグトースト、DEG）\n\n### GPT 6.3 Astraでワンショットのゲーム・3D生成\n- Astra persistentで、3行のプロンプトから長尺ゲームを作った事例。TripoのMCPを併用した3Dモデリングの精度に注目\n- 新チャンネルとの相性、自作ゲームの収益化の難しさ（配信者へのキー配布が鍵）、ultraプランの燃費のよさ\n- 「お城ベンチ」「関ヶ原」でモデルの出来を見る話。ベンチが広まりすぎると最適化されてしまう懸念も\n- Arena.aiのAgent Arena IndexでGPT-6.3 Astra (Max)が2位、コスパのよさが話題。夕方にはゲームデザインを入れるだけで作れたデモも共有\n- 共有: https://x.com/he__ta/status/2131735951580033167 / https://fixupx.com/nemumusitocha/status/2131504258235445485 / https://fxtwitter.com/realfrankwilder/status/2131905357698252957 / https://x.com/arena/status/2131844160198148415\n（zek、ハムエッグトースト、namazu）\n\n### CodexのComputer UseとAIで自動化する業務\n- Codexが一晩でLive2Dアバター（.cmo3）のパーツを全部作り直していた（外注費10万円分）。Macでのマウスの分身現象も話題に\n- 郵便の集荷やe内容証明をCodexに任せる例。Claudeは法令関連のタスクを拒否しやすいという声（条文コネクタの投稿も共有）\n- 共有: https://x.com/souzou_office/status/2131894367925551330\n（DEG、zek、hexe）\n\n### せどり・転売とAI、ストレージの価格\n- AIを使ったせどりの利ざや。手間・在庫リスク・高い価格帯にエッジが残るという議論。CNBCライブの自動売買のアイデアも\n- HDDやSSDの値上がり（SSD 1TBが5万円）と、オープンウェイトのモデルを保存しておく話\n（DEG、ハムエッグトースト、zek）\n\n### ショート動画の流行とローカル生成\n- 「それはもう〇〇だ系」ショートが溢れている話や、ローカルの音楽生成でMVを作る話。Nano Banana 3でのゲーム素材生成、Suno StudioでのMIDI作成の限界\n- 共有: https://x.com/sashimisoba/status/2131944725095866583 / https://x.com/Cayden970207/status/2131621317070012889 / https://fxtwitter.com/wakka810/status/2131784037278892355\n（なぞこい、sashimisoba）\n\n※コメント数はスクロールでの概数（約330件、ボット0件、スレッドなし）。対象は12/13 08:54〜18:10。AI宛ての文言はなし。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 330
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-13",
   "time": "16:20",

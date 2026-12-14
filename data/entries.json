@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-14",
+  "time": "23:59",
+  "summary_md": "### Astra 6.3の衝撃と使い勝手\n- GPT 6.3 Astraの作例（動画譜面の比較ページ、ThreeJSのパルクールデモ、広告配信基盤の自作など）が共有され、3D系にも強いと評価。一方で返事が端的すぎる、長いコンテキストで固まるという声も\n- 「公開初日に“ワンショットで作った”と投稿するのが一番伸びる」という皮肉も\n（なべ、wz、てつ）\n\n### 自作ゲームとClaude使用の炎上\n- Gulaさんの自作ゲームや、ハムエッグトーストの「30分でできたクソゲー」で盛り上がり、夜はGulaさんがその場で作った協力ゲームでなりすまし騒動に\n- Drunken Goddess RefluxがコードにClaudeを使った跡で燃やされかけている件に「インディーでAIを使わないわけがない」。ファム・スールやインディーの原義の話も\n（Gula、ハムエッグトースト、なぞこい）\n\n### Muse・Meta系の障害とAIエージェント比較\n- 14時ごろMuseが障害、Meta系も一部ダウン。Museが自分の障害情報をまとめていた件も\n- dotsのMCP連携やCAPTCHA回避、Claude Duetの使いにくさ、Claude Codeのprojectsが神機能という話。J-QuantsのリモートMCPがGrok・Museに対応\n（ハムエッグトースト、DEG、juiCYMod🌪Dyson🌪）\n\n### AIと仕事・就職\n- AIで新卒採用やエンジニア職がどう変わるか、Googleに入る経路、「経理はほぼAIに任せられる」、AIの文章力が自分を超えたというカワンゴの投稿\n（てつ、サンプル太郎、ADAM）\n\n### 3D・動画制作とYouTube\n- 3D制作の苦戦とTripoの値引き、動画編集の「脱AI感」、YouTube長尺の収益（月5万円ほど）の報告\n（hare、bellwood、なぞこい）\n\n---\n※1日のコメント数は各回の記録（counts.jsonl）の合計（ボット0件）。深夜帯はDiscord検索の件数を使っています。",
+  "title": "1日まとめ",
+  "comment_count": 735,
+  "daily": true
+ },
+ {
   "date": "2026-12-14",
   "time": "19:00",
   "videos": [

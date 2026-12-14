@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-15",
+  "time": "06:10",
+  "summary_md": "### OpenAIの音声PC操作「Skydive」発表とChat・Work統合\n- 朝4時からのOpenAIライブ配信で、話しかけてPCを操作する新機能（スカイダイブ）が登場。「マウスより10倍速いどころじゃない」「倍速映像みたいな操作速度」と衝撃の声（https://x.com/OpenAI/status/2132548735767036077 、https://x.com/asahi/status/2132537620773437499 ）\n- Computer Use系研究の回収、SiriやCortanaが目指したもの、OSを持つ側が出せないのにすごい、という見方。レイテンシーは素晴らしいが価格が怖い、まずはMacのみでWindowsは待ち\n- ChatとWorkの統合予告（https://x.com/thsottiaux/status/2132540349994438860 ）は炎上気味。「Chatがクレジット消費になるだけでは」「Chat無料に戻して」\n- 同時刻のClaudeのホーム画面ウィジェット（https://x.com/claudeai/status/2132534213522149429 ）は話題を食われた形\n（gorillapower、hexe、サンプル太郎）\n\n### Gemini Agentの無料提供開始\n- 無料のGemini AgentがGeminiアプリで順次提供開始（https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/ 、https://x.com/joshwoodward/status/2132521071551402326 ）。Museやチャッピーの対抗馬で、Googleが巻き返しそうという声\n（サンプル太郎、Ghints (ぎんつ)）\n\n### AI制作のゲーム・作品と個人サイト\n- AIで作った1ステージのテスト版ゲーム「放課後プリクリハント」の共有（https://purikuri-d5edc3eb48819fe4c321.doggyoza291593.chatgpt.site/ ）\n- エレベーターホラー『下へまいります』（https://x.com/UnrealYoshida/status/2132313311001858477 ）に「速攻パクリ」「同じモデルに流行りそうなゲームを考えさせたのかも」\n- GPT-6.3 Astraで鎌倉高校前の踏切の3Dシーンを作るプロンプト（https://fxtwitter.com/norio/status/2132485780388073814 ）\n- 衝動的に作った11言語対応のAI速報サイトの話。執筆は基本Luna、直しはMuseに投げて枠を節約\n- AIがハッキングを中断してテトリスに没頭した実験（https://japan.cnet.com/article/35256303/ ）\n（gorillapower、サンプル太郎、ハムエッグトースト）\n\n---\n※コメント数はスクロールして1件ずつ数えた（12/15分55件、ボット0件、スレッドなし）。連投の投稿者は一部推定。対象は00:04〜06:10。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 55
+ },
+ {
   "date": "2026-12-15",
   "time": "06:00",
   "videos": [

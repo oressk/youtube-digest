@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-16",
+  "time": "06:10",
+  "summary_md": "### 同時打牌麻雀の改造ネタ\n- 離席したら負けるイカサマ機能、無操作なら次の局で牌にjasmyを混ぜて和了れなくする、などの冗談\n- 各工程でブラインドテストと改善を繰り返して「トークンを燃やそう」という流れ（TheCat小屋ずん前小屋ずん、Arcana Aschenbrenner）\n\n### AIで作る3Dモデル・動画\n- Sandflowが3D-as-codeの基盤モデル「Dust 9B」を公開（3DベンチでOpus 5.5の98%、オープンウェイト1位）: https://x.com/Sandflow_ai/status/2132808165926285680\n- AI動画の作り方解説（Mankyu）を参考にGhintsが動画・3Dキャラを試作。「まだ平たい」「肩幅が男っぽい」→元の人間に合わせてボーンを作ると肩幅が大きくなりがち、華奢な肩を指示しても直りにくい\n- 「ピクセル単位で一致させて」と指示するとトークンは燃えるが品質は上がる、無限のトークンが欲しい\n- GPT-6.3 AstraでBlenderモデリングを試した投稿: https://x.com/Remake___/status/2132737027045282207 、HN「GPT-6.3 Astra is a beast at video creation and 3D modeling」: https://news.ycombinator.com/item?id=50899404\n（Ghints、namazu、邪悪なネコ🦀）\n\n### Muse Windows版・Lyria 4・Googleの攻勢\n- ザッカーバーグ「MuseがWindowsで利用可能に」: https://x.com/finkd/status/2132868314942824880 → ブラウザでなくローカルに入れるのは怖いという声\n- Google DeepMindが音楽モデル「Lyria 4」を発表、サブスクに付く（ただしUltraのみ）: https://x.com/googledeepmind/status/2132898781733761348\n- アンソロピック→OpenAI→Google→中華勢とターンが巡る生き残り勝負、巨人が小人を吸収・薙ぎ払っている\n- 2027年2月からGoogleドライブに他社AI向け資料を置くと垢BANリスク（Geminiは可）との話: https://x.com/touno_yuzuru/status/2132838518133322152 、該当規約: https://workspace.google.com/terms/ai-tools/\n- Gemini Agentは日本対象外\n（Ghints、サンプル太郎、邪悪なネコ🦀）\n\n### オレオレエンジンとフレームワークの行方\n- 用途を絞った自作エンジンを使う流れは止まらなそう\n- LLMがフレームワークを置き換えるのか → デモと実務にはギャップがあり、すぐには置き換わらない／定番ライブラリは使われ続けるのでは\n（サンプル太郎、hexe）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 44
+ },
+ {
   "date": "2026-12-16",
   "time": "06:00",
   "videos": [

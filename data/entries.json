@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-15",
+  "time": "12:10",
+  "summary_md": "## OpenAI「Skydive」（音声でPCを操作）\n- OpenAIがChatGPT Macアプリ向けにSkydive（音声でPCを操作する機能）を発表。公式 https://x.com/OpenAI/status/2132557293476823050 ／紹介 https://x.com/nayuengin/status/2132574438852006231\n- 犬の絵の作成から投稿まで、2048のプレイと録画、Photo Boothの起動など、試した例が次々と共有された（起動できなかったという声も）\n- 忘年会の司会や抽選、トレードに使う案、声紋認証、computer use用にMacを買う案、AI OSの話、Appleはプライバシー面で難しいのでは、という話\n- AIが書いた人生アドバイスのネタ投稿から、AI投稿によるネットの汚染やクローズド化、World IDの話へ\n（てつ、DEG、hexe）\n\n## Codexのリセットとモデル比較\n- Codexの利用枠のリセットが来た（前日に課金した人は悔しがる）。dot経由でAstraの消費を抑える方法は塞がれたかも\n- Plus と Pro の差、$500プランの是非、「まほろGPT」の使い道、WSLかMacか\n- 用途別の評価：Neonは普段使いの主力、FableとAstraはレッドチーム向き、脚本ならFable。Neonは言い切って間違えることがある。「Opus 5.6に振り分けられたかも」という声も\n- ゲーム作りに向くのはどれか（今はClaude）\n（ハムエッグトースト、なべ、Ghints）\n\n## 中国・Googleの新モデルと機能\n- WorkBuddy（テンセント）でDeepSeek-V4.1-Flash-1214が12月末まで無料 https://x.com/WorkBuddy_AI/status/2132550219271479469 。中国製なので機密のないサブ機で使うという意見\n- DeepSeekがBlenderでRivendellを作ったデモ https://fxtwitter.com/victormustar/status/2132530932171088109\n- Geminiの新機能（連続会話、タスクの委任、Gemini Liveの無料化など） https://fixupx.com/GeminiApp/status/2132522045238051174 。日本では使えない「おま国」ではと嘆く声\n（TheCat小屋ずん前小屋ずん、Arcana Aschenbrenner）\n\n## Higgsfield・Kling 4.5などの動画・画像生成\n- Kling 4.5（Higgsfield）とMidjourney V9のレビュー https://x.com/koldo2k/status/2132439989971460118\n- Higgsfieldは複数のAI生成サービスをまとめて使えるサービス（Kling、Seedance、Minimax） https://higgsfield.ai/ja 。予算やトークンのバウチャーをもらう案、リファラル契約の話\n- その他：UX用語辞典 SpellTip https://spelltip.com/ja 、Webカメラカバー https://amzn.asia/d/0cxh8lln 、YouTubeがゲームセンターのようになる話 https://x.com/paji_a/status/2132667783058161752\n（ハムエッグトースト、DEG、なべ）\n\n---\n対象：12/15 06:22〜12:06 の200件（すべて12/15分。スクロールして1件ずつ数えた。ボットの投稿0件、スレッドなし。AI宛ての指示は見つからなかった）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 200
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-15",
   "time": "12:00",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-15",
+  "time": "18:10",
+  "summary_md": "### OpenAI SkyDiveがLoLで勝利？ ゲームAIの今昔\n- てつがSkyDiveでLeague of Legendsに勝ったという投稿を共有（https://x.com/huntertcarver/status/2132628288170565943）。実際は味方がキャリーしただけという指摘も\n- 2017年のDota 2でDendiがOpenAIのbotにmidタイマンで負けた例（https://www.youtube.com/watch?v=wiOopO9jTZw）やDeepMindのAlphaStarを振り返り、今のAstra級なら学習環境のクローンから自己完結できそうという見方\n- 「Fakerに勝ったら教えて」との声も（てつ、hexe、Gula）\n\n### AIにゲームのコーチングをさせる\n- OWの自分のプレイ動画を見せてコーチングさせたら、簡単な指示でもまあまあ良かったという報告。俯瞰視点やキャラの数値を入れれば改善しそう\n- スト6・鉄拳でのAIコーチ大喜利（「小足みてから昇竜」「AIM BOTを作ってきました」など）（節子、juiCYMod、Gula）\n\n### YouTubeのゲーム投稿機能と収益化\n- 9月からYouTubeでゲームを投稿し約130万プレイという投稿を共有（https://x.com/gimu_ai/status/2132669836098707908）。100万プレイで1万ドルの話も出たが、本人によればまだ試験機能で収益化は米国の一部企業のみ（https://x.com/gimu_ai/status/2132696152365793673）\n- 「金の匂いがしない頃にやる人こそエアドロが大きい」、子ども向けは広告単価が低い、など（DEG、Gula、Ghints）\n\n### ゲームエンジンなしでC++/WASM直書きへ？\n- Opus 5.6がNANDから描画までHTML 200KBで実装したという投稿（https://x.com/tetsu_code/status/2132728994336555053）、Astra×C++で品質が上がる話（https://x.com/ish_creative/status/2132061972267176069）\n- AIがエンジンの中身を学んだため物量で殴れるようになった一方、出力トークン量や保守性の面でフレームワークなしが主流になるかは微妙、という議論（NINO、hexe、てつ）\n\n### その他\n- 法人でのAI課金と「無職最強」ネタ、AIと仕事して疲れたのでジムへ（DEG）\n- Museが手持ちのメールで勝手に懸賞に応募していた話（NINO）\n- 日本でもGemini Agentが順次使えるようになるとの情報（https://fixupx.com/DropMiin/status/2132669650265924041）（Arcana Aschenbrenner）\n- abc予想の証明の解説を異常な速さで公開するYouTubeチャンネル MathVis（https://youtu.be/BKzHcGk2kFY）（NINO）\n\n※コメント数はスクロールで1件ずつ数えた（12/15 12:19〜17:41、ボット0件、スレッドなし）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 103
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-15",
   "time": "16:20",

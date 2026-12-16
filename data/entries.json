@@ -83,6 +83,14 @@
   ]
  },
  {
+  "source": "deg-stock",
+  "date": "2026-12-17",
+  "time": "06:00",
+  "summary_md": "対象: 12/17 00:06〜05:52（人の投稿 49件、すべて12/17分。Bloombergボット17件・X転送bot6件は除外。メッセージを1件ずつ数えた。スレッドなし）\n\n### NVDA・ANT・SPの寄り天と下落\n- NVDAが$120割れ。「100くらいまでずるずる下がりそう」との声も。ANTは乱高下の末に下落し、「しょーもない上げも終わった」\n- 米国は今週ずっと寄り天で「日本みたい」。SPCX（スペちん）もかなり垂れ、モメンタム株の損切りの声\n- 「今日はリバデー」と期待する声もあったが、結局ほとんど動かず。2時ごろに「国債が売られだした→猛反転の予感」、4時ごろには「なんか上がってきた」\n- SQで一年分の煩悩を清算（損切り）する人も（越前、jugulis、gorillapower）\n\n### バーリのNVDAポジション転換\n- マイケル・バーリがNVDAのプットをすべて決済してコールを買ったという速報。「バーリが割安と感じるならまだ…」\n- 「ANTがNVDAを抜き去る日 soon」との声も\n- リンク: [SOU_BTC](https://x.com/SOU_BTC/status/2133259061944779228)\n（gorillapower、だって人間だもの）\n\n### サイバー非常事態・データセンター規制・雇用\n- ミズーリ州知事がサイバー脅威の深刻化を受けて非常事態を宣言\n- トロントがAIデータセンター計画を1年間停止（電気代・騒音を懸念、市議会が22対2で可決）。DC規制が米国以外にも広がるか\n- 就職氷河期という話に対し、中途求人は先月時点で過去最高。人材不足は変わらない。リーマン前に近い地合いという所感\n- リンク: [ミズーリ州知事の発表](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)、[Tom's Hardware](https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium)\n（おじさんの金玉嫌いになる）",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 49
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-17",
   "time": "00:10",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-17",
+  "time": "08:20",
+  "summary_md": "**対象**: 12/16 08:28〜12/17 08:00（12/16分 363件・12/17分 82件、Discord検索の件数からCB Terminal 4件を除外）\n\n### BTC続落 44k→43k割れ、ショート優勢\n- 12/16 13時「45k」→15時半「44kわれる」、DEG氏「ビットコインショート安牌すぎんか」、もう一発陰線で3万ドル割れの声も\n- 深夜0時台に43k割れ→42k台、15分足18連陰線。DAT企業の無限売り・TWAPっぽい売りとの見方。円建て700万割れ目前\n- ETFフロー(12/15)：BTC −$250.8M、ETH +$14.0M\n- 日経「クリスマス後に波乱リスク オプション94億ドル満期」 https://x.com/nikkei/status/2133071629219455452\n- 保険としてBTC Mar27 10k Putの話（板が薄い）\n（DEG、漢塾、ハムエッグトースト）\n\n### メタプラ・Strategy・Tether の財務懸念\n- メタプラがCoinbase Primeに1日で8410 BTC送金 https://x.com/PANewsCN/status/2133001495440404667 →株価下落ネタ、「今日はメタプラが売りまくってる？」\n- MSTRの8-Kは優先株配当でBTC購入なし、STRCは2027年1月も年率12.00%据え置き。STRC発行しすぎ報道 https://x.com/sou_btc/status/2132855287774351528\n- Tetherの超過準備金79.5億ドルが急落時安値評価で約19億ドルに（Bloomberg試算） https://coinpost.jp/?p=752323\n（DEG、漢塾、おじさんの金玉嫌いになる）\n\n### HYPEの硬さとTWAP売り\n- TWAP売り手が累計約36.2万HYPE売却、リザーブ残り9.6万枚、3.5万枚補充（Bybitっぽい）\n- 「おはいぷだけなんでこんな硬いんや」、HYPEのFDVがBNB超え？、paraHypeのOI急増\n（越前、intel.outside、Do Kwon）\n\n### セキュリティ・取引所ニュース\n- Bybit：カード処理業者THREDDへの不正アクセスでBYBIT CARD利用者の氏名・メール・住所が流出\n- MEXCで他人のポートフォリオが見える疑惑 https://x.com/ajah_elube/status/2132893855024357858 、BSC上のSOUが攻撃 https://x.com/TenArmorAlert/status/2133034523730608362\n- 北朝鮮が2026年の暗号資産窃取の83% https://news.ycombinator.com/item?id=50916849 、Initiaが350万ドル流出で停止\n- Dexariがモバイルアプリ終了 https://x.com/DexariApp/status/2133204004280697330 、Variationalのシーズン告知・エアドロ待ち\n（だって人間だもの、2b2c、邪悪なネコ）\n\n※前回（12/16 16:20・12/17 0:20）はDiscordの規約画面で止まって見送ったため、今回は12/16 08:23以降をまとめて読んだ。件数が多いため主要4話題に絞った。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 445
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-17",
   "time": "06:10",

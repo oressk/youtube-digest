@@ -25,6 +25,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-16",
+  "time": "23:59",
+  "summary_md": "### YouTube収益化停止の波\n- 昼前から収益化停止の報告が相次ぎ「4月のBAN祭り再来」。12月の振込直前で「evilすぎる」、なぞこいさんの約200本のチャンネルも停止\n- 慌てて動画を消さない・90日後の再審査、新チャンネルや別Googleアカウントでの対処、「広告頼りより自社商品を」という意見\n（なぞこい、てつ、ハムエッグトースト）\n\n### Googleの規約改定・Muse・Claudeの使い分け\n- 2027年2月から他社AI向け資料をGoogleドライブに置くと垢BANリスク、Claudeのコネクタも使えなくなる噂。Lyria 4はUltraのみ\n- MuseのWindows版は怖い（頼んでいない要約を送ってくる等）。Claude projects・duetの使い分け、duetのFable枠が尽きると本体容量を侵食する件\n- Claudeの国内正規代理店5社の発表に「手数料はASK税」との冗談\n（ハムエッグトースト、DEG、Gula）\n\n### Astra・3Dモデル・LLM圧縮\n- Astraのシュレッダー復元・ロック解除推測に「AGIでは」。Astra＋Blenderの3Dモデル化、Sandflow「Dust 9B」、AIで作る3Dキャラの肩幅問題\n- LLMによる可逆圧縮の高速化、オレオレエンジンの流れとLLMがフレームワークを置き換えるか、Astra persistentの直列実行が遅い件\n（Ghints、サンプル太郎、てつ）\n\n### AIで作る・遊ぶとAI補助金\n- AIのマイクラ攻略実験、AIだけで作ったゲーム、同時打牌麻雀の改造ネタ\n- DEGさんのAI助成金申請と、導入業者の手数料が補助額の30%超という「中抜き」議論\n（DEG、楓、TheCat小屋ずん前小屋ずん）",
+  "title": "1日まとめ",
+  "comment_count": 266,
+  "daily": true
+ },
+ {
   "date": "2026-12-16",
   "time": "19:00",
   "videos": [

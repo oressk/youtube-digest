@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-17",
+  "time": "06:10",
+  "summary_md": "### Astra 6.3の分析力：会話読み取り・パスワード推測\n- Astra 6.3で習近平と王毅の会話を分析したというポスト（https://fixupx.com/Mahizadyaar/status/2133080576102199397）に「本当にできてるのか」→「多分できてる」\n- 動画からスマホのパスワードを推測する例など関連ポストが共有される（https://x.com/Intelligence_ai/status/2132995321836052915 ほか2件）\n- 「スマートグラス禁止になりそう」「もともとスマホも禁止だし」という反応\n（NINO、ハムエッグトースト、邪悪なネコ🦀）\n\n### Google DeepMindの新しい発表\n- サイバーセキュリティ向けモデル「Gemini Titanium」の発表（https://fxtwitter.com/GoogleDeepMind/status/2133231054593167371/ja）\n- DeepMindのLabsのゲーム制作ツール pillowfort がGodotに対応（https://labs.google.com/pillowfort/）\n（TheCat小屋ずん前小屋ずん、NINO）\n\n### AIの3Dモデル・画像生成と利用枠\n- AIで作った3Dキャラ（https://x.com/manaimovie/status/2132791365281120381）に「リトルグレイにしか見えん」「プロがAstraでも作れると煽っている気がする、全然できる気がしない」\n- 画像生成でも利用枠が削れるという話（https://fxtwitter.com/zeromission/status/2133143291168428097）\n- YouTube動画の共有も（https://youtu.be/tmcb6G4wEr0）\n（Ghints (ぎんつ)、TheCat小屋ずん前小屋ずん、YOU）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 19
+ },
+ {
   "date": "2026-12-17",
   "time": "06:00",
   "videos": [

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-16",
+  "time": "18:10",
+  "summary_md": "### YouTube収益化停止の波（冬のBAN祭り）\n- 12月の振込直前にBANが相次ぎ「evilすぎる」との声。なぞこいさんも約200本・7000時間規模のチャンネルが停止、長尺も同チャンネルだった\n- 新規チャンネルも3月まで登録不可？ 別Googleアカウントなら可能か、アドセンス紐付けは避けて待機する案など情報交換\n- アドセンスアカウントは管轄が違い生き残った例も\n（なぞこい、ハムエッグトースト、てつ）\n\n### Claude projects / duet / Muse の使い分け\n- Claude duetのFable枠500ドルが尽きると本体サブスクの容量を侵食する件（木曜0時リセット）\n- Claude projectsのセッション管理が便利すぎて離れられない、プロジェクト間連携はduet経由が良さそう\n- duetは気が利かない代わりに人間のフリをせず、robots.txtのAI禁止も守る → 漏洩クリティカル案件向き。連携用チャネルは明示的に定義、メモリ機能は監査が面倒で無効化しがち\n- ChatGPTのdots枠（キャンペーンで拡張）とCodex枠の消費の話も\n（ハムエッグトースト、DEG、hexe）\n\n### LLM可逆圧縮・3Dモデル化・税務AIほか\n- Voyage AI「Way faster lossless compression with LLMs」の解説。RAM/ストレージが安くなればzipよりコスパ良くなる可能性\n- GPT-6.3 Astra＋Blenderで3Dモデル化するパイプライン（実際はtripo利用、リポジトリあり）: https://fxtwitter.com/CharlieDreemur/status/2132780141076189548/ja\n- フィジカルAIの話題: https://x.com/Sofilyzia_1/status/2132482939594420612\n- 税務署AIを誤認識させる紙ネタ、Opus 5.6にリファクタリングを任せて捗る話、Mythos 5.2がCTF問題を一撃で解いた話\n（おじさんの金玉嫌いになる、TheCat小屋ずん前小屋ずん、てつ）\n\n*対象: 12/16 12:10:37より後〜17:48:11、人間80件（スクロールで1件ずつ数えた、ボット0件、スレッドの動きなし）*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 80
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-16",
   "time": "18:00",

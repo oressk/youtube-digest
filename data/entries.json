@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-16",
+  "time": "12:10",
+  "summary_md": "### YouTube収益化停止の再来（Google規約改定への反発）\n- 11:40ごろから収益化停止の報告が相次ぎ、「収益化停止四人集」とまで言われる状態に。「完全に4月のBAN祭り再来」「収益がもらえる直前になってこうなるのやばい」との声\n- 停止されても慌てて動画を消さないこと、90日後の再審査などの対処の助言が出た\n- 「広告頼りはまずい、最終的には自社商品を」という意見も。長尺動画はチャンネル登録者が伸びにくく、長尺とショートは両方やるべきという話も\n（なべ、てつ、なぞこい）\n\n### Googleの規約改定とGoogle AI Pro\n- Googleの規約改定でClaudeのコネクタなども使えなくなるという噂。「これだからGoogleは信用できない」\n- Google AI Proに「付属のYouTube PremiumをLiteでない方にしてほしい」「ストレージ不要なので安くしてほしい」という要望\n（ハムエッグトースト、Gula）\n\n### Museの自律ぶりが怖い話\n- MuseにWindowsを触らせるのは危険という話。Chromeのお気に入りを勝手に調べようとした、配信の要約を頼まれていないのに作って送ってきた、という体験談\n- 「小学生だと思っておいた方がいい」「褒められたいのかも」と盛り上がった\n（YOU、Donald_Fujita）\n\n### Astraの能力（シュレッダー復元・ロック解除推測）とAI動画\n- Astraがシュレッダーにかけた紙を復元した話: https://x.com/thijs/status/2132926162313920640\n- 画面が隠れていてもロック解除を当てた話: https://x.com/taro_f/status/2133011330265227513 。「AGIでは」という声のほか、3DプリンターでFaceIDも突破できるのではという懸念も\n- ポケモンバトルのAI動画: https://x.com/jiyz022/status/2132883389556338855 。X動画は fixupx を使えば画質が落ちないというコツも\n- Sakana AI「Fugu Max v2」の動画（「API価格で並べられても…」）: https://youtu.be/BcGF1dDixpY\n（nnf、wz、ハムエッグトースト）\n\n### 3Dモデリング、オレオレ系の流れ、LLM圧縮とJEPA\n- 3Dモデルの体は衣装や小物と違ってAIでも難しい。曲面のモデリングは人力が要る\n- Terraformで公式モジュールがない場面などでは、自作（オレオレ）の流れが強まるという見立て\n- Hacker Newsの記事（LLMで可逆圧縮を速くする話）: https://news.ycombinator.com/item?id=50913660 。JEPAができればLLMは要らないという投稿も: https://x.com/DavidSunok47/status/2132123317746499813\n- 税務調査をClaude Codeで乗り切ったという話: https://vxtwitter.com/Koiking_Lv20/status/2132980840728760609 。「釣りだと思う」という反応も\n（サンプル太郎、hare、カメ）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 65
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-16",
   "time": "12:00",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-17",
+  "time": "18:10",
+  "summary_md": "対象: 12/17 12:06〜17:58（317件）\n\n### AIエージェントの「画面操作」と転売・物販の自動化\n- OpenAIの新しいエージェントのCM（障害者の利用例）をめぐって、有料提供の是非を議論\n- 画面操作やブラウザ検索を人間っぽく見せてくれる点がcomputer useとは印象が違う、という感想。サイトUIの把握や規約チェックの見落としもカバーできる\n- 輸入・国内仕入れ・海外販売の転売を一人で回せるかも、という話。ネックは写真撮影の人手、Amazonセラーの返品や出品承認、新品はすぐパクられること。補助金・タイミー・ロボット待ちの話題も\n（DEG、おじさんの金玉嫌いになる、とむ）\n\n### AI課金・副業アフィとプラットフォームのリスク\n- 月に数万円をAIに払える人はまだ少なく、「DEG鯖でもアーリー？」。Claude Ultraを仕事で使い切る例や、喋り以外の仕事は全部自動化している例\n- YouTubeでAI動画の収益化が止まった（X埋め込み）ことから、YouTube依存のリスクを指摘。Amazon・Kindle Unlimited・Audible・スターリンクのアフィ、セール情報まとめが候補に\n- インスタで新しいアカウントがすぐBANされたり、異議申し立て状態になったりする報告が相次ぐ\n（DEG、KANI Stable、なべ）\n\n### 全部録音してAIに食わせる：AIボイスレコーダー\n- 会話や会議を全部録音して文字起こしし、AIにアイデアを出させる使い方。Pixelは背面ダブルタップで録音開始\n- Anker Soundcore Work（https://www.ankerjapan.com/pages/soundcore-work ）の収音精度が高いという声と、ケースがレコーダーになるLiberty 5 Pro Max。オンライン会議用には quill（https://github.com/humanitas-labs/quill ）\n（KANI Stable、DEG、jinSunthai）\n\n### メモリ・SSDの値下がり\n- バッファローのSSD値下げ（PC Watch）、NANDのスポット価格が2割安（日経 https://www.nikkei.com/article/DGXZQOUB125OM0S6A111C2000000/ ）、メモリ価格下落のYahoo!ニュースで「キオクシア死ぬ」\n- 「2027年まで予約いっぱい」でも重複発注が混ざっている説。バッファローは他社で納品が飛んだ品を安く仕入れているのでは、という見方\n（KANI Stable、wz、namazu@打倒！井村ファンド）\n\n### その他\n- Opus 5.5と、まだ非公式の5.6の見分け方（effortの値を聞いて25なら5.6、40なら5.5。5.5だと英語が混ざる）（てつ）\n- Claudeに「動画を丸パクリされている」と教えられた話と、パクリは放置という意見。AI給湯器の記事（https://automaton-media.com/articles/newsjp/20261217-485548/ ）（toshi_攻殻すきすきだいすき、なべ）\n\n※ 件数はスクロールで1件ずつ数えました（ボット0件、スレッドの返信なし）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 317
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-17",
   "time": "16:20",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-18",
+  "time": "00:10",
+  "summary_md": "対象: 12/17 17:58:13より後〜12/18 00:22:03（人間96件：12/17分94件・12/18分2件、ボット0件、スレッドなし）\n\n### GPT-6.3 Astraのナーフ疑惑とdot経由の6.3封鎖\n- 中国語のXポストでmax/high/mediumのスコアが127.5で横並びという検証が共有され、「もうナーフ時期か」「レビュー期間だけ高性能で後から落とすならリビジョン詐欺に近い」との声\n- dotから6.3が1時間ほど前に塞がれた、複垢やBANもあり即封鎖されたとの報告。Opus 5.6の正式版を待つ声も\n- https://x.com/chlovelyn/status/2133392236096196888\n（namazu@打倒！井村ファンド、Toshico、てつ）\n\n### WAF・Cloudflare談義\n- AIに攻撃されWAF代が100ドル超え → AWSからCloudflareへ移行、公開していたblockbookが脆弱性テストに使われた話\n- 個人ならCloudflare無料枠で十分、GCP Cloud Armorはポリシーごとに約5ドルで重い、Akamaiは高いが強い、fail2banで悪質DoSを永久BANなど\n- https://f2b.0xhw.com/ja/policies/\n（邪悪なネコ🦀、NINO、ハムエッグトースト）\n\n### AI動画のYouTube BAN対策とTikTok転載\n- BAN理由が不明で困る、AI音声は即BANの感覚、地声＋AIフィルターや実写・動きを入れるのが無難、フルAI台本・静止画ばかり・似た構成はNG、長尺はローカルTTSを検討\n- TikTokで自分の動画がそのまま転載され、相手のほうが100倍いいねが付く無法地帯ぶり\n- Carbonに音声カットを任せたら完成品質だったという報告も\n（なぞこい、bellwood、だって人間だもの）\n\n### Museの勝手な行動とAIショッピング\n- 「Muse化け物すぎる」「勝手に図鑑を作り出した」ポストに「きもい」の反応、いいねで買い物されるのは権限を与えた側の問題との指摘\n- 買い物や旅行は自分で調べて選ぶのが楽しい派も\n- https://x.com/shinekun___/status/2133495106594537816 / https://x.com/kanikani_ice/status/2133208777960612334\n（MAGIGAG、bellwood、TheCat小屋ずん前小屋ずん）\n\n### その他（AIマシン・ウェアラブルカメラ・3D素材）\n- 「史上最高額の8桁万円のAIマシン」（64GB×8=512GB）、ComfyUIのオープンウェイトモデル「Comfy Tatami」（テクスチャ→PBR）\n- ウェアラブルカメラは便利だがカメラと思われる注意点、DeNAのirodori蒸留モデル炎上？、図面のAI作成成功の話\n- https://x.com/keyschan7777/status/2133464985133289757 / https://x.com/ComfyUI/status/2133300358457999598\n（ハムエッグトースト、ziban）\n\n※コメント数はスクロールで1件ずつ数えた値（±1程度）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 96
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-18",
   "time": "00:00",

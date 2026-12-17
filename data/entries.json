@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-18",
+  "time": "06:10",
+  "summary_md": "対象: 12/18 00:22:03より後〜05:46:47（人間6件：すべて12/18分、ボット0件、スレッドなし、スクロールで1件ずつ数えた）\n\n### 6.3封鎖の続き：まだ使える？\n- 「使えるけど露骨な使い方をすると怒られるだけでは」という声に対し、「一覧にすら出なくなった人もいる」「まあ一部だけか」と、制限は一部ユーザーだけとの見方\n（gorillapower、juiCYMod🌪Dyson🌪）\n\n### Mistral公式Xの怪しいポスト\n- Mistral公式アカウントから「NemoChonk」モデルとされるmagnet（トレント）リンク付きのポストが共有された。リンクの表示が不自然に切れていて、乗っ取りの可能性もあるため注意\n- https://x.com/MistralAI/status/2133584867233268201\n（おじさんの金玉嫌いになる）\n\n### Claudeの音声入力「quick write」\n- Claude公式が音声入力機能「quick write」を告知、「なんかきてる」と共有\n- https://x.com/claudeai/status/2133624240683589660\n（DEG）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 6
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-18",
   "time": "00:20",

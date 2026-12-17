@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-17",
+  "time": "23:59",
+  "summary_md": "### OpenAIのSkydive・画面操作エージェント\n- 補助金申請を話しながら入力させると1項目ずつ聞いて決算書も探して埋める、「二倍速の人間」と絶賛。15分で使用量約2%\n- 新エージェントのCM（障害者の利用例）から、障害者向け無制限プランの是非や雇用（事務・経理・新卒求人）への影響まで議論\n（DEG、てつ、おじさんの金玉嫌いになる）\n\n### GPT-6.3 Astra：Pro 8割引・ナーフ疑惑\n- Pro 8割引の表示が一部だけに出て「ずるい」と騒ぎ、ずるクレジットの期限やpersistentモードの話\n- 夜はmax/high/mediumのスコアが横並びという検証で「もうナーフ時期か」、dot経由の6.3が封鎖されたとの報告。Astra 6.3の会話分析・パスワード推測の事例も\n（ハムエッグトースト、Ghints、namazu@打倒！井村ファンド）\n\n### AI課金・副業とプラットフォームのリスク\n- 月数万円をAIに払える人はまだ少ない、喋り以外は全部自動化している例。YouTubeのAI動画収益化停止・BAN対策（AI音声はNG、地声＋実写が無難）、TikTokでの無断転載\n（DEG、KANI Stable、なぞこい）\n\n### ガジェット・インフラ\n- 全部録音してAIに食わせるAIボイスレコーダー（Anker Soundcore Work）、SSD・NANDの値下がり\n- AIに攻撃されWAF代が膨らみCloudflareへ移行した話、GCP Cloud Armor・Akamai・fail2banの比較\n（KANI Stable、邪悪なネコ🦀、NINO）\n\n### Googleの新発表\n- DeepMindのサイバーセキュリティ向けモデル「Gemini Titanium」、ゲーム制作ツールpillowfortのGodot対応\n（TheCat小屋ずん前小屋ずん、NINO）",
+  "title": "1日まとめ",
+  "comment_count": 593,
+  "daily": true
+ },
+ {
   "date": "2026-12-17",
   "time": "19:00",
   "videos": [

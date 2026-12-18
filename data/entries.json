@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-18",
+  "time": "23:59",
+  "summary_md": "### 音声UI・ハードウェア新展開（Claude音声モード・DotsのApple Watch対応）\n- Claudeの音声入力「quick write」告知や応答速度0.x秒の音声モードが話題に。「Aqua Voice不要か？」と議論されたが、最終的にAqua Voiceの安さと手放せなさが再評価された\n- Dots（ChatGPT）のApple Watch対応（音声入力・通話）は「可愛い・あつい」と好評だった一方、オフィスでの声出し利用の難しさも指摘された\n（DEG、YOU、なぞこい）\n\n### 動画・エンタメ生成の進化（Kling 4.5・AIゲーム・彼女アプリ）\n- 「溶ける？溶けない？」のKling 4.5検証動画が高クオリティで驚きの声（1ショット500円のコスト感や480p活用、無検閲版への言及）。Meta Muse video 2でのVFX制作やSuno 6.1の歌詞プロンプトも好評\n- AI製ホラーゲーム「ｎ番目のドジョウ」やRobloxのブラウザ化・AI実況展開案、AI彼女アプリ「あいカノ」、ChatGPTのサーモンデモ、PIX AI漫画コンテストなどエンタメ事例が相次いだ\n（ハムエッグトースト、bellwood、namazu@打倒！井村ファンド）\n\n### YouTube収益化・ダイナミックサムネイルとXマネタイズ\n- ADAM氏の動画が100万再生を突破（広告制限あり）し称賛と「収益停止に震えて眠れ」の冗談。YouTubeの「ダイナミックサムネイル」機能には「ドパサムネ」等の反応\n- Xのブックマーク率が高い投稿ノウハウやインプ芸・テキスト系マネタイズの難しさ、収益化停止後の動画作り直し談義も\n（ADAM、DEG、なぞこい）\n\n### Skydive・GPT-6.3 Astraの使用感とOSS・モデル動向\n- PC操作AI「Skydive」の解説動画とローカルLLM対応のOSS版が共有され、全権委任への慎重論も。GPT-6.3 Astraは一部ユーザー封鎖の続報や使用量増加・ナーフ疑惑の体感が挙がった\n- Mistral公式Xの不審なmagnetリンク投稿（乗っ取り警戒）や、OSSでの外部PR取り込み・close問題も話題になった\n（Gula、namazu@打倒！井村ファンド、gorillapower）",
+  "title": "1日まとめ",
+  "comment_count": 104,
+  "daily": true
+ },
+ {
   "date": "2026-12-18",
   "time": "19:00",
   "videos": [

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-18",
+  "time": "18:10",
+  "summary_md": "### Dots（ChatGPT）の Apple Watch 対応\n- Dots（ChatGPT）が Apple Watch に対応（音声入力・履歴・通話）した話題が共有され、「見た目可愛い」「結構あつい」と好評だった一方、オフィスで声に出して使うのは厳しいといった反応も出た。（DEG、Ghints (ぎんつ)、なぞこい）\n  - https://x.com/JournalApple/status/2133769487635599666\n\n### Skydive とオープンソース版\n- 画面監視とマウス・入力代行を行う「Skydive」の解説動画や、ローカルLLMでも動くオープンソース版 Skydive が共有された。\n- ネーミングへのツッコミや「出どころの分からないツールに全権委任はできない」といった慎重論が出たほか、「claudeもでたのか」との言及もあった。（Gula、Toshico、juiCYMod）\n  - https://www.youtube.com/watch?v=DfrgxTDsqps\n  - https://x.com/gosrum/status/2133325088091152806\n\n### X インプ・テキスト系マネタイズと YouTube 収益化\n- X（Twitter）のインプ芸やテンプレ化、テキスト系はマネタイズ先が少ない点が話題になった。\n- YouTube の収益化停止を受けて作り直した動画は前より出来が良いものの、ショートで「自我を出した」スタイルがどう評価されるか気になるとの報告もあった。（ハムエッグトースト、DEG、なぞこい）\n\n### ChatGPT のサーモンデモ\n- サーモンとして遊ぶデモ（`salmon.petergostev.chatgpt.site`）が共有され、泳ぐフォルムへのツッコミや雑談で盛り上がった。（TheCat小屋ずん前小屋ずん、yukkie、namazu）\n  - https://fxtwitter.com/petergostev/status/2133740637417591225/ja\n\n### astra6.3 の使用量と OSS の PR 運用\n- astra6.3 の使用量が増えた気がする、あるいはエフォートがナーフされたのではとの体感が挙がった。（geb123、namazu）\n- OSS で外部 PR が本家 PR に取り込まれて close される件が共有され、こうした扱いだと貢献しづらいとの感想や「場所による」との反応が出た。（だって人間だもの、邪悪なネコ）\n  - https://x.com/mattn_jp/status/2133755268039344335\n\n### その他\n- 「AI失業しました（46歳）」の動画共有や、仕事に時間を取られてプライベートな AI 活動ができないという嘆きがあった。（みよの、Gula）\n  - https://youtu.be/GU8sIn7LO5w",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 31
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-18",
   "time": "16:20",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-19",
+  "time": "06:10",
+  "summary_md": "### Gemini Helium の登場とベンチマーク評価\n- 新モデル「Gemini Helium」の登場が共有され、「日々の暮らしをサポート」という触れ込みや廉価モデル（luna / haiku 相当か）との見方が出た。\n- Artificial Analysis のベンチマーク結果も共有され、Intelligence Index 55 で Opus 5.5 と同点かつコストは約1/3と紹介された。（wz、TheCat小屋ずん前小屋ずん、ハムエッグトースト）\n  - https://fxtwitter.com/ArtificialAnlys/status/2133972228161327373/ja\n\n### GPT-6.3 Astra によるゲーム・映像制作と「トロッコ確率」\n- 二手に分かれた線路で「人以外」を轢いて8連続正解を目指す Web ゲーム『トロッコ確率 1/256』が紹介され、繰り返し遊ぶとホラー展開がある点などが話題になった。（Arcana Aschenbrebrenner、juiCYMod🌪Dyson🌪）\n  - https://trolley-kakuritsu.pages.dev/\n- Beat Saber 作者が ChatGPT Astra 6.3 を使って約2日で街中ダウンヒル自転車レースのシミュレーションを作った事例や、映画『インターステラー』の主人公視点映像（5分・4K、GPT-6.3 Astra で50時間・約260ドル）が共有され、「リアルすぎる」と驚きの声が上がった。（NINO、TheCat小屋ずん前小屋ずん）\n  - https://fxtwitter.com/Split82/status/2133258388536701074/ja\n  - https://fixupx.com/coolish/status/2133449115992506742/video/1\n\n### Anthropic の新プログラミング言語「Rattle」\n- Anthropic が GitHub に公開した実験的プレビュー言語「Rattle」（証明チェック機能付きで、Rust より高速なデバッグビルドを狙う）が話題になった。\n- 「まだ実験段階で情報が少ない」「コンパイル速度はマシンパワーで解決すればよい」といった懐疑論に対し、開発時間の大きな割合を占めるビルド速度（Go 普及の一因や Rust 製ゲームのビルド遅延・SSD キャッシュ問題）を改善できるならインパクトは大きく、AI 活用とも相性の良い言語になり得るとの議論が交わされた。作者（Sujay Jayakar 氏）や Anthropic の開発ループ設計の参考になるのではという視点も出た。（hexe、namazu@打倒！井村ファンド、Toshico）\n  - https://fixupx.com/LuminaBench/status/2133947048709722115\n  - https://github.com/anthropics/rattle\n  - https://x.com/sujayakar314\n\n### パーソナル AI エージェント比較（Muse / Dots / Grok Bot・Codex）\n- Muse と Dots の使い勝手が比較された。Muse はフィード自動生成で情報収集や作業相手にしやすい一方、Dots はセッションを分けられない点が使いづらいとの声が出た。\n- 一方で Dots は、過去のやり取りを覚えていて旅行準備などで気の利いた提案をしてくれる点、Codex 連携で見通しが良い点、そして「Meta ではないこと」が評価された。各ツールの使い分け（Muse をメイン、Grok Bot を X 要約用サブ機、プライベートは Codex・仕事は Claude 等）や、今後の Google Gemini Agent の動向も話し合われた。\n- Meta に対しては、広告事業由来の体質や「『この服かっこいいね』と言ったら勝手に買っておかれる」ような事故への警戒感が強く示された。（おじさんの金玉嫌いになる、Ghints (ぎんつ)、てつ）\n\n### YouTube の bot コメント急増と LINE 誘導\n- ここ数日で YouTube に bot っぽいコメントが増えているという話題が挙がり、投稿者のチャンネル説明欄に LINE 誘導があることから露出目的ではないか、X のリプのように情報商材のマニュアル等に書かれていそうだといった見方が出た。（連鎖阻止、Butterfly、てつ）\n\n※コメント数はスクロールでカウント",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 66
+ },
+ {
   "date": "2026-12-19",
   "time": "06:00",
   "videos": [

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-19",
+  "time": "00:10",
+  "summary_md": "### Kling 4.5 の検証動画と AI 動画の質・コスト\n- 「溶ける？溶けない？」の Kling 4.5 検証動画（no.14・15）が共有され、クオリティの高さに驚きの声が上がった。ワンショット500円は高いとの声もあったが、480p なら安いとの見方も出た。\n- 量は誰でも出せる時代にどう質を上げるかという視点や、無検閲版があれば無双するのではないかといった雑談も交わされた。（namazu@打倒！井村ファンド、ハムエッグトースト、邪悪なネコ🦀）\n  - https://fixupx.com/nbykos/status/2133851859895075273\n  - https://fixupx.com/nbykos/status/2133852341086699979\n\n### YouTube の新機能「ダイナミックサムネイル」\n- 視聴者ごとに 2〜3 枚のサムネイルを自動で出し分ける YouTube の新機能が「革命」として共有され、「ドパサムネ」「ダイナミック収益停止の間違いでは」といった反応が寄せられた。（bellwood、NINO、なぞこい）\n  - https://x.com/tfumihito/status/2133727600967291066\n\n### AI 漫画・VFX・ゲーム制作・エンタメ事例\n- PIX AI の MANGA CONTEST 出品作品が「普通に面白かった」と紹介された。（yukkie）\n  - https://x.com/jinichirokamiya/status/2133829574056415415\n- Meta Muse video 2 で VFX を試作し Astra 6.3 でゲーム用エフェクトに作り直した事例や、AI っぽい効果音が特徴的な Steam ゲーム『Lost Bitcoin』が共有された。（ハムエッグトースト、Gula）\n  - https://x.com/kevin_t_ngo/status/2133594565752021034\n  - https://store.steampowered.com/app/5427110/Lost_Bitcoin/\n- GPT-6.3 Astra で腸をシミュレートする「brown note」のジョーク投稿や、六本木ヒルズで 12/23 から開催される Meta Muse の無料ポップアップ情報、Suno 6.1 は歌詞側のプロンプトがよく効いて面白いという所感も挙がった。（!drast、gorillapower、YOU）\n  - https://x.com/303/status/2133813867142942839\n  - https://x.com/panoravr/status/2133782989134016564\n\n### AI 彼女アプリ「あいカノ」\n- pico.sol の AI 彼女アプリが共有され、「ソラナちゃんはいないのか」といったツッコミや、人気 VTuber を超美麗化した出会い系風チャットアプリを作ったら面白そうとのアイデアが出た。（kakipi、gorillapower、おぢおぢさん）\n  - https://x.com/pico__sol/status/2133901215599648845\n\n### AI 製ホラーゲーム「ｎ番目のドジョウ」とゲーム・実況展開\n- AI で作られた深夜のコンビニ店員ホラーゲームが共有され、「楽しい」と好評だったほか、『That's not my Neighbor』系はテーマ違いの派生を作りやすいため流行っているとの分析が出た。\n- Roblox の人気ゲームを AI で簡易的にブラウザ化したり、AI に実況プレイさせる動画を作ったりすれば幅広い層に刺さりそうだという展開案も話し合われた。（ハムエッグトースト、bellwood、TheCat小屋ずん前小屋ずん）\n  - https://x.com/appuni_7/status/2133564224052011273\n  - https://youtu.be/POwUzci17ps\n\n※コメント数はスクロールでカウント",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 39
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-19",
   "time": "00:00",

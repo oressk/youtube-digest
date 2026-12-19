@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-19",
+  "time": "12:10",
+  "summary_md": "### Gemini Helium（Google AI Ultra）のコスパと使用感\n- SemiAnalysis による試算が共有され、月額 200 ドルのプランで月 10,416 ドル相当（約 52 倍）・月約 720 億トークン分を使えるというコストパフォーマンスの高さが話題になった。\n- 「かなり使える」「コスパいい」との声や、ネオンとヘリウムは似た位置付けなのかという反応が出た一方、「ネオンは自信ありすぎに感じることが多いが、ヘリウムはどうか」という疑問も挙がった。共有された fxtwitter リンクの翻訳機能に言及する投稿もあった。（TheCat小屋ずん前小屋ずん、Ghints、0xnoise）\n  - https://fxtwitter.com/SemiAnalysis_/status/2134000809830412641/ja\n\n### Windows 版 Codex への Skydive 実装\n- Windows 版 Codex に Skydive のボタンが表示されたことが報告され、Windows の Plus プラン利用者でも使えるようになった点を喜ぶ声が上がった。（sashimisoba、Ghints）\n\n### セルゲイ・ブリンの Gemini 開発現場復帰\n- 引退していたセルゲイ・ブリンが現場に復帰し、計算資源を掌握してデミス・ハサビスを現場から外したとする投稿（FT 記事へのリンクを含む）が共有された。\n- これに対し「砂上の楼閣すぎんよ」「本当なら官僚主義はやはり良くない」といった反応があった。（Arcana Aschenbrebrenner、Toshico）\n  - https://fixupx.com/umiyuki_ai/status/2133974736132808852\n\n### 新モデル・動画・音楽・ゲーム制作の動向\n- **Meta Muse Glimmer 1.5**：一般向け GPU 1 枚でローカル実行できる 30B のオープンウェイトモデルで、エージェント性能・コーディング性能に優れると紹介された。（juiCYMod🌪Dyson🌪）\n  - https://x.com/aiatmeta/status/2134035004175028414\n- **Kling 4.5 × Lyria の動画生成**：Kling 4.5 の高い演出表現（音楽は Google の Lyria）を見て、止まっていた作品制作の続行を迷うという事例が共有された。（namazu@打倒！井村ファンド）\n  - https://fixupx.com/mito_ai_la/status/2133332089751609717\n- **その他の制作トピック**：WASM/Rust でのブラウザゲーム開発は反復が遅い反面、Unreal 等がバイブコーダーの選択肢から外れる点では逆に有利との見方（ハムエッグトースト）、Opus はコードでのテクスチャ生成が上手いという感想（TheCat小屋ずん前小屋ずん）、素材を渡すだけで音 MAD が作れるようになったことへの驚き（みよの）が投稿された。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 19
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-19",
   "time": "08:20",

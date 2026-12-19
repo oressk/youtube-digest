@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-19",
+  "time": "18:10",
+  "summary_md": "### Neon・Astra・Opus などのモデル評価と使い分け\n- Neon は探索担当だとハルシネーションが厳しく余らせ気味で、Google Drive 用やマップ専用機、あるいは翻訳＋Colab 付き（1,000円）としての用途にとどまっているという声が相次いだ。\n- Astra については「3D 造形を回すほど崩れる」「最初の驚きが減った」「Opus の方が良いものを作る」といった評価が出たほか、X で見かける美麗な 3D や Live2D の再現は難しく、Blender 等の専門知識がやはり必要との意見もあった。\n- Carbon を一番使っているとの声や、GPT-6.3 Astra のプロンプト講座を試してみようとする投稿もあった。（hare、ハムエッグトースト、Toshico）\n  - https://x.com/0xcodez/status/2131667061084446925\n\n### クレジットリセット予告と消化対応\n- 「Reset landing tomorrow by 4pm PST（日本時間では明日の朝9時頃）」というリセット予告が共有された。\n- 「まだ70%残っている」「何も使っていない」「リセットを使ったばかり」と焦る反応が広がり、Claude Code に使い切るよう命じたという話や、残りクレジットと6日間サイクルへの所感が交わされた。（おぢおぢさん、ハムエッグトースト、Ghints）\n  - https://x.com/thsottiaux/status/2134162240869916889\n\n### Grok Build の Mac VM 対応・開発環境・プラン価格\n- Grok Build が Mac VM と Android エミュレータに対応したニュースが共有され、Windows ユーザーにとっての iOS アプリビルドの障壁を下げられる点や、隔離環境で安全に壊せる点、Agent 時代にビルド環境ごと丸投げできる良さが評価された。中古 Mac と iPhone を AI に与える手配中という話題も出た。\n- 関連して、Mac 版 Claude Duet ネイティブアプリの体験が良いという感想、Bots の Persistent ナーフへの気づき、ChatGPT Pro（100/200/500プラン）の円建て価格設定への疑問も投稿された。（ハムエッグトースト、DEG、hexe）\n  - https://x.com/build/status/2133990381687918854\n  - https://grok.com/news/grok-build-adds-mac-vms\n  - https://grok.com/product/build\n\n### 動画生成・ツール・規制の動向\n- **Kling 4.5 / Muse 動画生成**：Kling 4.5 の検証動画について「今まで作れなかった絵柄の新規性が好意的に受け止められている」との見方や、Muse の動画生成事例への反応が出た。\n  - https://x.com/nbykos/status/2133852341086699979\n  - https://x.com/shimokita_hk/status/2134100033687691644\n- **Anthropic の研究ブロック**：Claude での LLM 事前学習の研究をブロックする動きに対し「不自由」との反応があった。\n  - https://x.com/Sam_McCandlish/status/2134118897267728668\n- **視線解析ツール**：`@bot` で視線解析ツールを作った投稿に対し「地獄みたいな技術が誕生してしまった」とのコメントが寄せられた。（gorillapower、なぞこい、Toshico）\n  - https://x.com/Knesix/status/2134045397471420545\n\n※コメント数はスクロールで集計しました。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 58
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-19",
   "time": "16:20",

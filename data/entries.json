@@ -8,6 +8,14 @@
   "comment_count": 19
  },
  {
+  "source": "deg-stock",
+  "date": "2026-12-19",
+  "time": "12:00",
+  "summary_md": "### ANT（Anthropic関連）の続伸・FR爆裂とHyperliquid建玉上限引き上げ\n- 6時台にANTが$155〜$158水準まで一段高となり、資金調達率（FR）の大幅マイナスやショートカバーを巡って「売り方の敵は売り方」「ハイリキのビッグショーターが含み損1,000万ドル超」といった実況が続いた。\n- HyperliquidのANT先物建玉が上限8.1億ドルに到達した後、9億ドルから12.5億ドルへ上限引き上げとの情報が共有された。営業赤字見込みでも株価が伸びる展開や、Opus 5.6発表・OpenAI（opai）上場への思惑も話題に。\n- 共有リンク：\n  - https://x.com/cb_terminal/status/2134066232483537116 （HyperliquidのANT先物建玉が上限8.1億ドル到達）\n  - https://x.com/DegenerateNews/status/2134076665261396156 （ANT建玉上限が9億ドル→12.5億ドルへ引き上げ）\n  - https://github.com/anthropics/rattle/tree/main\n（DEG、mmk7636、iamyamada）\n\n### DEGのANT戦「+8,550万円」着地報告とIPO・利益確定トーク\n- 元すとぷり・ななもり。氏がAnthropic株で11億円超の利益確定をしたとのニュースをきっかけに、IPO初値売りと持ち続けた場合の逸失利益、70ドル台でのロング成功談などが盛り上がった。\n- DEGはANT戦が「+8,550万円」で着地見込み（内訳はクリプト＋IPO 1,000株、税率36%）と報告。税金・再分配を巡る掛け合いや、S&P500へのANT組み入れ回避を願う声も出た。\n- 共有リンク：https://x.com/livedoornews/status/2125945166242402602 （元すとぷり・ななもり。アンソロピック株で11億円超の利益確定）\n（DEG、トランプの出口、きょ@ダイエット）\n\n### 個別銘柄・指数動向（NVDA・SOXL・日経夜間・PO両建て）\n- NVDA（エヌビディア）はATHから半額水準での拾い・+18%反発が話題となり「市場も不倫慣れ」「NVIDIA許されてる」といった反応が出た。SOXL微益や「来週は血のクリスマスか」との警戒感、金（ゴールド）の伸び悩みにも言及。\n- 山九などのPO（公募増資）両建てや、みずほ証券での売買実績作りによる今後のOpenAI割り当て狙いについても共有された。\n- 日経平均の上昇の85%が夜間との投稿や、2026年IPO関連の投稿も紹介された。\n- 共有リンク：\n  - https://x.com/pandakuma0_0/status/2133884188181057563 （日経平均の上昇の85%が夜間）\n  - https://x.com/maru56/status/2134080133300687145 （2026年IPO関連）\n（DEG、デグseverの新人、namazu）\n\n### その他（ChatGPT SkydiveのWindows対応）\n- ChatGPTの「Skydive」がWindowsにも対応したとの情報が共有された。\n- 共有リンク：https://x.com/chatgpt/status/2134029835479499198\n（今年の漢字8位「漏」）\n\n※コメント数はスクロールにより集計（BOT/APP 4件除外）",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 175
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-19",
   "time": "08:20",

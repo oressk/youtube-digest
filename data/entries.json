@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-19",
+  "time": "23:59",
+  "summary_md": "### Gemini Heliumのコスパ評価と主要モデルの使い分け（Astra 6.3・Neon・Opus）\n- 新モデル「Gemini Helium」がIntelligence Index 55（Opus 5.5と同点・約1/3コスト）かつGoogle AI Ultra月額200ドルで約52倍相当の枠との試算で高評価。一方、Neonはハルシネーションが厳しく余らせ気味との声が目立った。\n- GPT-6.3 AstraはBeat Saber作者の2日制作デモや4K映像事例で驚かれた反面、3D造形の崩れや専門知識の必要性も指摘。夜はリセット予告を契機にAstra 6.3の低消費・常用性や枠縮小・Claude Ultra枯渇が議論された。\n（TheCat小屋ずん前小屋ずん、ハムエッグトースト、namazu@打倒！井村ファンド）\n\n### Anthropic新言語「Rattle」と開発環境（Grok Build Mac VM・Windows版Skydive）\n- Anthropic公開の実験言語「Rattle」（証明チェック付き・Rustより高速なデバッグビルド狙い）を巡り、ビルド速度改善が開発効率やAI活用に与えるインパクトが議論された。\n- Grok BuildのMac VM・Androidエミュレータ対応が「iOSビルド障壁を下げ、隔離環境でAIに丸投げできる」と好評だったほか、Windows版CodexへのSkydive実装も歓迎された。\n（hexe、ハムエッグトースト、DEG）\n\n### パーソナルAIエージェント比較とクレジットリセット対応\n- Muse（情報収集向き）とDots（記憶・Codex連携は良いがセッション分割不可）やGrok Bot・Claudeの使い分け、Metaの広告体質への警戒感が語られた。\n- 12/20朝9時頃（4pm PST）のクレジットリセット予告が共有され、残り70%の消化対応やリセチケ要望で盛り上がった。\n（おじさんの金玉嫌いになる、Ghints、ハムエッグトースト）\n\n### 動画生成（Kling 4.5）・自作ゲームと業界トピック\n- Kling 4.5（×Lyria）による高演出動画や45秒AIアニメ「Yui vs. Toji Fushiguro」が「動画生成でダントツ」と高評価。AI時代のゲーム量産・パクリ文化やブラウザゲーム『トロッコ確率』、Skydiveとの自作ゲーム対戦も話題に。\n- その他、セルゲイ・ブリンのGemini現場復帰報道、Meta Muse Glimmer 1.5（30Bローカルモデル）、Anthropicの事前学習研究ブロック、YouTubeのbotコメント急増などが共有された。\n（namazu@打倒！井村ファンド、Gula[HYPE]、Toshico）",
+  "title": "1日まとめ",
+  "comment_count": 177,
+  "daily": true
+ },
+ {
   "date": "2026-12-19",
   "time": "19:00",
   "videos": [

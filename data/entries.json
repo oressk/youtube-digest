@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-20",
+  "time": "16:20",
+  "summary_md": "### EU第22次制裁によるKuCoin指定とHyperliquid公式アプリ利用制限\n- EUの第22次制裁でKuCoin Globalが指定されたことを受け、Hyperliquidが12/17以降のKuCoin関連ウォレットを公式アプリから締め出し（第三者スクリーニングで高リスク判定）。\n- 公式UIからは操作・出金不可だが、API直接操作や自作・第三者フロントエンド経由なら出金やHYPEアンステークが可能との共有。自作フロントエンドで資金を引き揚げた事例や、12/17以降の直接取引がなくても2hop先経由でBANされた可能性に言及。\n- 制裁法令は猶予期間なしで即時発効するため「逃げ道があるうちに抜く」「ウォレットを使い回さない」べきとの議論のほか、a16zによるHYPE 51万枚アンステーク申請、HYPEの相場観、Lighterなどの話題も出た。\n- 共有リンク・参照: X（@HyperliquidNews、@alex_hunter20、@yasumasakuwada、@kennishjp、@cryptojptrans）、TRM Labs記事\n（sashimisoba、Albert、YOU）\n\n### 日本居住者が使える大手CEXの減少と代替先\n- KuCoinの制限（X @Atoras510）を受け、日本人が使える大手CEXが実質消滅しつつあるとの嘆き。\n- Gateは新規不可・既存口座のみ取引可能や速攻NGとの声がある一方、代替候補としてBingX（X @SOU_BTCのクリスマスイベント紹介）などが挙がった。\n- 裁定取引が難しくなったKuCoinやMEXCをPerpのインデックス参照元にし続けることへの懸念も出た。\n（irukiti、DEG、Maisen）\n\n### BTC相場の急落・軟調な値動き\n- 昼前後にかけてBTCにまとまった売りが出て46k割れを意識する展開となり、ロスカット報告や下落ネタが相次いだ。\n- 土日の値動きへの警戒感や48-49kを焼いてから落ちてほしかった声、来週のリスクオフ懸念、MSTUの行方などが話題に。\n（Yajusenpai.hl、Haru_imori、漢塾）\n\n### 税制改正大綱：BTC ETFのNISA対象外発表\n- 税制改正大綱で「ビットコインETFはNISA対象外」が正式発表され、分離課税の記載もなかったとの共有（X @angorou7）。\n- トレジャリー株はNISA対象である一方、BTC ETFが明示的に外されたことへの驚きや、日本のトレジャリー株への影響（大損懸念か追い風か）について意見が交わされた。\n（DEG、Yajusenpai.hl、Arcana）\n\n※投稿件数（150件）はスクロールで集計（BOT投稿1件を除外）。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 150
+ },
+ {
   "date": "2026-12-20",
   "time": "16:00",
   "videos": [

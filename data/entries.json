@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-21",
+  "time": "00:20",
+  "summary_md": "### 税制改正大綱・BTC ETFのNISA対象外\n- BTC ETFがNISA対象外となる件についての議論が継続。\n- その後はゲーム画像へのツッコミなど雑談へ移行。（邪悪なネコ、キム氏、肉彦）\n\n### HyperliquidのKuCoin関連ウォレット制限・DEX規制\n- EUの制裁パッケージを理由にHyperliquidがKuCoin関連ウォレットを制限した件を共有（[加納裕三氏ポスト](https://fixvx.com/YuzoKano/status/2134628060028944580)）。\n- DEXへのKYC導入や、Rabbyウォレットを手元に残しておく話題が上がった。\n- Michael Saylor氏の「An orange dot for Christmas.」ポストも共有（[Saylorポスト](https://x.com/saylor/status/2134633377563341103)）。（おっさん）\n\n### BTC急騰・急落と往復ビンタ（FR反転・ZEC）\n- 22:09〜22:11頃にBTCが急騰（「47k」、1分で約1000ドル上昇の中国語ポスト: [BidaoOfficial](https://x.com/BidaoOfficial/status/2134643830959767814)）し、ショート勢が焼かれFRが反転したとの声。\n- 22:35には週足方向の投票（28票、「うんこ」61%）が行われ、22:49以降はZECの話題も。\n- 23:00〜23:03に一転して急落し、ロング勢も焼かれ両方向の精算が発生。（ファミキチ、おっさん、DEG）\n\n### 対中半導体規制・Ondo・メタプラネットIR\n- 米上院が先端半導体の対中輸出規制パッケージ（Overwatch法案）を可決したニュースを `#🗑️株式-為替-商品` から転送（[SenatorBanks](https://x.com/SenatorBanks/status/2134649555484627216)）。\n- 亡くなったOndo創業者の母親を裁判所がCEOと認めたニュースを共有（[zoomerfied](https://x.com/zoomerfied/status/2134653398326898953)）。\n- メタプラネットIRのBTC担保融資の説明を共有し、「BTCで借りて返せなければBTCを渡す仕組み」とコメント（[MetaplanetJP_IR](https://vxtwitter.com/MetaplanetJP_IR/status/2134658915703124253)）。（DEG、Do Kwon(parole arc)、だって人間だもの）\n\n### その他雑談（BCG・ポジション・深夜の反応）\n- 夕方は「日本のBCGは触ってはならない」との声やブリリアント期の鯖話、「39kまでポジション持つか！」などの雑談。\n- 深夜は「ビットコインはカス」系の嘆きや、12/21に入ってからのクリスマス・スタンプ雑談など。（Yajusenpai.hl、おっさん、asterKitten）\n\n※対象期間: 2026-12-20 16:20:08〜2026-12-21 00:22:45 JST（12/20分 199件、12/21分 7件）。コメント数はスクロールで集計（BOT/APP投稿・システム通知を除く）。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 206
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-21",
   "time": "00:10",

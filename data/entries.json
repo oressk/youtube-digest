@@ -8,6 +8,14 @@
   "comment_count": 248
  },
  {
+  "source": "deg-stock",
+  "date": "2026-12-20",
+  "time": "18:00",
+  "summary_md": "### 三井住友アプリ不正送金・セキュリティと楽天・三木谷氏の初投稿\n- 三井住友銀行アプリの不正送金問題を受け、物理キー（ハードウェアパスキー）の普及状況や耐量子暗号対応に伴う買い替え懸念などが議論された（https://x.com/melone3710/status/2134510299076350181 ）。\n- 楽天の三木谷氏が情報漏洩問題後初めて投稿（濃厚豚骨醤油ラーメンの記事を共有: https://fixupx.com/hmikitani/status/2134478742609420502 ）したことに対し、「三井住友の不祥事という援護弾が来たから呟けたのでは」「今ツイートすることか」とツッコミが相次いだ。（namazu、Arcana、ガリンペイロ）\n\n### NISA枠とGOOGL・GoogleのAI評価／垢BAN懸念\n- 今年のNISA枠の投資先として **GOOGL** や **三井住友FG**、**ANT** などが挙がり、AI競争で押され気味のGoogleのエコシステム優位性や再評価の余地が話題に。\n- 一方でGoogleアカウント凍結リスクへの警戒感が根強く、antigravity経由ならBANされないという情報（https://x.com/_mohansolo/status/2127598572006744189 ）が出たものの、「Googleの『BANしない』は信用できない」「YouTubeも決算前に収益化停止ラッシュがある」と懐疑的な声が目立った。（忘年会でipadを獲得したたけし、Arcana、namazu）\n\n### 島津製作所の光格子時計「Aether clock OC 020」\n- 2030年の「1秒」の再定義に向けた日経記事（https://www.nikkei.com/article/DGXZQOSG115Z00R10C26A5000000/ ）や島津製作所のリリース（https://www.shimadzu.co.jp/news/2026/wqmxq6betpuyqjim.html 、https://www.newmed.co.jp/gakkai/12431 ）が共有された。\n- 1台5億円・3年で10台目標（初号機はNICT納入）という規模感から業績インパクトが議論されつつ、「DEGが建国して買う」「腕に付けたい」など大喜利的な雑談で盛り上がった。（hexe、エアプ、命の炊飯器）\n\n### VariationalのANT週末FRとBinance資金調達率仕様\n- Variationalの **ANT** で土日にFR（資金調達率）が付かない点が話題になり、BinanceのTradFi無期限先物のFR算出ルール変更アナウンス（https://www.binance.com/en/support/announcement/detail/bdd7d1dc164844eeabcda225b709a9d1 ）が共有された。\n- 「VariationalがBinance仕様を参考にしているなら土日はゼロに収束しやすい」との見方が出る一方、「HyperliquidにはFRがあるのに」との比較も挙がった。（DEG、mmk7636、まーちゃん）\n\n### 金利上昇・不動産購買力とその他市場ネタ\n- 日経／野村試算による「金利上昇で固定金利住宅ローンの借入可能額が約2割減少」の記事（https://x.com/nkinvestigation/status/2134422718871384475 ）や、湾岸マンション割安論に対して「過去バブルと同じチャートならまだ下がる」との慎重論が出た。\n- このほか、米国株はオーバーナイトでしか上がらずデイトレが厳しいという投稿（https://fixupx.com/shenmacro/status/2134193123899462006 ）や、信用売りの損切りネタ（https://x.com/mattun2030/status/2133564761401065954 ）なども共有された。（2b2c、jugulis、DEG）\n\n※コメント数はスクロールで集計。",
+  "title": "DEG鯖 株式-為替-商品",
+  "comment_count": 88
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-20",
   "time": "16:20",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-20",
+  "time": "18:10",
+  "summary_md": "### ジョブホップ vs 無職論争の続きと体力・筋トレ論\n- 上級ジョブホップの年収ライン（2,000万〜4,000万、外資の円建て・ドル建て評価差）や、結婚・子育てに伴う自由時間の減少、大学・新卒1社目のネームバリューの重要性をめぐって議論が続いた。juiCYModの与信枠診断（ https://yoshin-lab.juicymod.chatgpt.site/ ）も共有された。\n- YouTubeなどプラットフォーム依存の危うさから「有職の保険が要る」「まず年間100万の入金力を作れ」といった意見が出た一方、最終的に「やるやつはやる、大事なのは体力→筋トレ」という結論に落ち着き、DEGのスクワット投稿（ https://x.com/DEG_2020/status/2132312885116440762 ）も話題になった。（DEG、Albert、Arcana Aschenbrebrenner）\n\n### なべさんの両立ぶりと成功の再定義\n- 仕事・家族・動画・筋トレ・納豆をすべてこなすなべさんが絶賛され、本人は「仕事は楽で安定しており、YouTubeは収益が止まりうるので辞めない」とコメント。桜井政博の動画（ https://www.youtube.com/watch?v=X6FcraeKrSM ）も共有された。（DEG、なべ、!炎舞炊きをありがとう）\n- 「成功＝金を稼ぐ」という定義に対し、「金を稼ぐ・金を使える・嫁/子どもを持つ」の3点を揃えてこそ説得力があるという再定義案が挙がり、サピックスなど教育費の壁やお金を使う難しさへ話題が広がった。（Albert、DEG、iamyamada）\n\n### ローカルLLM「Muse Glimmer 1.5 30B」への注目\n- Hugging Faceで公開されたローカルLLM「Muse-Glimmer-1.5-30B」（ https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B ）が今回のメイン話題に。ベンチマーク27項目中22項目でトップを記録し、「Grok 4.7 xhigh並み」「半年でここまで来た」「Qwen4-35B-A3Bの旬は終わった」と高く評価された。\n- 無検閲版の性能低下やクラウド版との緩さ比較のほか、64GBメモリ＋9070XT（価格が約2倍に高騰との指摘あり）でのQ4検証予定、ブラウザゲーム生成で約80tok/s出たとの報告もあった。関連して高額AI用PC動画（ https://www.youtube.com/watch?v=4Hd3fzb9jBg ）やAI音MAD（ https://youtube.com/shorts/Kwb4qhYyqXk ）も共有された。（namazu、Gula、juiCYMod）\n\n### その他の話題\n- Googleが未ログイン時の検索結果を3ページに制限したニュース（ https://internet.watch.impress.co.jp/docs/yajiuma/2165921.html ）のほか、Astraで3Dが溶ける件やショート動画の伸び悩み報告があった。（hare、なぞこい）\n\n※投稿数（248件）はスクロールにより集計。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 248
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-20",
   "time": "16:20",

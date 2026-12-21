@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-21",
+  "time": "18:10",
+  "summary_md": "対象期間: 2026-12-21 12:11:39〜18:02:19 JST（58件）\n\n### Claude Duet・Codex・タスク管理\n- Anthropic・OpenAIのモデル弱体化やルーティングをネタにした投稿（https://x.com/AM09_21/status/2134687801090462106）をきっかけに、開発ワークフローの話題へ。\n- Claude Duet（Mac版デスクトップが好評）や主力としてのCodex活用、Notionをハブにしたタスク管理、Claude Projects・Remoteの利用感、自己改善ループやセキュリティ面の脆弱性検知が話題に。（DEG、ハムエッグトースト、Arcana）\n\n### Gemini Agent・Antigravity の動向\n- Gemini Agentへの期待が挙がる中、Antigravityの今後について議論。\n- Antigravity Mobileアプリが明日登場するとの情報（https://x.com/astropol0/status/2134703873076220264）が共有され、Geminiへの統合を望む声も。（ADAM、wz、Arcana）\n\n### Meta Muse のチャット内容広告利用\n- MetaのAI「Muse」がチャット内容を広告に利用するとのITmediaニュース（https://x.com/itmedia_news/status/2134778415819714887）が共有された。\n- 新規ユーザーはデフォルトON・既存ユーザーはオプトインで、後からOFFにしても収集済みデータは利用され得る点や、無料版Museの精度低下疑惑に対し批判やツッコミが相次いだ。（楓、ハムエッグトースト、邪悪なネコ）\n\n### GPT-6.3 Astra スマートグラスと需要急増\n- GPT-6.3 Astra搭載スマートグラスでフリマ・骨董市の腕時計を鑑定する動画（https://x.com/masahirochaen/status/2134707654438363646）が「スカウターのよう」と話題に。目利き合戦や掘り出し物の枯渇、偽造品リスクまで議論が広がった。\n- また、Astraの1週間の需要が昨年7月全体のTPMに匹敵するとのTibo氏の発言（https://x.com/thsottiaux/status/2134916389551132815）も共有された。（DEG、gorillapower、namazu）\n\n### AI動画・3Dモーション・ゲーム制作と収益化\n- KlingでのMV1本制作コストが約1万円との投稿（https://x.com/FRIENDS73539897/status/2134589830902542483）や、映像の3D化・ガンダム『閃光のハサウェイ』風ファンゲーム制作事例（https://www.youtube.com/watch?v=Nf9F3-5DQKc）が共有された。\n- 3Dモーション解析によるスクワット姿勢チェックの試みや、理学療法士による3D歩行・走行解析（https://x.com/nabe_ai_dev_pt/status/2134499594671366246）、ゆっぴ氏のYouTube先月収益100万円報告（https://x.com/yupidcom/status/2130612002330710194）も話題に。（Gula、DEG、toshi）\n\n### その他\n- 前回からの続きでタクシー業界の欠格期間や二種免許のハードルについての補足、また「AIに指示しているつもりが操られていた」という軽口が交わされた。（namazu、gorillapower、Gula）\n\n※投稿件数はスクロールでカウント。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 58
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-21",
   "time": "16:20",

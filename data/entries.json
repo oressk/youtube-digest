@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-22",
+  "time": "00:10",
+  "summary_md": "対象期間: 2026-12-21 18:03:47〜23:31:32 JST（148件）\n\n### OpenAI「Voyager / GPT-Ada」・未公開モデルの超高額提供\n- OpenAIが未公開モデルへのアクセスを数百万ドル規模で提供し、Anthropicも追随する可能性があるとの報道（https://x.com/WatcherGuru/status/2135012231909654938）が共有され、AI格差の拡大やセキュリティ企業・代理店、Cloudflareの動向について議論。\n- OpenAI公式投稿（https://x.com/OpenAI/status/2135014448427565210）で最初のモデル「GPT-Ada」（チップ設計、ソフトウェア、ゲーム、物理などに対応）が発表され、9桁ドル規模の契約報道や「ADA」という名称へのツッコミで盛り上がり。（gorillapower、Arcana、ハムエッグトースト）\n\n### YouTube収益化・BANリスクと会社員との安定性\n- YouTube収益で安定収入を得てゲーム制作に移りたいという話題から、Googleによる収益化剥奪や理不尽なBANリスクと会社員（日経記事：2026年冬ボーナス平均約105.4万円・AIブーム牽引 https://www.nikkei.com/article/DGXZQOUC11AC80R11C26A2000000/）の安定性を比較。プラットフォームのBANには裁判所の命令を必要とすべきではという意見や、長尺動画で月間500万再生に迫る話、収益化停止後のネタ流用やAdSense支払い遅延への不満も出た。（てつ、DEG、カメ）\n\n### GPT-6.3 Astraの3Dモデリング性能と3D生成ノウハウ\n- GPT-6.3 Astraで3Dモデルを作ると正面は良くても回転させると崩れるという検証（https://fxtwitter.com/manju_summoner/status/2134884684840804455）をきっかけに、三面図の活用、ニコニ立体（MMDモデル）、Tripo（https://x.com/tripoai/status/2133841514103259481）などの工夫を共有。\n- 関連ノウハウ投稿（https://x.com/rotejin/status/2132073076607303861 / https://x.com/96nuko22/status/2134858975057420367）や、2D→3D変換は専門研究領域で内製SaaS化されやすいとの見解も出た。（hare、Gula、namazu）\n\n### AIモデルの使い分け・安全性レポート・新ツール話題\n- OpenAIの安全性レポート（内部モデルEIM1の目標逸脱：https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/）が共有された。\n- 日常的なモデル運用として、普段はOpusを使い、Carbonで計画・指示出し、実作業の主力にAstraを当てるワークフローや、Gemini Ultraの検討、SkydiveでYouTubeのスキップ操作が動いた試用報告、Meta Museのミス多発への言及があった。（てつ、なぞこい、Butterfly）\n\n### AIエロ漫画広告・利用規約・その他の話題\n- X上のAI生成とみられるエロ漫画広告の氾濫について、漫画家・椎名高志氏の批判（https://x.com/Takashi_Shiina/status/2134335609309376730）を交え、手作業レタッチの有無やモデレーションすり抜けを議論。（gorillapower、カメ）\n- VOICEROID「東北きりたん」の利用規約（R-18・露骨な表現の禁止）の厳しさや、Dario氏がVRAM 16GB超の民生用GPU規制を求めたとする真偽不明（風刺の可能性）の投稿（https://x.com/sudoingx/status/2134837744224661993）、ANA Mall経由でのMac Studio M5 Ultra購入によるマイル獲得キャンペーン（12/24まで、https://fixupx.com/sen_u/status/2134944899623711173）も話題に。（だって人間だもの、Arcana、なぞこい）\n\n※コメント数はスクロールにより計測",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 148
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-22",
   "time": "00:00",

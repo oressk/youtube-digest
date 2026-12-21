@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-22",
+  "time": "06:10",
+  "summary_md": "対象期間: 2026-12-22 00:16:52〜05:59:33 JST（49件）\n\n### OpenAI「Voyager / GPT-Ada」の限定公開とパートナー展開\n- 企業・研究者向け限定公開の続報が共有され、自然言語の仕様書からRISC-V CPUコアを設計し30%高速化した事例や、Blenderでのラリーカー制作など、チップ設計・ソフトウェア・アニメ・ゲーム・物理・宇宙論への応用が紹介された（https://openai.com/ja-JP/index/voyager/#animation-and-game-development 、https://x.com/openai/status/2135014452965642287 、https://fixvx.com/OpenAI/status/2135014455620846027/ja 、https://x.com/OpenAI/status/2135014448427565210/video/1 、https://youtu.be/Fe1KhJWR-UI）。\n- 審査済みパートナーのみに最先端モデルを提供する方針への批判投稿（https://x.com/tenobrus/status/2135016548750258654）に対し、AI格差やエッジ探索への懸念が挙がった。\n- 最初のパートナーがEpic Gamesである点に触れ、Unityの立ち位置やゲーム・映画の同時制作、小島監督との相性について議論。（gorillapower、NINO、だって人間だもの）\n\n### Claude Opus 5.6 / Sonnet 5.6 リリースとベンチマーク評価\n- Hacker Newsにシステムカードが掲載（https://news.ycombinator.com/item?id=50995436）。Artificial AnalysisではOpus 5.6（max）がIntelligence Index 65点で1位、コストはFable 5.2の半分未満、Terminal-Bench 73%、FrontierCode 2.0 51%と報告された（https://fxtwitter.com/ArtificialAnlys/status/2135099265554997386/ja 、https://fxtwitter.com/synthwavedd/status/2135098821478940984/ja 、https://fxtwitter.com/AdamHoltererer/status/2135094864195047725/ja）。\n- low設定とmax設定のスコア差が小さくベンチマーク上限やコーディング性能の頭打ち、応答速度の速さが話題に。有料プランの1月3日までの利用上限2倍・リセット分繰り越し対応にも反応が集まった。（てつ、TheCat小屋ずん前小屋ずん、NINO）\n\n### ブラウザ完結の日本語TTS「chibi-tts / chibi-yomi」\n- 逆瀬川氏によるブラウザ動作（WebAssembly・450万パラメータ・約10MB）の日本語音声合成と読み・アクセント決定モデルが共有された（https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/#試してみる）。\n- 技術の進歩への感心のほか、irodori-TTSベースのため教師データを入れれば好みの声優の声で喋らせられるのではとの意見が出た。（namazu@打倒！井村ファンド、bellwood）\n\n### AI生成3Dモデルの仕上げ・法線転写\n- 生成したままの3Dモデルは特に胸から上が厳しいという話題に対し、アニメ調の顔には従来のNPR技法である法線転写が有効との助言や、中国系ゲーム公開モデルでの追加学習案が挙がった。（おじさんの金玉嫌いになる、TheCat小屋ずん前小屋ずん、NINO）\n\n### YouTubeの収益停止と版権画像\n- 繰り返しの多いコンテンツによる収益停止（https://x.com/Molt_BCG/status/2134897462649438612）に関連し、版権画像を大量に使うチャンネルの扱いへの疑問が投稿された。（justatree）\n\n※件数はスクロールで集計",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 49
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-22",
   "time": "00:20",

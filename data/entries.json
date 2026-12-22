@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-22",
+  "time": "12:10",
+  "summary_md": "### 1. Claude Opus 5.6 の反響・活用法とホリデー2倍枠\n- Opus 5.6の圧倒的な処理速度や性能（4.5比較や5.6 LowがFable 5.2超えとの評価）が話題となり、公式ベストプラクティス記事（https://claude.dev/blog/getting-the-most-out-of-opus-5-6/ ）も共有。\n- ホリデー企画の使用量2倍（米国太平洋時間1月3日まで：https://support.claude.com/en/articles/19096155 ）やリセットチケット（12/25期限・付与状況の差）に合わせ、「100本作れ」「脆弱性レビュー50回」「止まっていたプロジェクトの一斉再始動」などの活用案が挙がった。\n- 5.6系のリサーチ制限・リルーティングに関する記事（https://casrai.org/news/claude-opus-5-6-sonnet-5-6-launch-research-safeguards-2026 ）も共有された。（wz、てつ、邪悪なネコ🦀）\n\n### 2. OpenAI Voyager をめぐる議論と3D・Blender制作\n- OpenAI VoyagerのBlenderデモが数億円規模のパートナー企業向け限定である点に対し、AIアクセスの階層化やディストピア感をめぐる議論が白熱。一方で「良いプロダクトは高く売れる」との意見や、Voyager応募方法の投稿（https://x.com/momotomo1/status/2135046798045749257 ）も共有された。\n- 早朝にはBlenderでの車モデル作成・法線転写・3Dプレビューアプリ、Astra6.3／6luna／DP v4.1の3D比較も話題になった。（ハムエッグトースト、DEG、Albert）\n\n### 3. セキュリティ・ガードレール比較とIDE脆弱性\n- Cursor・Antigravity・PositronにおけるゼロクリックRCEを報じたPluto Securityのブログ（https://pluto.security/blog/ai-ides-zero-click-rce/ ）が共有された。\n- セキュリティ検証・ペネトレーションテスト系の依頼はGPT系だと拒否されやすいがClaudeでは通りやすい点や、Cyber Verification Program、モデル階層の違いについて意見交換が行われた。（おじさんの金玉嫌いになる、Toshico、だって人間だもの）\n\n### 4. ローカル環境・メモリ不足・ハードウェア事情\n- 並列活用やローカルLLMを見据え、「RAM 128GBでは足りない」との声や、Mac Studio 128GB（約95万円）・DDR5価格・GPU比較、8TB HDDやGoogleドライブでのモデル保管（BAN懸念）などが議論された。\n- 「duet」が必須になりつつあるとの声や、Meta「Muse Network」のニュース、Grok Botでの役割別エージェント運用についても触れられた。（だって人間だもの、Albert、ziban）\n\n### 5. その他のトピック（異動報告・小ネタなど）\n- たこす氏からAI関連部署への異動報告があり、多くのリアクションが寄せられた。\n- サンタがAIを活用しているとする東スポ風のネタ記事（https://x.com/tospo_uma/status/2134849607180177699 ）なども共有された。（たこす、カメ）\n\n※件数はスクロールにより集計。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 311
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-22",
   "time": "12:00",

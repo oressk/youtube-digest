@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-23",
+  "time": "00:20",
+  "summary_md": "### 加納裕三氏のHyperliquid批判ポストとツイ消し\n- bitFlyer加納裕三氏（ゆーぞー）がHyperliquid上の日本株デリバティブ・10倍レバレッジを批判するポストを投稿したものの、その後削除（ツイ消し）され「このページは存在しません」状態に。チャンネル内で最も盛り上がり、一斉に弄る展開となったほか、日本の規制や勧誘要件についての議論も出た。\n- 共有リンク：\n  - 加納氏批判ポスト（削除済み）：https://x.com/yuzokano/status/2135379048666923287\n  - 関連過去ポスト：https://x.com/YuzoKano/status/2129566853475487848 / https://x.com/yuzokano/status/1998558432526479790\n（花咲天使、intel.outside、だって人間だもの）\n\n### Circle×Variational 3億ドル提携とVAR価格\n- CircleがVariationalと3億ドル規模の提携（1億ドル投資・FDV15億ドル、PerpをARCへ展開）を発表したニュースが共有され、注目が集まった。\n- VARの価格水準をめぐるやり取り（DEG氏の「1 VAR=??ドル」への反応やスクショ共有など）もあった。\n- 共有リンク：\n  - 提携報道：https://x.com/zoomerfied/status/2135360616886046918\n  - Variational公式：https://x.com/variational_io/status/2135362523629252722\n（Do Kwon(parole arc)、まーちゃん[VAR]、今年の漢字8位「漏」）\n\n### ハッキング被害とウォレット管理（マルチシグ・分散保管）\n- 約1,600万円の暗号資産盗難被害（警察では追跡困難との報告）をきっかけに、Crypto Drainerや不正マルチシグ化、Trust Wallet旧版の乱数欠陥など原因推測が交わされた。\n- 防衛策として資産の分散保管や2-of-3マルチシグ運用について議論された。\n- 共有リンク：\n  - 盗難被害報告：https://x.com/koyama_take2/status/2135264845570453712\n（越前、だって人間だもの、qwerty）\n\n### 金融取の暗号資産デリバティブ検討・Laser Digitalの$PURR売却\n- **金融取らの暗号資産デリバティブ検討**：報道を受け、既存のCFDやくりっく365との違いについて意見が交わされた。\n- **Laser Digitalの$PURR売却**：Laser Digitalが$PURRを売却・強制清算しているとの投稿と該当ウォレットが共有された。\n- 共有リンク：\n  - 金融取デリバティブ検討報道：https://x.com/aryarya/status/2135314968954405217\n  - Laser Digital $PURR売却投稿：https://x.com/NMTD8/status/2135327469452619991\n  - 該当ウォレット（HypurrScan）：https://hypurrscan.io/address/0xaa1e42c21d71493af1560b75bb293a2401dd157b#spot\n（2b2c、だって人間だもの、おじさんの金玉嫌いになる）\n\n### 相場雑談（BTC・ETF流出・ソラナミーム・HYPE）\n- **BTC・マクロ**：BTC現物ETFの流出報道や、0時時点での「BTC史上初の2年連続下落」投稿、消費者信頼感指数への反応のほか、「底か」「魂のロング」といった相場観のやり取りが続いた。\n- **アルト・個別**：ソラナ系ミームの10倍上昇ポストや、HYPE買い集めの話題も出た。\n- 共有リンク：\n  - BTC現物ETF流出：https://x.com/bitmexsen/status/2135270361700999552\n  - BTC史上初の2年連続下落：https://x.com/sou_btc/status/2135198399469322639\n  - ソラナ系ミーム10倍投稿：https://x.com/stitchdegen/status/2135229124675518927\n（ない、越前、もこたん）\n\n※コメント数（183件：12/22分169件・12/23分14件）はスクロールで集計（BOT/APP投稿1件を除く）。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 183
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-23",
   "time": "00:10",

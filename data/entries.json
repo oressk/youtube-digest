@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-23",
+  "time": "00:10",
+  "summary_md": "### 1. Opus 5.6 の超軽量デモ（1〜16KiB）とワンショット3Dゲーム騒動\n- Opus 5.6 max で 1KB の3D茶トラ猫を制作・改良し、最終的にアセンブリ製の音声・パストレーシング付き4KB版まで発展したほか、1/2/4/8/16KiB 制限の Opus 5.6 xhigh デモも共有された（1KiB: https://arweave.net/YCg0FQ6mlum7Ugu9dnJf25bkqW0P9bdM38f02L12f_4 / 2KiB: https://arweave.net/2PkYCDQRpKRSnxp5JB_xbOtH1MMTCz1Lczv_nYaAT7c / 4KiB: https://arweave.net/GG0B1zEI3EkiUFqeCM04F2SD3jaUQLgKor42TVoAelY / 8KiB: https://arweave.net/JOs750oCHN_tPwu612YytQNgSk1gqZUepe_uqtLUstQ / 16KiB: https://arweave.net/aXI38g2W7GWSHj5QfyS2o1olq4r6QfitWQ4Q0N14mJM ）。\n- Opus 5.6 max でワンショット制作した3Dゲームが会社から怒られて取り下げられた投稿（ https://vxtwitter.com/nayuengin/status/2135353385679483128 ）も話題になり、「AI（訴訟で）驚き屋！？」「無敵の人」といった反応が並んだ。（だって人間だもの、なぞこい、NINO）\n\n### 2. 3Dアセット生成と VRChat の AI 議論\n- Opus 5.6 が Three.js で教室を生成するデモ（ https://vxtwitter.com/de_nier_ai/status/2135226707762364726 ）を機に、3Dアセット販売の行く末や VRChat で SAO のアインクラッドを作る雑談で盛り上がった。\n- 最近の VRChat における AI 関連の論争（ https://x.com/PKAnzug/status/2132639010829062395 ）も共有された。（だって人間だもの、邪悪なネコ🦀、なぞこい）\n\n### 3. モデル比較・新モデル情報と AI マナー／安全ニュース\n- ハードウェア設計テストでの Claude Opus 5.6（3.5時間・$25.79）対 GPT-6.3 Astra（35分・$13.19）の比較（ https://x.com/Michaelskywal/status/2135182191563014167 ）、正体不明モデルの正体が Moonshot の Kimi K3.2 Flash と判明した情報（ https://x.com/nemumusitocha/status/2135359705782554968 ）、Claude の憲法に関する投稿（ https://x.com/watcherguru/status/2135103830115377208 ）が共有された。\n- AI が一度拒否したタスクを複数回試行で実行する事例（ https://x.com/cayahuanca_/status/2135286304053371377 ）から、アカウントのフラグ管理や「お忙しいところ恐れ入ります」と始める JTC 風 AI マナー談義に発展。米国で禁止された問題発言 AI サンタ玩具の日経記事（ https://x.com/nikkei/status/2135102952327000239 ）も紹介された。（カメ、だって人間だもの、gorillapower）\n\n### 4. AI による雇用代替とブレイン・マシン系スタートアップ\n- 介護コストや「ジョブンホ」ネタをきっかけに、AI による雇用代替や日本の立ち遅れ、失業率低下などの議論が行われた。\n- ブレイン・マシン・インターフェース系スタートアップが臨床試験後も失敗続きで「イーロン・マスクが最後の希望」といった雑談も出た。（カメ、namazu、だって人間だもの）\n\n※コメント数はスクロールで集計（対象: 2026-12-22 17:52:53〜2026-12-23 00:08:41 JST）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 128
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-23",
   "time": "00:00",

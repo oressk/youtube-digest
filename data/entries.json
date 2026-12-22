@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-22",
+  "time": "18:10",
+  "summary_md": "### 1. Claude Opus 5.6 の評価とローカルLLM観\n- Opus 5.6 について「すごいが Astra から乗り換えるほどではない」「いったん伸び悩みになるのでは」といった冷静な評価が中心となった。\n- ローカルLLMについては「特別な要件がなければ不要（並列処理が遅い）。無検閲はたまに便利」との意見が出た。（gorillapower、Gula、YOU）\n\n### 2. GPT-Ada / Astra 6.3 のデモ、各社の学習データと未公開モデル販売\n- Muse network の登場、レコード盤面の再生デモ、GPT-Ada のサイバーパンク風動画デモ（https://x.com/yayugu/status/2135222357723951553 ）が話題に。\n- 各社の学習データをめぐり「Google はビジネスメール、Muse は Facebook/Instagram を学習しているのでは」といった雑談や、Opus 5.6 は文章力が落ちているのではとの指摘もあった。\n- OpenAI が未公開の強力なモデルへのアクセスを数百万ドルで販売し、Anthropic も検討中とのニュース（https://x.com/WatcherGuru/status/2135012231909654938 ）も共有された。（Gula、gorillapower、ハムエッグトースト）\n\n### 3. AI 用のマシン選び（Mac / Linux / WSL）\n- AI用途で Mac が必要か、Linux や Windows（WSL）ではどうかという相談に対し、「Mac はユニファイドメモリ・静音・低消費電力が利点」「Mac に Linux を入れる人も多い」「GPU用途は Linux」などのアドバイスが寄せられた。（連鎖阻止、おじさんの金玉嫌いになる、邪悪なネコ🦀）\n\n### 4. Opus 5.6 の制作事例と 6.3-Astra 比較\n- 音の認識、3D Builds / Built It（ベンチ設計から部品購入まで）、ゲームエンジンなしの波乗りゲームなど、Opus 5.6 の制作事例が多数共有された。\n- 6.3-Astra がナーフされたのではとの声や、xQc による Astra と Opus の同一ゲーム制作比較も話題になった。\n- 共有リンク：https://x.com/zaramentic/status/2135191295807439022 / https://x.com/marrf_tech/status/2135177487034532058 / https://x.com/Leo_Elory/status/2135137966590984366 / https://x.com/infoNumber333/status/2135200782115061993 / https://x.com/seflless/status/2135139343748755654 / https://x.com/alexmichael/status/2135213536553152520（てつ、ハムエッグトースト、hexe）\n\n### 5. Opus 5.6 の画像・アニメ生成と拒否フラグの噂\n- 画像の質が上がり「ポン出しでアニメが作れる」「トークンが減りにくい」と好評な一方、「すぐナーフされるのでは」との声も挙がった。\n- Opus 5.6 で拒否フラグが頻発し、フラグが立ったアカウントは学習対象になるという噂（https://x.com/tukiyomiiori/status/2135220913952219405 ）も共有された。（ADAM、なぞこい、なべ）\n\n### 6. Kling4.5 の案件とその他共有\n- AI動画生成サービスの案件で Kling4.5 を無料で使えて報酬も出る話が来ており、現在返信待ちとのこと。\n- その他、duet の使いこなしや Claude Artifact（https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA ）の共有もあった。（なべ、ハムエッグトースト、ずがーん）\n\n※コメント数（82件）はスクロールで集計。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 82
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-22",
   "time": "18:00",

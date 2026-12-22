@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-23",
+  "time": "08:20",
+  "summary_md": "### Anthropicの暗号技術研究メモ公開とZEC・BTC急騰\n- AnthropicがGitHubでビットコインとZcash（ZEC）の暗号技術に関する研究メモ（`crypto-notes`）を公開。ビットコインはコア開発者の提案をもとにした改良議論、Zcashには量子コンピューター攻撃に備えた改良提案が含まれ、Ethereum・Algorand・Monero・Solana・Mina・Cosmos・Polkadot・Sui・Chia・Aleoなどの具体名も言及された。\n- これを受けてZECが1時間で20%超・一時30%高（800ドル超）と急伸し、BTCも47k〜49kドル台まで急騰。「AIさまのお墨付き」「アンソロ様の許し上げ」「病気と薬の両方を提供したら儲かる（マッチポンプ）」といった反応や、雰囲気トレードを自嘲する声で大きく盛り上がった。\n- 共有リンク：\n  - SOU⚡️氏速報ポスト：https://x.com/SOU_BTC/status/2135465315987574844?s=19\n  - Anthropic GitHub研究メモ：https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade\n  - ヨーロピアン氏ポスト：https://x.com/sen_axis/status/2135489782625292390?a=WVkDZSx1cNZvvj690Vs&s=46\n（魚くんさん、おじさんの金玉嫌いになる、邪悪なネコ🦀）\n\n### BTC急伸後の値動き・IBIT空売り比率と年末年始相場の見通し\n- 米最大のBTC現物ETF「$IBIT」の空売り比率が発行済み株式の約4.2%と上場来最高に達しているデータが共有され、ショートカバーやCMEロング増加、夜のPCE発表に向けたボラティリティが話題に。\n- グラスノードによる「年末年始も4.1万〜5.1万ドル推移か」との分析も共有され、49k到達後の失速（「息切れ」「中折れ」）から昨年の激しい「クリスマスツリー」相場を警戒する声が出たほか、バイナンスのTWAP買いやHYPEが遅れて買われ出した動きも注目された。\n- 共有リンク：\n  - The Kobeissi Letter（IBIT空売り比率）：https://x.com/kobeissiletter/status/2134869993648984136?a=BNQNHmwxi9KtNzHTJEk&s=46\n  - CoinPost（年末年始レンジ分析）：https://x.com/coin_post/status/2135487940046581795?a=AAi0qX7lm1CN6FS43NE&s=46\n（おじさんの金玉嫌いになる、NINO、isekaitaiko）\n\n### 国内暗号資産デリバティブ検討報道・その他雑談\n- 東京金融取引所（金融取）と日鉄ソリューションズら3社による暗号資産デリバティブ検討の報道が改めて共有され、「yuzoの許可を取らないと」と前日からの加納氏ネタに絡めた反応が出た。\n- ほか、米国の銀行とブロックチェーンのハッキング自己責任をめぐる雑談や、深夜の年末相場へのぼやきが交わされた。\n- 共有リンク：\n  - ありゃりゃ氏ポスト：https://x.com/aryarya/status/2135314968954405217?a=kyNPlmJQkNZLoN-efxI&s=46\n（nnf、jaga、ARARE一般枠）\n\n※コメント数はスクロールにより集計（BOT/APP投稿1件を除外）。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 201
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-23",
   "time": "06:10",

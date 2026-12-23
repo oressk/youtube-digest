@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-24",
+  "time": "00:10",
+  "summary_md": "### 1. Meta「Muse」× freee 確定申告の大喜利と YouTube 自動運用談義\n- 前回からの Muse 暴走ネタが続き、「消費者金融で相見積もり」「初回金利無料で借りられるだけ借りた」「freee の情報が全部 Meta 行き」「今年だけ freee を使って来年以降は不要にする自動化」といった大喜利で盛り上がった。\n- 実運用面では、`freee mcp` で大体の AI が同様のことができそうとの指摘や、Muse に捨て垢の YouTube 運用を任せたところブラウザ認証や動画投稿がスムーズだったという体験談も共有された。（邪悪なネコ🦀、NINO、てつ）\n\n### 2. Claude プロジェクト内での無検閲 LLM フォールバック構成\n- Claude の PJ 内でセキュリティ拒否された際、PJ 内環境のシークレットに `AUTH_TOKEN` 等を設定することで他の無検閲 LLM プロバイダへフォールバックできたとの報告があった。\n- 「X でよく見る無検閲 Claude はそういう仕組みか」という疑問に対し、全体を無検閲モデルで動かす Claude Code なら Ollama が専用コマンドを出しており、途中から無検閲モデルへ渡す構成は自作が必要との補足があった。（邪悪なネコ🦀、NINO、juiCYMod🌪Dyson🌪）\n\n### 3. ロゼッタの「人間作業禁止令」と AI デザイン添削動画\n- 株式会社ロゼッタが全社員に「作業禁止令」を出し、人間作業は事前申請制へ転換したニュース（ https://fixupx.com/kanpo_blog/status/2135622412863692907?a=0kP2FvDJ7YprvfLW8BY&s=46 ）が共有され、「最前線は人間作業 NG か」「サイバーエージェントも似たことをやっていた」「人間がやる理由を AI に考えさせて申請するのでは」と議論になった。\n- また、プロデザイナーによる「AI ポン出しデザイン」の添削動画（ https://youtu.be/ZGgx-P2EOBc?si=KvXd3h2FH0d25DGh ）も紹介され、「街中が AI デザインで溢れてきた」と話題に。（NINO、邪悪なネコ🦀、DEG）\n\n### 4. Gemini 4 Neon 2 リークとクリスマス利用枠リセットの噂\n- Vertex AI で「gemini-4-neon-2-qcd」が確認されたとのリーク（ https://x.com/pankajkumar_dev/status/2135621729745772604 ）が共有され、「今出しても 5.6 よりしょぼいと見向きもされなさそう」「helium もリークから登場まで長かったので年明けか」「Opus ナーフのタイミングか」といった予想が交わされた。\n- あわせて、12月25日に ChatGPT/Codex の枠が全員リセットされるという噂（ https://x.com/kailangzd/status/2135603866096066619 ）や、Google Antigravity 2.43.0 のソース解析から Gemini 枠のクリスマスリセット・`/memory`・Lyria 3.5（音楽/音声/動画生成）が示唆されている投稿（ https://x.com/raing999/status/2135553860467053004 ）も紹介された。（てつ、aruru、Toshico）\n\n### 5. ローカル画像生成・Fugu/Sakana の評価と GLM-5.4 OSS 公開\n- ローカル画像生成では「Anima の turbo v1.2 がクセが少なくて今のところ良い」との声が出た一方、Fugu Max（Sakana）については「一瞬で見なくなった」「API 価格は競合より安いがサブスク割引が無さすぎて実務的には高い」との評価が出た。\n- 深夜には GLM-5.4 のオープンソース公開（Loop Transformer）を伝える投稿（ https://x.com/zixuanli_/status/2135739729090117838 ）も共有された。（てつ、TheCat小屋ずん前小屋ずん、だって人間だもの）\n\n※投稿数（50件）はスクロール読み取りにより集計。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 50
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-24",
   "time": "00:00",

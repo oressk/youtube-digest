@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-23",
+  "time": "12:10",
+  "summary_md": "### 1. Opus 5.6 の3D/コーディング成果物への反応\n- ゲームエンジンを使わず three.js のみで4,560フレーム（1080p/60fps）を1日で描画した Opus 5.6 チームの事例が共有された（ https://x.com/devteamdrew/status/2135447388966011283 ）。\n- 3DCGのクオリティアップを試したメンバーから「今までと別物」「驚き越して感動」といった声が相次ぎ、細部の弱さも対策次第で補えるといった反応が出た。（てつ、hare、なべ）\n\n### 2. Opus 5.6 によるプレゼン・3Dゲーム制作（驚き屋系デモ＆DEG鯖げぇーむず）\n- 宝玉氏のX投稿（ https://x.com/dotey/status/2125783258474426463 ）のプロンプトを使い、Opus 5.6 xhigh で40分・615KBのHTMLプレゼン「知能爆発」を一発生成できた事例が共有された（ https://claude.ai/artifact/W4HXqYVU5ehqKA9GW9DvpQ#0 ）。\n- また Opus 5.6 xhigh で制作された、Hyperliquid のリアルタイム価格で遊ぶ3Dハイレバゲーム「全ツッパ!レバ鯖」（DEG鯖げぇーむず）が公開され、「神ゲーきた」「なんだこりは！？」と盛り上がった（ https://arweave.net/NuQAlHjyw2FRNveAMBQx9PQR7JjHR-1UTYBok-IVWBA ）。（purukerima(ぷる)、だって人間だもの[HYPE]、てつ）\n\n### 3. Claude の文章力低下と Gemma4 31B の評価\n- ローカルLLMながら上位に食い込む Gemma4 31B と、「Opus 5.6 は文章能力が結構落ちてそう」とするX投稿が共有され（ https://fxtwitter.com/Ada_Lovelace49/status/2135259792390394360/ja ）、「Claude は賢くなるほど文章が劣化する」との共感が寄せられた。（TheCat小屋ずん前小屋ずん、なぞこい）\n\n### 4. Claude の代理ログイン機能・Grok Bot 利用上限2倍などのAIニュース\n- 米国 Pro/Max/Ultra 向けに、Claude がパスキー承認付きでユーザーに代わってWebサイトへログインできるベータ機能が提供開始されたとの速報が共有された（ https://x.com/SOU_BTC/status/2135464737781760322 ）。（wz、邪悪なネコ🦀）\n- Grok Bot が1月4日まで全ユーザーの週間利用上限を2倍にする告知も共有された（ https://x.com/bot/status/2135511441415491678?a=5H1c6R0lABtwkvCtMTs&s=19 ）。（!KUSO煮込み 73.3kg(12/9)高度脂肪肝 慢性肝炎）\n\n### 5. その他（AI画像規制ネタ・Claude Code の演出など）\n- 「おしりを顔にすると画像規制を突破できる説」が現代のAIには通用しなかったとするX投稿（ https://x.com/blue_pen5805/status/2135281311032181084?s=46 ）や、Claude Code の新セッションで雪が降る演出にツッコミを入れる雑談などがあった。（wz、てつ）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 24
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-23",
   "time": "12:00",

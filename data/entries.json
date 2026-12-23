@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-23",
+  "time": "23:59",
+  "summary_md": "### Opus 5.6 の3D制作・ゲーム開発と上限2倍キャンペーンの運用談義\n- Opus 5.6 の超軽量デモや three.js による3D映像、一発生成HTMLプレゼン、Hyperliquid連動3Dゲーム「全ツッパ!レバ鯖」（DEG鯖げぇーむず）や石田三成ゲームなど制作物が相次ぎ「今までと別物」と絶賛された。\n- Claude / Grok Bot の利用上限2倍キャンペーン＋リセット枠で「トークンが減らない」と沸く一方、動画量産でのAI slop問題や複数モデル輪番のコード監査、文章力低下への指摘、Claude代理ログイン機能も話題になった。（てつ、だって人間だもの、ハムエッグトースト）\n\n### Meta「Muse」× freee 確定申告連携の大喜利と実運用\n- Meta の AI エージェント「Muse」と freee の確定申告連携ニュースに対し、「消費者金融で相見積もり」「過去の申告漏れを勝手に訂正」「来年以降は freee 不要化」といった暴走大喜利が夕方から深夜まで盛り上がった。\n- 実運用面では `freee mcp` の代替可能性や Muse による YouTube 捨て垢自動運用のスムーズさが語られた一方、Muse ネットワークでの Facebook 本名表示仕様へのツッコミもあった。（邪悪なネコ🦀、DEG、NINO）\n\n### AI課金 vs 人件費・ロゼッタ「人間作業禁止令」と労働市場の行方\n- 「新卒1人（月25万円）か CC Ultra 8〜10アカウントか」という比較から、労働市場の変化や使いこなせる人間の能力格差、YouTube・バグバウンティによる収益化論まで議論が広がった。\n- 株式会社ロゼッタの全社「人間作業禁止令（事前申請制）」やプロデザイナーによるAIデザイン添削動画も共有され、実務のAI代替の最前線が話題になった。（てつ、DEG、NINO）\n\n### 無検閲LLMフォールバック・ローカルGPU投資とAIエロゲ販売戦略\n- Claude プロジェクト内でセキュリティ拒否時にシークレット設定で無検閲LLMへフォールバックする構成や、Ollama での無検閲 Claude Code 運用が情報交換された。\n- RTX PRO 6000 や HGX B300 などローカルGPU投資の回収試算から、短編AIエロゲの Steam / DLsite 販売と Stripe Atlas 活用案が議論された。（だって人間だもの、邪悪なネコ🦀、juiCYMod🌪Dyson🌪）\n\n### 次世代モデル・リーク情報（Gemini 4 Neon 2・GLM-5.4・Gemma4 31B）\n- Vertex AI での「gemini-4-neon-2-qcd」リークや、12月25日の ChatGPT/Codex・Gemini 利用枠リセットの噂、Google Antigravity 解析（Lyria 3.5 等）が注目を集めた。\n- ローカル勢では Gemma4 31B や画像生成 Anima turbo v1.2 が好評だったほか、深夜には GLM-5.4 の OSS 公開も共有された。（てつ、aruru、TheCat小屋ずん前小屋ずん）",
+  "title": "1日まとめ",
+  "comment_count": 248,
+  "daily": true
+ },
+ {
   "date": "2026-12-23",
   "time": "19:00",
   "videos": [

@@ -44,6 +44,15 @@
  {
   "source": "deg-ai",
   "date": "2026-12-24",
+  "time": "23:59",
+  "summary_md": "### 60秒動画コンテスト開催決定と制作実況\n- ハムエッグトースト・DEG主催、優勝賞品AirPods Max 2（89,800円）で60秒以内の動画コンテスト開催が告知された（モデル指定なし・上限100MB・作者非公開のDiscord投票）。\n- 部門賞案やDEG作品当てなどの裏企画、ネタ出しに加え、夜には制作実況やClaudeのWindows端末フリーズ・5時間制限の話題で大きく盛り上がった。（ハムエッグトースト、DEG、なぞこい）\n\n### Claude Code新機能・Rex比較と大規模マルチエージェント運用\n- Claude Codeのプロジェクト間メッセージング（横断連携）や、スマホからLinuxマシンへ並列サブエージェントを投げるリモート運用、Rexとの使い分け（スマホ・iPadでの快適さや自前UI）が議論された。\n- Neon統括＋120体サブエージェント構成で統括役が自ら作業してしまう挙動や、carbonの速度・消費量、利用枠2倍・リセットチケット消化（Persistent Mode / orca）も共有された。（てつ、NINO、iamyamada）\n\n### 最新モデル比較と動画・3D制作パイプライン\n- Gemini Neon 2の非公式AA Index 74（Opus 5.6・Astra 6.3超え）を巡る評価や、OpenAI GPT-Adaのアニメーション・音声生成、Nano Banana 3の制作向け評価が話題になった。\n- ノーマルマップ・深度マップ生成（nanobanana×Astra）やBlender修正リポジトリ、中華ゲームのPMX／VRM／MMDの扱いにくさなど、AI×3Dキャラ制作の検証も活発だった。（てつ、なべ、くーちん）\n\n### ローカルLLMハードウェア（Intel 480GB GPU・Mac Studio比較）\n- 最大480GB LPDDR5X搭載のIntel GPU投稿を機に、StradaとMac Studio（RAM 128GB）の比較やDDR5帯域、Hugging Face対応・2bit量子化品質・Intelバグ対応への懸念が議論された。（邪悪なネコ🦀、Albert、namazu@打倒！井村ファンド）\n\n### セキュリティツール「mekiki」・注目ニュース共有\n- 怪しいskills.sh対策としてOSSを読み取り専用で検査する「mekiki」や、プロンプトインジェクション前提設計の「Muse Network」が共有された。\n- Devin 30日間無料トライアル、Grok for Startups、M365 Copilotへの業務知識集約、Claudeの2倍枠終了なども話題に上った。（邪悪なネコ🦀、てつ、gorillapower）",
+  "title": "1日まとめ",
+  "comment_count": 354,
+  "daily": true
+ },
+ {
+  "source": "deg-ai",
+  "date": "2026-12-24",
   "time": "18:10",
   "summary_md": "### AIによる3Dキャラ制作パイプラインとモデル素材の検証\n- ノーマルマップや深度マップを活用した3Dキャラクター制作の試行錯誤が活発化。法線マップ・深度マップ生成にはnanobananaが有効とされ、Astraにnanobananaと相談させて出力を改善する試みや、AIが原画と見比べてBlenderモデルを修正できるリポジトリ（https://github.com/CheshireMew/character-3d）が共有された。\n- 360度動画からの3D変換や素体モデルの調達先についても議論。aplaybox.com（https://www.aplaybox.com/u/858250574/model）やmiHoYo系・Nikkeなどの中華ゲー公式配布モデル、Boothの改変モデル、COM3D2変換などが挙がり、頂点データの土台利用と転用規約の線引きも話題になった。（saku、NINO、juiCYMod🌪Dyson🌪）\n\n### Rex と Claude Code の project 比較・モデル選定\n- RexとClaude Codeのproject機能の使い分けについて、NINOは「Windows版はまだalphaだが、スマホ・iPadではMac純正アプリのように快適で、lua scriptsやcustom UIで自前UIを作り込める点が強み」と共有。迷っていたてつもprojectと並行利用してみる流れに。\n- また、Astra 6.3の評価を受けてChatGPT PlusからGoogle（Gemini）へ戻すか検討する声も上がった。（NINO、てつ、YOU）\n\n### リセットチケット・利用枠の消化とエージェント運用（Persistent Mode / orca）\n- CodexやClaude Codeのリセットチケット期限が迫る中、3D作業を回し続けても使い切れない・Proプランの枠2倍化で5時間制限に届かないといった報告が続出。余剰枠の消化策として、画像ファイル0枚・コードだけで動くCC0素材集「Pixel Grove」（https://goemon-labs.github.io/pixel-grove/）のように絵を無限生成させる案が共有された。\n- 運用面ではPersistent Modeの活用や、他ツールへ移行せずorcaを使い続ける姿勢、並列エージェント運用を見る焦りに対する「ゾスの魂で頑張ろう」という掛け合いも盛り上がった。（Toshico、saku、肉彦）\n\n### 注目ツール・ニュース共有（Grok for Startups・ミニ配達ゲーム・音声クローン等）\n- Grok for Startupsの話題（https://x.com/blackright0/status/2135772231833903297）では申請可否や人力審査についてツッコミが入ったほか、iPhone 17で実機テスト中のDeath Stranding＋3Dマリオ風ミニチュア配達ゲーム（https://x.com/fuzzwaa/status/2135855222354546728）やElevenLabs音声クローン関連（https://x.com/fooomin_crypto/status/2132037675511415253）が共有された。\n- このほか、R2値上げやAI解説チャンネルのBAN、業務効率化における「量の改善」と「やり方の質の改善」の違いについても言及があった。（DEG、てつ、hexe）\n\n※コメント数はスクロールで集計",
   "title": "DEG鯖 AI総合",

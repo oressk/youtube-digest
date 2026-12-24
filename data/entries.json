@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-25",
+  "time": "00:10",
+  "summary_md": "### 1. 動画コンテスト開催告知とルール・制作実況\n- ハムエッグトースト・DEG主催で60秒以内の動画コンテストが開催決定。優勝賞品は AirPods Max 2（スターライト、89,800円）。\n- AIモデル指定なし、ファイル上限はサーバー上限に合わせ100MB。応募・投票は当日までの参加アカウント限定で作者名は非公開、Discord投票で複数投票可。\n- 部門賞の提案や応募数予想・DEG作品当てなどの裏企画、ネタ案（AI漫才やサブリミナル等）で盛り上がり、21〜22時台には制作実況やツール（ClaudeのWindows端末フリーズ、5時間制限など）の話題も出た。\n- 共有リンク：https://youtu.be/auAYsHNpd_Q\n（ハムエッグトースト、DEG、なぞこい）\n\n### 2. ローカルLLM向けハードウェア（Intel 480GB GPU・Mac Studio比較）\n- 最大480GB LPDDR5X搭載のIntel GPUに関する投稿をきっかけに、ローカルLLM環境について議論。\n- StradaとMac Studio（RAM 128GB）の比較では、予算次第でArc初導入ならStradaは不要との見解の一方、DDR5の速度やHugging Faceモデル対応は不透明との指摘。\n- 2bit量子化の品質懸念やIntelのバグ対応への不安も挙げられた。\n- 共有リンク：https://x.com/IntelAI/status/2135504098933788947\n（邪悪なネコ🦀、Albert、namazu@打倒！井村ファンド）\n\n### 3. 3Dモデル利用・Claude 2倍枠終了などの雑談\n- 中華ゲームの3DモデルはPMX配布が多くUnityやBlenderでは扱いにくい点や、公開版とゲーム内データの違い、VRM/MMDのAI時代での向き不向きについて意見交換。\n- Claudeの2倍利用枠終了の話題や、ChatGPTとのやり取りネタ・クリスマス雑談、ultracodeのeffort最大設定でPCが重くなる話なども共有された。\n- 共有リンク：https://x.com/KhaliqHussainnn/status/2135759837111701522 / https://galaxyunwritten.com/ja/\n（くーちん、邪悪なネコ🦀、ハムエッグトースト）\n\n※対象期間：2026-12-24 18:00:43 〜 2026-12-25 00:11:17 JST（計178件：12/24分 173件・12/25分 5件、スクロール集計）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 178
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-25",
   "time": "00:00",

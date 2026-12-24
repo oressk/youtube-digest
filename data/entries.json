@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-24",
+  "time": "18:10",
+  "summary_md": "### AIによる3Dキャラ制作パイプラインとモデル素材の検証\n- ノーマルマップや深度マップを活用した3Dキャラクター制作の試行錯誤が活発化。法線マップ・深度マップ生成にはnanobananaが有効とされ、Astraにnanobananaと相談させて出力を改善する試みや、AIが原画と見比べてBlenderモデルを修正できるリポジトリ（https://github.com/CheshireMew/character-3d）が共有された。\n- 360度動画からの3D変換や素体モデルの調達先についても議論。aplaybox.com（https://www.aplaybox.com/u/858250574/model）やmiHoYo系・Nikkeなどの中華ゲー公式配布モデル、Boothの改変モデル、COM3D2変換などが挙がり、頂点データの土台利用と転用規約の線引きも話題になった。（saku、NINO、juiCYMod🌪Dyson🌪）\n\n### Rex と Claude Code の project 比較・モデル選定\n- RexとClaude Codeのproject機能の使い分けについて、NINOは「Windows版はまだalphaだが、スマホ・iPadではMac純正アプリのように快適で、lua scriptsやcustom UIで自前UIを作り込める点が強み」と共有。迷っていたてつもprojectと並行利用してみる流れに。\n- また、Astra 6.3の評価を受けてChatGPT PlusからGoogle（Gemini）へ戻すか検討する声も上がった。（NINO、てつ、YOU）\n\n### リセットチケット・利用枠の消化とエージェント運用（Persistent Mode / orca）\n- CodexやClaude Codeのリセットチケット期限が迫る中、3D作業を回し続けても使い切れない・Proプランの枠2倍化で5時間制限に届かないといった報告が続出。余剰枠の消化策として、画像ファイル0枚・コードだけで動くCC0素材集「Pixel Grove」（https://goemon-labs.github.io/pixel-grove/）のように絵を無限生成させる案が共有された。\n- 運用面ではPersistent Modeの活用や、他ツールへ移行せずorcaを使い続ける姿勢、並列エージェント運用を見る焦りに対する「ゾスの魂で頑張ろう」という掛け合いも盛り上がった。（Toshico、saku、肉彦）\n\n### 注目ツール・ニュース共有（Grok for Startups・ミニ配達ゲーム・音声クローン等）\n- Grok for Startupsの話題（https://x.com/blackright0/status/2135772231833903297）では申請可否や人力審査についてツッコミが入ったほか、iPhone 17で実機テスト中のDeath Stranding＋3Dマリオ風ミニチュア配達ゲーム（https://x.com/fuzzwaa/status/2135855222354546728）やElevenLabs音声クローン関連（https://x.com/fooomin_crypto/status/2132037675511415253）が共有された。\n- このほか、R2値上げやAI解説チャンネルのBAN、業務効率化における「量の改善」と「やり方の質の改善」の違いについても言及があった。（DEG、てつ、hexe）\n\n※コメント数はスクロールで集計",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 94
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-24",
   "time": "18:00",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-24",
+  "time": "12:10",
+  "summary_md": "### Claude Code プロジェクト間メッセージングとクラウド運用\n- Pro/Max/Ultra向けにClaude Codeのプロジェクト間で相互にメッセージ送信が可能になった機能が共有され、プロジェクト横断（「串刺し」）の利便性や粒度整理について盛り上がった（https://x.com/claudedevs/status/2135828462955081861）。\n- クラウド／ブラウザ完結の運用や、通勤中にスマホからLinuxマシンへ作業を投げて複数サブエージェントを並列稼働させる使い方が話題に。自作管理ツールやローカルオーケストレーターとの連携、Duetタスクとの違いについても議論。\n- 関連して、AIで作業速度が3倍になっても割り当て業務も3倍になり給料は変わらないといった実務の体感も共有された。（てつ、ハムエッグトースト、なべ）\n\n### Gemini Neon 2 のベンチマーク評価と最新モデル比較\n- Gemini Neon 2 の非公式AA Indexスコアが74でOpus 5.6やAstra 6.3を上回るとの投稿が共有された（https://x.com/adityaa_behera/status/2135812742812680269）。\n- AA Indexは内容自体は良いものの計測手法が雑だという指摘が出た一方、Astra 6.3の革新性や、画像・YouTube制作向けとしてNano Banana 3の優秀さを評価する声が上がった。（てつ、なべ、namazu）\n\n### 大規模マルチエージェント構成とモデル速度（Neon・carbon）\n- Neonを統括役にして配下に30＋90のサブエージェントを並べる運用で、Neonが統括役を放棄して自ら作業し始めてしまう挙動が報告され話題に。\n- carbonについては性能面の大きな問題はないものの他モデルより遅く、タスクが溜まりがちで消費量も多いとの使用感が共有された。（iamyamada、てつ、肉彦）\n\n### OpenAI GPT-Ada のアニメーション・音声生成とモデル進化\n- GPT-Adaによるアニメーション作品・公式記事（https://x.com/andrewcurran_/status/2135794829431091212、https://x.com/openai/status/2135793003688288338、https://openai.com/index/animating-worlds/）や、OpenAIの音声生成の改善（https://x.com/openaidevs/status/2135893530501685493）が共有された。\n- Opus 5.6のドット絵アニメーション（https://x.com/hakimieiqbal/status/2135708835759210558）や動画品質の大幅な向上、Googleの追い上げや検索・並列クロールによる誤り減少など、スケーリングと進化の速さが語られた。（てつ、なぞこい、おじさんの金玉嫌いになる）\n\n### Devin 無料トライアル・Boris ChernyのClaude Code活用法など\n- Devinの30日間無料トライアル情報（https://x.com/dabit3/status/2135830462530568291、https://x.com/cognition/status/2135827449904861296）や、Boris Cherny氏によるClaude Code活用法の投稿（https://x.com/bcherny/status/2135821781680509089）が共有された。\n- その他、GPT-6.4が30日以内に出るとの噂や、達筆な手書き文字のAI読み取り可否についても軽く触れられた。（てつ、なべ）\n\n### 怪しいスキル対策ツール「mekiki」の共有\n- 前日の怪しいskills.shスキルの話題を受け、OSSを読み取り専用でチェックできるMCP/CLI/Skillツール「mekiki」（https://github.com/sahenjp/mekiki）が紹介された。\n- 「mekiki自体が買収されたらどうするか」「mekikiのmekikiを準備しよう」といった冗談も交わされた。（邪悪なネコ、Ghints）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 84
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-24",
   "time": "12:00",

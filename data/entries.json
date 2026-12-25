@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-25",
+  "time": "12:10",
+  "summary_md": "### 1. Mac Studio / GPUのコスパ議論とローカルLLM速度\n- shi3zのnote記事「400万出してMacStudio 512GBを買うならIntel ARCを買った方が100倍賢い理由」（https://x.com/shi3z/status/2135862317565010379）が共有され、Intel Arcのドライバ安定性やエンコード用途での強みが話題に。\n- 一方でArc Pro B70（VRAM 32GB・38万円）の高価格を受け、R9700（約38万円）、中古RTX 3090（約22万円）、RTX PRO 6000 Blackwell、DGX Sparkなどが代替候補として比較された。\n- ローカルLLM速度として、RTX 4090でMuse Glimmer 1.5が約60tok/s、Qwen4 35B A3B日本語チューン版が約200tok/sとの実測が共有されつつ、GPUの用途が限られるためクラウドで妥協する声も出た。\n（おじさんの金玉嫌いになる、だって人間だもの、NINO）\n\n### 2. ultracode・Codexの利用上限やツール共有\n- 新型Projectsの代わりにultracode + workflowで回している運用談が挙がり、小回りは効くがレールを敷かないとトークンを浪費するとの指摘。リセット後の使用量減少の早さや、Codexのリセット待ち・残量7%といった上限周りの声も続いた。\n- Google公式の「google-gemini/demolab」（https://github.com/google-gemini/demolab）が共有されたほか、astra6.3が一晩中グラボを動かして勝手に動画書き出しやモデル作成をしていた報告もあった。\n（だって人間だもの、てつ、hexe）\n\n### 3. 無検閲LLMとフロンティアLLMの使い分け\n- 全年齢パートをフロンティアLLM、成人向けパートを無検閲LLMに分担する構成について相談があり、安価なflash系での文脈引き継ぎの難しさや、glm5.3-uncensoredのクラウド利用コストが課題として挙がった。\n- ChatGPTの規制感やBANリスクを踏まえた使い分けのやりとりが行われた。\n（連鎖阻止、邪悪なネコ🦀）\n\n### 4. MuseによるYouTube自動運用と一般層向けAIの普及\n- Museに不調なチャンネルを見せたうえで新チャンネル作成から運用まで任せたところ、気づいたらチャンネルを作成しており1日で登録者5人に達したとの報告があり、CAPTCHA突破やClaude/Codexとの拒否挙動の違いに驚きの声が上がった。\n- そこから「手間を省きたい一般層には許可を求めないモデルが人気になり、周囲にも影響が出そうだ」といった普及面の議論へ広がった。\n（ADAM、YOU、DEG）\n\n### 5. AI動画と著作権・IPの価値\n- 呪術廻戦（羂索 vs 高羽）のAI動画（https://www.youtube.com/watch?v=zJYFOFDjECE）が共有され、「もう二次創作の域を超えている」と話題に。\n- 著作権やIP保有者の強さ、「人間はIPを作り、作業はAIに任せる」という役割分担、動画だけ問題視されることへの違和感などが議論された。\n（ハムエッグトースト、DEG、なぞこい）\n\n### 6. AIリテラシーとOpenArt × Klingアニメコンテスト\n- 親が家族や友人の個人情報をChatGPT/Geminiに送信してプロフィール帳を作っていたTogetterまとめ（https://togetter.com/li/2788882）が共有された。\n- OpenArt × Klingのアニメコンテスト（Global Original Animation Challenge、賞金総額2.8万ドル、Kling 4.5 Preview、締切2027-01-14、https://x.com/openart_ai/status/2136197314620592361）が紹介され、「DEG鯖AI部を作って出てみては」との提案が出た。\n（なべ、wz、Albert）\n\n※コメント数はスクロールでカウント（ボット・システム通知0件、スレッド返信0件）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 104
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-25",
   "time": "08:22",

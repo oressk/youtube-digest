@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-25",
+  "time": "18:10",
+  "summary_md": "### ClaudeのアカウントBAN・T3 codeへの警戒\n- Mac環境のClaudeユーザー向けに大量BANやKYC確認の注意喚起を行う韓国語ポストが共有された（https://x.com/db_goyoung/status/2136250138490511443）。\n- これを受け、T3 codeからの読み取りをオフにする動きや「T3 codeはほぼマルウェア」といった警戒の声が出た。\n（邪悪なネコ🦀、キクラゲ | KIKURAGE、namazu@打倒！井村ファンド）\n\n### AIによる3Dキャラクター制作パイプラインと動画生成\n- StableDiffusion（イラスト）→ ChatGPT（三面図）→ MiniMaxH3（ターンテーブル動画）という制作フローのポスト（https://fixupx.com/zaramentic/status/2136069951475851303）が共有されたが、実務経験者から「実際はできない・誇張」との指摘があり、誇大表現との見方で落ち着いた。\n- DEGが投稿した動画（motion3.mov）へのツッコミや、YOUによる紹介動画（DEG_intro_15MB.mp4）・3D酔いの話題、museでNewsPicksのInstagram広告そっくりの出力が出た報告などで盛り上がった。\n（namazu@打倒！井村ファンド、DEG、BIGDANIEL）\n\n### 利用枠リセットと2倍クレジット・複数アカウント運用\n- 利用枠のリセット待ちからリセット直後の駆け込み消費が話題となり、DEGが残り時間のカウントダウンを投稿（一部でコンテスト締切との混同もあり）。\n- 1月3日までの2倍クレジット施策を受け、2アカウント運用を検討するやり取りもあった。\n（DEG、ハムエッグトースト、おぢおぢさん）\n\n### アニメーションコンテスト（OpenArt×Kling）応募\n- 新チャンネルの滑り出しや、応募ファイルの20MB制限・他参加者のクオリティへの関心、応募への自信などが語られた。\n（なぞこい、bellwood、Aschenbrebrebrebrebrenner）\n\n### OpenAI / ChatGPTのアカウントBAN事例\n- データエクスポート不可のままChatGPTがBANされた事例（https://x.com/izutorishima/status/2136324958649483377）や、暴言プロンプトにより「violent behavior」でBANされた事例（https://x.com/qw4kz/status/2136342323894366673）が共有され、反応が寄せられた。\n（ハムエッグトースト、ko*2、yukkie）\n\n### その他\n- 中国の連絡先との面白いDMのやり取りが共有された（https://x.com/_ryu15_/status/2136344840430604608）。\n（だって人間だもの [HYPE]）\n\n※対象期間：2026-12-25 12:00:12〜18:07:22 JST。コメント数はスクロールにより集計（60件、ボット投稿0件、スレッド返信0件）。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 60
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-25",
   "time": "18:00",

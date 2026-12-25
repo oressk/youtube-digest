@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-26",
+  "time": "00:20",
+  "summary_md": "### BTC 5万ドル突破とテクニカル・需給の攻防\n- 16時台後半からBTCが5万ドルを一時突破し、6万ドル・5.6万ドル期待や「血のクリスマス」ネタで盛り上がった（参考投稿: https://x.com/uragadget_net/status/2136131972619776336 ）。\n- Binanceのロング偏り・Hyperliquidのショート偏りやFRマイナス推移、SOLやETH（3,000ドル付近回復）の動向、流動性ヒートマップ（ https://liquiditymapper.com/ ）やArthur Hayes関連クリップ（ https://x.com/0xarslan/status/2136124210896674964 ）が共有された。\n- 夜には日足一目均衡表の基準線や4時間足200MA付近での攻防、「51k定着で抜けるか」、半減期サイクルとの比較なども議論された。\n- （Haru_imori、おじさんの金玉嫌いになる、おっさん）\n\n### Coinbase自社資金流出報道と急落（「血のクリスマス」展開）\n- 22時過ぎ、Coinbaseで自社資金約8,000万ドルが流出（ユーザー資産には影響なし）との報道が拡散され、BTCが5万ドル割れへ急落（ https://x.com/zoomerfied/status/2136447037080273184 、Coinbase Support公式: https://x.com/CoinbaseSupport/status/2136434487609184487 、Wu Blockchain: https://x.com/WuBlockchain/status/2136430169187356719 ）。\n- モノアイが経緯を要約して共有したほか、ショートを保有していたHaru_imoriが利確を報告するなど、急落・反発をめぐって盛り上がった。\n- （モノアイ、Haru_imori、忘年会でipadを獲得したたけし）\n\n### shuの「半財産BTC購入」と深夜の相場リアクション\n- 21時50分ごろにshuが「半財産BTC買います」と宣言し、23時13分に買い完了を報告（「残り半分は来年のインフレと利上げ確率を見ながら」）。\n- 深夜帯には急落後の値動きや「アフリカさん」系の等身大レバロングネタ、年始のHyperliquidエアドロ期待などで雑談が続き、0時過ぎの下げにshuが「下がっとるやないかい！」と反応した。\n- （shu、Africa、カメ）\n\n### SKEB買い戻し・Zaif上場廃止と昔のBTC蛇口（Faucet）懐古\n- ZaifによるCOT・MONA・XCP・SKEBの取扱い廃止（ https://x.com/zaifdotjp/status/2136358252690424102 ）の流れから、過去のSKEB買い戻し騒動の裏話を振り返りつつ、Claude Opusで調査する動きが出た。\n- 流れで「蛇口をひねれば無料で5BTCもらえた」など初期ビットコインのFaucet懐古でも盛り上がった。\n- （ハムエッグトースト、邪悪なネコ🦀、Maisen）\n\n※対象期間のコメント数（272件・ボット除く）はスクロールで計測。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 272
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-26",
   "time": "00:05",

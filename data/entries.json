@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-26",
+  "time": "18:10",
+  "summary_md": "### 1. OpenAIの連続リセットと「AI修行僧」論争\n- OpenAIの利用枠リセットが連続で来ている話題（Tibo氏投稿：2回目のリセットは明日4pm PST）。使い切れない・生活リズムが崩れる・Codexのリセットオプションなどへの反応が続出。\n  - https://x.com/thsottiaux/status/2136713824992731588\n  - https://x.com/thsottiaux/status/2136595292728484104\n- 期限付きクレジット消費をめぐる「AIに使われているのでは（AI修行僧）」論争や、AIトレーナー／導入支援ビジネスのアイデアにも発展。\n- （NINO、Albert、てつ）\n\n### 2. AIモデル比較・進化スピードとツール活用\n- 「今のAIで7か月以上かかる仕事は新AIを待ったほうが早い」とする研究紹介に対し、「ASIは寝て待て！？」などの反応。\n  - https://fixupx.com/shokupan1711387/status/2136281100871983330\n- GIGAZINE「Gemini 4 Neon vs Claude Opus 5.5」比較記事が共有されたほか、Astraが一度拒否すると関連作業まで拒否する挙動をSolへの切り替えで解決した事例、MuseでSeekerを子どもの勉強管理端末化した事例も報告。\n  - https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/\n- （デグseverの新人、namazu@打倒！井村ファンド、sashimisoba）\n\n### 3. AIゲーム・3Dアセット制作とマネタイズ戦略\n- Xの「一撃ハンバーガー」ゲーム紹介を契機に「アイデア勝負の時代」との声。ブラウザゲームのマネタイズ（トークン課金の資金決済法リスク、グッズ導線、BOOTH/Patreon、アセット販売、マーケティングの重要性）を議論。\n  - https://x.com/oab10don/status/2136401697778159929\n- 3Dアセット制作（錆表現・ノーマルマップ最適化）、リミナルスペースホラーや特殊詐欺題材のゲーム案、BOOTHの売れ行き報告も共有。\n- （楓、TheCat小屋ずん前小屋ずん、ハムエッグトースト）\n\n### 4. AI漫画・動画制作とクリエイティブ活用\n- 「いかにもAI漫画から脱却する」note記事、ニコニコAI動画「現行システム調査隊」、ホロライブVTuberのMuse投稿炎上ネタを共有。\n  - https://note.com/fresh_kiwi2408/n/nb4332c4e27f4\n  - https://www.nicovideo.jp/watch/sm47211674\n  - https://x.com/DropMiin/status/2136455172473926141\n- AI動画の会話が棒読みになりやすい課題、動画コンテストのアイデア枯渇、光沢スク水表現・LoRAの雑談、YouTube収益100万円まであと16万円の進捗なども話題に。\n- （邪悪なネコ🦀、炎髪灼眼のほったて小屋、てつ）\n\n### 5. PC・ストレージ・マシン環境（並列処理と増設）\n- CPUコア数による並列上限やストレージ不足から、Mac mini大量購入願望、4TB SSD（約10.98万円）・HDD、クラウドストレージ（GDrive/R2/GCS）、128GBメモリ機やRTX PRO 6000など機材構成の議論が活発化。\n- （ハムエッグトースト、てつ）\n\n※対象期間: 2026-12-26 11:56:56〜17:55:02 JST（件数はスクロール／DOM取得によりカウント、BOT/APP除外）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 209
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-26",
   "time": "18:00",

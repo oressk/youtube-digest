@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-27",
+  "time": "00:20",
+  "summary_md": "### STEPN GO関連の資金流出・承認取り消し（Revoke）注意喚起\n- Polygon上でUSDT 101,424ドルとGGUSD 24,304ドル（計約12.5万ドル）がMOOAR関連コントラクトに集中送金されたとの注意喚起が共有され、アドレス `0x0000000aE77328506A70d54FaC45c1FEB5703000` へのPolygon上の承認取り消し（Revoke）が呼びかけられた。\n- Yawn Rong氏が被害者への全額補償を表明したことも共有された。\n- 共有リンク: https://vxtwitter.com/t2_stepn/status/2136703009786888505 / https://x.com/yawn_rong/status/2136739025965003041 （だって人間だもの、Do Kwon(parole arc)、邪悪なネコ🦀）\n\n### 年末ラリーへの期待とBTC半減期サイクルの季節性\n- 年末742万円を目指すラリーへの期待が出たほか、半減期から2年後は全敗・3年後は全勝という過去データをもとに、「こういうのは逆に行きがち」「2年連続マイナスはない」など今後の見通しを巡るやり取りがあった。\n- 共有リンク: https://x.com/CocostaToru/status/2136011212307706247?Dk=BVmiVXEJhbJQVLUyl0I&s=19 （Cryptron、shu、まーちゃん）\n\n### 取引所・アドレスBAN解除とCEX規制の厳格化\n- Hyperliquid（ハイリキ）／KuCoinでBANされていたアドレスが解除された報告があり、誤BANだったのではないかとのやり取りや、資金を別アドレスへ移してステーキング中のHYPEの解除待ちをしている状況が語られた。\n- CEXの締め付けが厳しくなっているとの感想や、「ネクドロ」への期待も出た。（sashimisoba、Ray、肉彦）\n\n### その他の話題（モナコイン・Rabby Wallet・偽寄付注意喚起）\n- モナコインの価格差とZaifから出金できない状況についての言及や、Rabby WalletのUI変更で使いにくくなったとの声があった。\n- 岡山県総社市長・片岡聡一氏が、自身の名前を使った仮想通貨での寄付は行っていないと否定したX投稿も共有された。\n- 共有リンク: https://x.com/souichikataoka/status/2136726486967079251?Ow=Kemxq5FQJKNRseO4I5o&s=20 （花咲天使、Yajusenpai.hl、HODL2100）\n\n※対象期間：2026-12-26 16:54:50〜2026-12-27 00:16:47 JST。コメント数（33件、BOT/APP投稿2件除く、スレッド返信0件）はスクロールにてカウント。",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 33
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-27",
   "time": "00:10",

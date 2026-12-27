@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-27",
+  "time": "18:10",
+  "summary_md": "### AI時代に生き残る仕事・コンテンツ\n- 動画広告のアービトラージは進み、CPIとLTVがほぼ同額まで行くという見立て。国家に守られた士業やIPはしばらく生き残る、不動産鑑定士は「楽になって守られそう」との声\n- それっぽいコンテンツは飽和するが、お気に入りを作れるかは人次第\n（ハムエッグトースト、DEG、てつ）\n\n### セキュリティ人材とバイブコーディング\n- セキュリティの話題が伸びており、バイブコーダー起因のセキュリティ問題が組織単位で起きそう、セキュリティエンジニアが重宝される時代かも\n- 社内で育てるのは無理、「役員がまた細かいことを言うなと流す」JTCあるあるも\n（楓、gorillapower）\n\n### ChatGPT 1週間160円・Apple初売り\n- ChatGPTのPremiumが1週間だけ160円（Superは17,800円のまま）、「リセット期間に酷使しろということ」。未使用アカウントに1か月無料オファーが来たとの報告も\n- Apple初売りの条件が開示され最大5万円近くの還元に注目、去年はAirTagが余っていた話：https://www.apple.com/jp/shop/gifts/new-year/terms-conditions ／ https://itc-check.com/\n（gorillapower、namazu、DEG）\n\n### duetとClaude Projectsのeffort、Codexの枠\n- duetはeffortデフォルトmid・projectsはlowで、最近duetもeffort指定可能に。本家で指定できないのは課金の布石？→実はできた\n- 報告前に claude -p で壁打ちさせる指示が効くという投稿：https://x.com/joyboze23/status/2136822277157351903\n- Codexを朝から回して40%消費、goal+persistentで作業させたら38分で勝手に終了した報告も\n（ハムエッグトースト、DEG、てつ）\n\n### xQcのバイブコーディング配信とパクりゲー\n- xQcのClaude Fable 5.2 Swarm開発が話題（https://vxtwitter.com/scarletkc/status/2131576001645662298）。配信で作ったゲームが翌日にはパクられる、金さえあれば作れる時代でプロンプトよりアイディア\n- ローカルで回すにはRAM 128GBでも足りない\n（だって人間だもの、Gula、てつ）\n\n### その他\n- M5 Maxが公式より30万円安い投稿（https://x.com/nonnbiri_maru/status/2137042620115472761）と転売・中国持ち込みネタ、推奨RTX 5070 Tiの電卓というAI slop（https://x.com/ahoneko9090/status/2136843838367150173）、「ダムナティオ・メモリアエして」で完全削除できた投稿（https://x.com/IMG_5955/status/2137038248396702010）\n（忘年会でipadを獲得したたけし、きょ@ダイエット、Aschenbrebrebrebrebrenner）\n\n_12/27 11:57:59より後〜18:06:59の人間70件（すべて12/27分、1件ずつ数えた、ボット0件、スレッドなし）。_",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 70
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-27",
   "time": "18:00",

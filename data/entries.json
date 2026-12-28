@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-29",
+  "time": "00:20",
+  "summary_md": "### キューバ攻撃の噂とBTCの乱高下\n- 16時台のキューバ戦争の噂を受けて「戦争はもうええて」「年末年始くらい穏やかに」の声。キューバは世界情勢にそこまで影響あるか、第二次キューバ危機かとの議論\n- 47,730ドルでのロングや、ショートの利確報告（画像）。48k回復の声も\n- CB Terminalの6時間まとめでも「米国がキューバ攻撃、BTC一時4.8万ドル割れ」（https://cb-terminal.dev/ja/topic/ae4e8d22-1b88-4795-bd3f-fa97777f8228）\n（炎髪灼眼のほったて小屋、shu、トランプの出口）\n\n### 岡部氏の投稿と雑談\n- 岡部氏のX投稿の共有（https://x.com/noritaka_okabe/status/2137463691390152744）。ファッションや「ビットコインレインボー」で盛り上がる\n（Yajusenpai.hl、もこたん）\n\n### JPYCのメンテとCoincheckのスプレッド縮小\n- JPYCは12/29 15時〜1/4 9時までメンテ。円転の駆け込み需要はあるかとの話\n- CoincheckがBTCレバのスプレッドを約1/3に縮小（画像）。25万で10BTC売買できるのかとの反応\n（justatree、だって人間だもの、gorillapower）\n\n### BitMartの清算とStrategyの開示\n- BitMartの清算人がHyperliquidとWagyuに協力を要請、創業者がウォレット鍵を渡していないとの記事（https://www.wublockchain.xyz/news/bitmart-liquidators-unauthorized-asset-transfers-founder-withholds-wallet-keys-22169）\n- Strategyの開示（https://x.com/247Wire/status/2137534230154358941）。株を発行して自社株買いかとの声\n- 「リスクオフならBTCは上がるはずでは」との疑問も\n（邪悪なネコ、だって人間だもの）\n\n### 22時台の急な戻し\n- 22:37ごろから急激に戻し「なんじゃこりゃ」。23時台に誤送金防止でKuCoinの出金アドレスのブックマークを全削除した話\n- 00:17のCB Terminalのまとめは「BTCが5万ドル割れ、CXMTの指定解除でMicronも下落」（https://cb-terminal.dev/ja/topic/f5bd1995-794d-47d0-9ce8-822dd2ec3cce）\n（節子、todonotumari111、YOU）\n\n*対象: 12/28 16:23:18より後〜12/29 00:17:18、人間の投稿75件（すべて12/28分、1件ずつ数えた、CB Terminal まとめ2件除外、スレッドなし）*",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 75
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-29",
   "time": "00:10",

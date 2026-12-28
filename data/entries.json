@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-28",
+  "time": "18:10",
+  "summary_md": "### AI利用上限とColab・Codexの使い心地\n- Codexがなかなかクレジット上限まで届かない、/fastで2倍速という話。Colabへの不満も\n- 音楽素人がフロンティアLLM＋自作DAWでBGMを作ってみたら、Sunoのすごさを再確認しただけだった話\n（DEG、てつ、BIGDANIEL）\n\n### 再生数ダッシュボードとウィジェット作り\n- 48時間のリアルタイム再生数をチャンネルまとめて見られる自作ダッシュボードの紹介\n- Claude Artifactsのウィジェットが話題に。成績トラッカーやクリプト用ウィジェット、Scriptableを使ったiOSウィジェットの話も\n- 共有: https://x.com/0xmamedai/status/2137427656010502256\n（なべ、ハムエッグトースト、YOU）\n\n### GPU・ローカルLLMの機材の話\n- RTX PRO 6000やDGX Spark（1台200万円超、GB10機が届かない）、DeepSeek 5が出るという噂、GLMを丸ごと入れたい話\n- BTOのRTX 5070 Ti機を売ろうとしたら断られた話から、ヤフオク・じゃんぱら・Yahoo!フリマ＋AIの売り方談義。Cloud RunでNVIDIA L4を回す仕組みもできた\n- 共有: https://x.com/ItsmeAjayKV/status/2137164100962861150 ／ https://www.sycom.co.jp/bto/silent/silent_master_graphics/rtx5070ti16gb.html\n（邪悪なネコ🦀、ziban、てつ）\n\n### Anthropic炎上・OpenAIの売上鈍化・日本産LLM\n- Anthropicの炎上（マルウェアの件）、FTの報道でOpenAIの売上の伸びが第4四半期の目標を下回ったこと、日本産LLMがQwen3.6レベルに並んだ話\n- 共有: https://fixupx.com/studio_yebisu/status/2137349136320229473 ／ https://x.com/yuma_1_or/status/2137387928557076486\n（Aschenbrebrebrebrebrenner、gorillapower、namazu）\n\n### 石でボウリングするゲームとAIゲーム制作\n- センスのいい物理ゲームが増えてきた。まず道具を作らせて本番に挑む形（ブーメラン等）でいくらでも応用できそう、という話\n- DEGさんは3Dプリンタを買うことに。自分のYouTube動画の進む方向に迷っている話も\n- 共有: https://x.com/shogo_oomori/status/2137163711806894468\n（DEG、Aschenbrebrebrebrebrenner、てつ）\n\n<sub>対象: 12/28 12:04:15より後〜18:05:35の114件（スクロールで1件ずつ数えた、BOT/APP 0件、動きのあるスレッドなし、AI宛ての文言なし）。削除されたとみられる投稿3件は除外。</sub>",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 114
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-28",
   "time": "16:20",

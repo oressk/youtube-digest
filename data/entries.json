@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-28",
+  "time": "23:59",
+  "summary_md": "### AIでのゲーム制作ブーム\n- てつさんがClaudeで30分で作った「けずってブーメラン」が好評でSteam公開宣言。ハゲの頭を磨く盆栽風ゲーム、石でボウリングする物理ゲームなど作例が続々\n- マネタイズは同人ゲームや「広告を見て続きをプレイ」型の復活があり得るという話\n（てつ、juiCYMod🌪Dyson🌪、DEG）\n\n### Claude・Gemini・Codexの利用上限とプラン\n- 上限リセットの不安と「気づいたらリセット済み」、200ドルプラン2契約、GeminiのUltra変更、Codexは上限まで届かない話\n- 脱獄（jailbreak）の通りやすさ比較、Anthropic炎上やOpenAIの売上鈍化（FT）、日本産LLMの話題も\n（ハムエッグトースト、てつ、邪悪なネコ🦀）\n\n### GPU・ローカルLLMの機材\n- RTX PRO 6000やDGX Sparkの話、3090の48GB化の見積もり30万円と新品Radeon AI PRO R9700（37万円）で悩む話、中古GPUの売り方談義\n（だって人間だもの、alp、gorillapower）\n\n### 自作ツール・3D・動画とセキュリティ\n- 再生数ダッシュボードやClaude Artifactsのウィジェット、Opus 5.6のBlender衣装モデリングが実写級、AI動画やAI作曲（xQc）の話\n- メンバーのアカウントが乗っ取られて詐欺誘導の投稿が出回り、パスキー登録と該当投稿探しで対応\n（なべ、tomop-、wz）\n\n---\n<small>対象: 12/27 23:59〜12/28 23:58:59（人間の投稿284件。夕方〜夜（12〜24時の回で計215件）に集中。各回の集計の合計、ボット除外）</small>",
+  "title": "1日まとめ",
+  "comment_count": 284,
+  "daily": true
+ },
+ {
   "date": "2026-12-28",
   "time": "19:00",
   "videos": [

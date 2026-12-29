@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-30",
+  "time": "00:10",
+  "summary_md": "### AIで作るゲームとリアルタイム描画\n- ロボゲーや操作感の良い3Dアクションなど、AIで作った個人ゲームの共有が相次ぎ「どいつもこいつもゲーム作ってる」「みんなロボゲー作ってる」と話題に（https://x.com/ikaretakosuke/status/2137776804048126078 、https://x.com/gyu_outputs/status/2137538839212425714 ）。\n- 「Claudeのトークンが切れたので、余ったCodexでレンダラーを作っている」という報告も。\n- Codex CloudでiPhoneアプリを作ってプレビューできるようになった（https://x.com/OpenAIDevs/status/2137619257206976604 ）。\n（ハムエッグトースト、sashimisoba、ADAM）\n\n### AI二次創作ゲーム・動画と権利問題\n- マブラヴやスパイファミリー×デスノートなど、高品質なAI二次創作が共有された（https://fxtwitter.com/Fairy_Air_Force/status/2136986143896064387 ）。原作者が「やりたい」と反応した例も（https://x.com/kycow/status/2137359927899505095 ）。\n- 「この品質だと本家IPを食うので揉めそう」「AI時代の二次創作ガイドラインが要る」という意見。\n- AIで作った鬼滅の刃の最終回動画が削除された件（https://x.com/htmk73/status/2137769339671445623 ）には、「アニメで未到達の部分を広く公開するのはダメ」との声。\n（ハムエッグトースト、Gula、juiCYMod🌪）\n\n### 人間よりAIが多いネット\n- 個人開発サイトにClaudeBotから大量アクセスが来ている話（https://x.com/odditypot/status/2137442648080494935 ）から、「ネットの9割はAIなのでは」「広告の閲覧数は意味がなくなる」「AIが読みやすい情報だけで良いのかも」という議論に。\n- ランダムチャットがアフィの温床になりつつある、という話題も。\n（カメ、bellwood）\n\n### Geminiリセット・利用上限とNeon2の噂\n- Geminiの利用上限リセットが来て喜ぶ声がある一方、「リセットが早すぎて使い切れない」「Ultraでも5時間制限はきつい」との声も。Codexは「明日もリセット予告あり」。\n- Gemini 4「Neon 2」の噂（https://x.com/KrishnaBuildsAI/status/2137858695371575544 ）で一時盛り上がったが、実際に来ていたのはリセットだけだった。\n（てつ、炎髪灼眼のほったて小屋 🏚️、juiCYMod🌪）\n\n### ナット削りゲームのスコア競争\n- DEGが紹介した「ナット削り」（https://nkworks-games.com/nut-kezuri/ ）が流行り、87%の壁や90.5%に続いて96.6%が出た。\n- 「0.4mmで赤くなるので全体が赤くなるまで削り、0.3mmの黄色を目指す」という攻略が共有された。\n（DEG、namazu@打倒！井村ファンド、炎髪灼眼のほったて小屋 🏚️）\n\n### その他\n- PsyopAnimeの新作（https://youtu.be/R-CQFshTcW0 ）、Claude Opus 5.6の3Dモデリングをネタにしたニコニコ動画（https://www.nicovideo.jp/watch/sm47215074 ）。\n- 0時すぎにはGoogleの「テスト環境からの不正なデータ持ち出し」の記事（https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ ）が貼られ、「？？？？」と反応。\n（だって人間だもの、なぞこい、邪悪なネコ🦀）\n\n対象：12/29 17:56:19より後〜12/30 00:09:44の108件（BOT/APPは0件、スレッドなし、1件ずつ数えた）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 108
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-30",
   "time": "00:00",

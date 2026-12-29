@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-29",
+  "time": "12:10",
+  "summary_md": "## Codex・Antigravityの連続リセットと利用上限\n- AntigravityでもGemini利用枠が再リセット（週次更新時刻は据え置き）との共有 https://x.com/_mohansolo/status/2137657618319728735\n- Codex側もTibo氏が16時(PST)までのリセットを予告 https://x.com/thsottiaux/status/2137685978311720999 、さらに「明日もリセット」と投稿 https://x.com/thsottiaux/status/2137714741552595054\n- 「年内は続きそう、31日までは確定か」「取り上げられる前に使い切れ」という声の一方、自分のCodexはリセットされていない、5時間制限がソシャゲのスタミナのよう、という不満も\n- Anthropicもリセットチケットを配ってほしいという皮肉\n（sashimisoba、肉彦、おぢおぢさん）\n\n## AIで作る3Dキャラ・アバター\n- 頭身調整や揺れボーンまで実装して形になったという報告。ゼロから作るより素体モデルの利用がおすすめ https://github.com/aigamedev916/anime-body （安全性は各自で検証）\n- 雑に作らせると顔や手が崩れるので、解剖学と最適なトポロジーを調べてから作るよう指示すべきという助言\n- 約213万ポリゴンを1本ずつ編み込んだ作品の共有 https://vxtwitter.com/kokushing/status/2137724029456761315\n（juiCYMod🌪Dyson🌪、おじさんの金玉嫌いになる、TheCat小屋ずん前小屋ずん）\n\n## AIに任せる日常・ツール\n- GNOME用の壁紙ウィジェットをAIに作ってもらった紹介\n- DEG氏「Claudeに頼まれたことをskydiveに頼みながらサーバー運営、自分の仕事は発声だけに」\n- ChromeのMuse for Metaがe-Taxの届出・補助金申請・DeFiの出金まで対応してくれて便利\n（だって人間だもの、DEG、ビィｨ）\n\n---\n対象：12/29 02:16:22より後〜11:25:39の39件（BOT/APP 0件、スレッドなし、1件ずつ数えた）。AI宛て文言なし。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 39
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-29",
   "time": "08:20",

@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-31",
+  "time": "00:20",
+  "summary_md": "### ZECの逆行高と1000ドル攻防\n- 全面安の中でZECだけ逆行高。ショートを検討する声が多い一方、「まだ早い」と建値撤退する人も（985ドルにショート注文を置いた人も）\n- 23時台に983ドルまで上げて「1000狙えそう」。0時台のCB Terminalのまとめでは960ドル突破\n- 「ZECに吸われる展開が一番いや」「伸びしろはもうない」と悪態も多い\n- リンク: https://x.com/bitmexsen/status/2138124417704051062\n（hanchooo456、asterKitten、ない）\n\n### HYPEの弱さと来年の仕込み銘柄\n- HYPEは明日に大量アンステークがあるとされ、弱含み。「ハイプよええ」の声\n- 来年仕込む銘柄の投票（HYPE / ZEC / PaperでBTC 3倍ロング / ミーム / 国産コインなど）。DOGEを現物で少し買った人、NEARとZECの続投予想、PQ（耐量子）対策コインのロング案\n- JPYCのせいでWTAOを買い逃したという話\n（Yajusenpai.hl、花咲天使@2027年は防弾腹筋、ない）\n\n### Paper（Papertrade）とハイリキの使い分け\n- PaperはFR（資金調達率）がないので、7か月以上の長期ロングならPaperが有利（利益の12%は引かれる）。ショートはハイリキが向くという整理\n- Bybitの流動性マイニング（レバ1〜10倍、FR・金利0%）という代替案や、DeFiのレンディングで実質レバをかける案も。Paperの凍結や悪質な大口（ファッカー）を心配する声\n（越前、だって人間だもの、green）\n\n### 取引所の日本人締め出しとCEXの話\n- 抹茶（MEXC）も日本人を締め出すかという話題で「もうBingXしかない」とネタに。「CEXがなくてもPerp DEXとNEARで足りる」という意見も\n- リンク: https://x.com/ametomuchi123/status/2138171493574123909\n（だって人間だもの、魚くんさん、Ray）\n\n### 年末のマクロとニュース\n- 2026年の年初来リターンはBTC −43%（HYPEは+164%という声も）。21SharesがDOGE・ETH・SOLのETFを閉鎖、Fidelityが1450万ドル分のBTCを購入、Ethereum Foundationが楕円曲線暗号への改良された攻撃を公表（「量子ハックネタではもう動かない」）\n- リンク: https://x.com/tonkatsu_index/status/2138210042482774297 / https://x.com/cryptodotnews/status/2138127102209929612 / https://x.com/Litest/status/2138155157586350405 / https://x.com/zoomerfied/status/2138263079595229618\n（漢塾、だって人間だもの、DEG）\n\n_対象: 12/30 16:27:30より後〜12/31 00:22の人間の投稿163件（12/30分158・12/31分5）。スクロールで1件ずつ数えた。CB Terminalのボット2件は除いた。スレッドなし_",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 163
+ },
+ {
   "source": "deg-ai",
   "date": "2026-12-31",
   "time": "00:10",

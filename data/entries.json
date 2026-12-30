@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-30",
+  "time": "12:10",
+  "summary_md": "## Codex「連続リセット」最終日とリセット待ち\n- 朝から「tiboリセットまだか」と待つ声が続き、10:48ごろリセットが到来。「連続リセ最後の日」「次のリセットはなさそう」との見方\n- 明日11時までに使い切る、もらったクレジットが明日で消える、など駆け込み消費の話題。Claude/ChatGPTの5時間制限が週間枠の何％にあたるかの比較も\n- 共有: https://x.com/thsottiaux/status/2138086935554113935\n（肉彦、hare、なべ）\n\n## Gemini Carbonの重み流出の噂\n- BitTorrentにGemini Carbonの重みがアップロードされたらしいとの情報。コード流出に続き重みもか、性能が高いモデルなのにあまり話題になっていない、との反応\n- 共有: https://x.com/0xjackkk/status/2137975324000571558\n（だって人間だもの、てつ）\n\n## 無検閲ローカルLLMと追加学習\n- 検閲を外しつつ性能も改善した派生モデルQwen4-35B-A3B-Unboundが紹介され、Abliterationに加えて追加学習（DPO等）している点が評価された。比較対象はMuse系abliteratedモデル（VRAMが少ない環境向き）\n- DeepSeek v4.1 Flashを無検閲化してDGX Spark向けに量子化した運用、D270の購入予定、R9700（非CUDA）でも戦える、GPUメモリの量が勝負という話\n- ComfyUIへの不満（UIは不要、フォーマットがひどい）や、方向性が決まったらペルソナや画風をモデル（Qwen-Imageなど）に焼き込むほうが一貫性が出る、LoRAも1年前より進化した、などの議論\n- 共有: https://huggingface.co/nokeepai/Qwen4-35B-A3B-Unbound / https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF / https://github.com/sfumato-ai/tela\n（VWC、邪悪なネコ🦀、namazu@打倒！井村ファンド）\n\n## 配信者向けツールは売れるか\n- 「配信者にツールを売るのは売れそう」「無償提供して広告になってもらう」案に対し、最近のVTuberはよく使っている一方、母数が少ない、同接の多い配信者は使っていない、との指摘\n- 共有: https://x.com/hati_magami/status/2137563883518951682 / https://vithagoras.booth.pm/items/9442697\n（DEG、だって人間だもの、gorillapower）\n\n## AIで作る3Dモデル・アバター\n- 下着や衣装のオートフィッティング、検閲で断られる部分を自作のモーフエディタで対応する、などの進捗共有。VTuberモデルも作ってみたという投稿\n- スク水の食い込みをテクスチャとモーフのどちらで表現するか、ノーマルマップによる質感・光沢の出し方、Unreal Engineを使う案などの議論\n- soundスキルの日本語音声はまだ使い物にならず、ElevenLabsに移るという声も\n- 共有: https://x.com/sashimisoba/status/2138067186048786726\n（おじさんの金玉嫌いになる、邪悪なネコ🦀、TheCat小屋ずん前小屋ずん）\n\n---\n対象: 12/30 03:55:37より後〜12:09:25（JST）の人間の投稿179件（1件ずつ数えた。BOT/APP 0件、スレッドなし）。AI宛ての隠し指示は見つからなかった。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 179
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-30",
   "time": "12:00",

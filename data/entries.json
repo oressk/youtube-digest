@@ -33,6 +33,15 @@
   "daily": true
  },
  {
+  "source": "deg-crypto",
+  "date": "2026-12-30",
+  "time": "23:59",
+  "summary_md": "### HYPEの急落と下値待ち、来年の仕込み銘柄\n- 朝はCFTCが株式の無期限先物の承認を差し止めたことでHYPEが急落。その後も明日の大量アンステークを控えて弱含み、下値待ちの声\n- 来年仕込む銘柄の投票（HYPE / ZEC / PaperでBTC 3倍ロング / ミームなど）\n（todonotumari111、Yajusenpai.hl、あきと）\n\n### ZECの逆行高\n- 昼の全面安から、14時台にZEC主導で急反発。夜もZECだけ逆行高で、983ドルまで上げて1000ドルを試す展開。ショートを入れるかどうかで意見が分かれた\n（hanchooo456、節子🤜、asterKitten）\n\n### 国内でCEXが使いにくくなる問題（Gateの日本撤退、MEXC）と、Paperとハイリキの使い分け\n- Gateの日本撤退に続いてMEXCも日本人を締め出すかという話。「Perp DEXで足りる」という声も\n- 長期ロングは資金調達率のないPaper、ショートはハイリキが向くという整理\n（だって人間だもの、越前、Yajusenpai.hl）\n\n### 年末のマクロとニュース\n- BTCは年初来で−43%。21SharesがETFを閉鎖、Fidelityが1450万ドル分のBTCを購入、Ethereum Foundationが楕円曲線暗号への改良された攻撃を公表。規制やハックのニュース、TAOロングとBittensorへの攻撃の疑いも\n（漢塾、だって人間だもの、花咲天使@2027年は防弾腹筋）\n\n---\n※コメント数は counts.jsonl の12/30分の合計（ボット除く、スレッド返信含む）。Discordは読み直していない。",
+  "title": "1日まとめ",
+  "comment_count": 351,
+  "daily": true
+ },
+ {
   "date": "2026-12-30",
   "time": "19:00",
   "videos": [

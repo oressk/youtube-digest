@@ -76,6 +76,14 @@
   ]
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-31",
+  "time": "06:00",
+  "summary_md": "対象: 12/30 22:55:22より後〜12/31 05:17:30（人間15件、すべて12/31分、メッセージIDで1件ずつ数えた、ボット0件、スレッドなし）\n\n### マルチエージェント構成での作業改善\n- 指示を守らないorcabot（Astra）をNeon orchestratorに替え、配下にAstra・Opus・Fable・Carbonを置いたら作業の割り振りがうまくなったという報告（細部は不明）\n（肉彦）\n\n### AI×3D・物理シミュレーションの進化\n- リアルタイムの次世代ボディ物理（FEM + Unity）の動画に「シンギュラリティは近い」「めっちゃ暴れてる」と反応 https://x.com/AIDispatchLab/status/2138271645869707684\n- Claudeや360度写真を使ったBlenderモデリングの事例共有。360度カメラがまた欲しくなったとの声 https://fixupx.com/monoisakuraVR/status/2138179210795733300 / https://fixupx.com/monoisakuraVR/status/2138253414014538221\n- 3Dモデル作成に挑戦中のメンバーが、4回ほどのプロンプトでここまで作れたと動画を共有。影をテクスチャに含めるかレンダラ側で処理するかで悩み中\n（肉彦、おじさんの金玉嫌いになる、Goose）\n\n### 成人向けAIは「裏」の領域\n- 「喘ぎ声シミュレーター」の告知を受け、こういう方面は進みが早いという話に https://x.com/genkifine_hero/status/2138204740425298006\n- 表の事業はメジャーどころが全部取っていくので狙うなら裏、無検閲が必要な成人向けはエッジとドメイン知識（フェチ）があればまだ戦えるかも、という意見\n（Goose、肉彦、Toshico）\n\n### その他\n- 同人誌即売会シミュレーターの紹介 https://play.framesynthesis.com/ja/doujinshiconvention/\n（Gula）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 15
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-31",
   "time": "00:20",

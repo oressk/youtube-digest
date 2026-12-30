@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-30",
+  "time": "18:10",
+  "summary_md": "### ローカル生成向けGPU選びと成人向け用途\n- 成人向け画像を自前で作るならローカル環境、という流れから機材談義に。RTX PRO 6000（約300万円）は値下がりしにくく「いつ買っても同じ」、手軽さならR9700（32GB・約37万円）やM5 Max、生成速度だけならR9700×4の方が速いが学習はできない、という意見\n- GPUレンタルは6000で1時間200円程度（Vast.aiは最安$0.736/時間）。Colabは予約が取れず不評、Vertex AIのクレジットを勧める声も\n- 中国製GPUの話題：Moore Threads MTT S180（96GB）が2000ドルなら割安だがドライバ次第、VRAM 192GBのMTT X500も\n- Codexでも成人向けの画像が作れたという報告や、ピクスペでの販売が流行りという話も\n- 共有: https://www.macnica.co.jp/business/semiconductor/manufacturers/tenstorrent/products/149968/ ／ https://wccftech.com/moore-threads-launches-chinas-fastest-gaming-gpu-mtt-s180-96-gb-memory-7x- ／ https://www.techpowerup.com/gpu-specs/mtt-x500.c4565\n（VWC、邪悪なネコ🦀、だって人間だもの）\n\n### UnityかThree.jsか、AI時代のプログラミング言語論争\n- Unityは落ち目でThree.jsやUnreal Engineが増えている、モバイル向けはまだUnityが強い、Rust＋wasmもいける、という議論\n- VWCさんが忘年会用にThree.jsで作った抽選機を共有（アセットはすべてローカル生成）: https://dope-bingo.company-f1e.workers.dev/\n- 言語論争に発展：Rustはコンパイルが遅くAIに向かない、AIが間違わないならC++の方が低レイヤーを触れる、試作はTypeScript 7・本番はGo、Zigに流行ってほしい、など。「コードはAIが書くから人間は宗教戦争くらいしかやることがない」との声も\n（VWC、おじさんの金玉嫌いになる、てつ）\n\n### コーディングAIの使い分けと利用枠\n- Astraのpersistentモードは便利だが枠の消費が激しい、ChatGPTの6.2インスタントは枠を食わない、チャットとの枠合算が不満、という話。Codex推しだったがClaude寄りになりつつあるという人も\n- 実装はCarbonかOpus（＋DeepSeek V4.1 Flash）、Astraはレビュー役が手堅い、という使い分け。piの拡張は自作しているとして https://github.com/voidwarriorchan/pike が共有された\n- Codexの利用枠リセットは今朝が最後だったと判明（https://x.com/thsottiaux/status/2138086935554113935 ）。Gemini Proの$100プランを使い切り$200にするか、Neon2の段階的提供の噂も\n- そのほか、Cloudflareのエージェント用ブラウザ https://kitesurf.dev/ 、最大4/5のAI補助金の話題\n（おじさんの金玉嫌いになる、てつ、VWC）\n\n### YouTube長尺の自動化とBANのリスク\n- 長尺動画をほぼ自動化して1日1本という人に対し、「自動化はBANされそう」「AIは放っておくと他の人にも同じ企画を提案するので、まったく同じ内容の動画ができる」との指摘\n- 自分のチャンネルの型を真似された動画が、AIに聞いても同じ提案をしてくるという実例も。市場選定や競合が失敗した理由の分析が大事、ショートで伸ばすのが一番難しいという話\n（akirattt、toshi_攻殻すきすきだいすき、てつ）\n\n### 新しい画像・動画・音声モデル\n- AlibabaのQwen-Image-3.5の発表に盛り上がり（https://x.com/Alibaba_Qwen/status/2138184689110405281 ）。オープンウェイトでの公開に期待、法線マップも作れそうとの声\n- 動画生成モデルMAGI-2をRTX PRO 6000や5090に載せるための量子化の試み（https://huggingface.co/AtomicChat/MAGI-2-W3A8 ）\n- 「世界最強のTTS」の話題、Qwen4 Unboundの派生モデルEnpitsu-JA v2の利用報告\n（VWC、だって人間だもの、saku）\n\n---\n対象: 12/30 12:10〜18:12 JST・251件（ボット0件、スレッドなし）。件数はスクロールで1件ずつ数えたもの。",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 251
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-30",
   "time": "18:00",

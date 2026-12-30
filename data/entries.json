@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-31",
+  "time": "00:10",
+  "summary_md": "対象: 12/30 18:12:05より後〜22:55:22（人間162件、すべて12/30分、1件ずつ数えた、ボット0件、スレッドなし）\n\n### Gulaの漫画制作ツールとアダルト用途\n- Gulaが自作の漫画制作アプリ（Electron製、ローカルLLM連携、実装はGemini Neon 高）が軌道に乗ったと画面を共有。機能の多さに「漫画量産できそう」と反響\n- 無検閲ローカルLLMとして https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF を紹介。課題はVRAM\n- 「誰でもアダルト漫画家に」「同人が量産される」と盛り上がり、画像生成AIが獣・未成年風の表現を拒否する話や仮想通貨の擬人化ネタも\n（Gula、だって人間だもの、Butterfly）\n\n### コーディングAIの使い分け\n- Gemini Ultraも$200プランへ。「Astraで実装→Opusでレビュー」の組み合わせが多い、Carbonに統括させてAstraの迷走を補う、という運用談\n- GPTファミリーは考えさせなければ優秀との声。Geminiのorchestratorは使うべきかという疑問も\n（てつ、なべ、hexe）\n\n### ターミナル「Rex」推し\n- 独自ハーネスのUIをRexで作るとスマホ操作や画像・動画プレビューまで完結、AIがSDK経由でUIを触れるのでMCPが要らなくなる、と推奨\n- リンク: https://www.superlogical.com/rex 、デモ https://x.com/mitchellh/status/2135139540893577598 、入門 https://zenn.dev/mar_kun/books/rex-practical-guide-jp\n- Herdrからの移行希望が続出。Windows版はまだ（early access待ち）\n- 派生して「AIを使えばZenn/Qiitaは読まない」「初心者向け『やってみた』記事はAIに置き換わる」という話\n（VWC、Toshico、Goose）\n\n### AI動画の揺れ・物理表現\n- AI動画の体の動きや布の表現をめぐり、現実に寄せるべきか、軽量な揺れの最適解は配布されないのかと議論（任天堂やマリオ・カービィの例も）\n- 共有: Rust製3D物理エンジン symplect3d https://vxtwitter.com/tuzuminami/status/2138222477323251769 、ComfyUI-NatuPy https://x.com/kagulos/status/2138221937554071897 、アニメーションシステム https://x.com/bibun_kanou/status/2138232036104061107\n- ElevenLabsが子供のような声を拒否しない件への指摘も\n（だって人間だもの、hexe、Toshico）\n\n### AIで作るロボゲーと対人戦論争\n- 個人制作のメカアクション https://x.com/FlandreMyWife_/status/2138218537814458563 を受けて「作りやすいのでロボゲーが増えすぎ」\n- 「チートのない対人戦こそ対戦ゲームの本質」vs「AI製はPvEが現実的」「メカアクションで対人メインはそもそも少数」と議論\n（Albert、Toshico、Goose）\n\n### その他リンク\n- Qwen-Image-3.5がImage Edit Arenaに登場 https://x.com/arena/status/2138185083374764109\n- Mac Studio M3 Ultraなどの福袋（2,998,000円） https://x.com/jan_gle_osaka/status/2138180496937173431\n",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 162
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-31",
   "time": "00:00",

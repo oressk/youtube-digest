@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-crypto",
+  "date": "2026-12-30",
+  "time": "16:20",
+  "summary_md": "### HYPE（おはいぷ）下落と下値待ち\n- 朝からHYPEが下落。原因とされるXの投稿が共有された（https://x.com/zoomerfied/status/2137967437983383577）\n- 「40まで」「30でも」「7ドルなら買う」と下値待ちの声。午後には「おはいぷはもう王じゃない」との声も\n（todonotumari111、78、ない）\n\n### Gateの日本撤退と国内でCEXが使えなくなる問題\n- Gateが日本ユーザーを締め出すとの話題（https://x.com/threef0921/status/2138108386004840805）\n- 2027年にオフショアCEXは終わるかもしれず、法人はCoinbase Primeに口座を作るか、という意見。日本法人はCoinbase・Kraken・Geminiでも口座を開けないとの指摘\n- 残る取引所はbingx・btcc・bitcastleくらいで、質の悪いところばかりという嘆き\n（だって人間だもの、Yajusenpai.hl、おじさんの金玉嫌いになる）\n\n### 規制とハックのニュース\n- NY連邦地裁が、CFTCによるCoinbase・Kalshi・Bitnomial向け個別株パーペチュアルの承認を停止（SEC管轄のsecurity-based swapに当たる可能性があるため）\n- CoinbaseはSolana入金の不具合が悪用されたと発表。12/25に資金が引き出されたが、影響は自社資金のみで修正済み（https://x.com/JLunglhofer/status/2138112085162639821）\n- サトシが複数のPS3でBTCを採掘した可能性があるという分析（https://x.com/zoomerfied/status/2138107572335132849）\n（越前、だって人間だもの）\n\n### 昼の全面安から14時台のZEC主導の急反発\n- 昼は相場が「うんこのバーゲンセール」状態でロングが焼かれた。14時台にZECが急騰し、BTCや株も戻した\n- 12/29のETFフローはBTC -12.7M・ETH -20.0M・ZEC +17.9Mドル。「損切りしたら上がった」と嘆く声や、BTCショートの報告も\n- 総平均法を使った利益の繰り越しや損失の繰り越しといった年末の節税ネタ（https://x.com/cleva_bot/status/2137307232635392396）\n（節子🤜、炎髪灼眼のほったて小屋 🏚️、邪悪なネコ🦀）\n\n### TAOロングとBittensorの攻撃疑い\n- 年末の締めにTAOロング（TAO・VVV・NEARで波に乗る、という声も）。夕方、Bittensorへの攻撃の疑いでwTAOが77%暴落し、ブロック生成も止まったとの報が出た。TAO自体の下げは9%ほど（https://x.com/cb_terminal/status/2138173255030571101）\n（Do Kwon(parole arc)、花咲天使@2027年は防弾腹筋）\n\n---\n対象: 12/30 08:09:29〜16:27:30。136件（スクロールで1件ずつ数えた。CB Terminalのボット1件は除外、スレッドなし、AI宛ての文言なし）",
+  "title": "DEG鯖 クリプト雑談",
+  "comment_count": 136
+ },
+ {
   "date": "2026-12-30",
   "time": "16:00",
   "videos": [

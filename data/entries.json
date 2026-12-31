@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-31",
+  "time": "12:10",
+  "summary_md": "対象: 12/31 05:17:30より後〜12:02:56（人間26件、すべて12/31分、メッセージIDで1件ずつ数えた、ボット0件、スレッドなし）\n\n### AIで作る3Dモデルとトゥーン表現\n- トゥーンシェーディングはこだわるならSDFだが工数が大きいという指摘\n- 「プロンプト4回でそのレベルはすごい」と比較画像を共有。量産できればココナラでVtuberのガワを格安受注できそうという声\n- 一方、3D動画に載せると質が1〜2段落ちて見え「パネマジされてる気分」との意見。表情は無料配布アセットを使う方が良いのでは、という相談も\n- 試行錯誤もAnthropicに学習され次のモデルで「ギュられる」という冗談\n（Toshico、BIGDANIEL、おじさんの金玉嫌いになる）\n\n### Codexリセット期待とGPT-6.3 Astraのナーフ疑惑\n- OpenAIのTiboの投稿を受けて「これはリセット来る」と期待 https://x.com/thsottiaux/status/2138427656140116438\n- GPT-6.3 Astraの12/18版と現在の比較で細部がちゃちくなったとの共有、effort量が減ったのではという声 https://x.com/marcthecreatorr/status/2138303763999838411\n- ChatGPTのナーフは履歴（パーソナライズ/PersonalContext）をオフにすると戻るという話。Tim Sweeneyの怒りスレッドにTiboが反応して話題に https://x.com/TimSweeneyEpic/status/2138110514895196273 / https://x.com/thsottiaux/status/2138187410047631381\n- PersonalContextが品質（effort）にまで影響するのかは懐疑的な意見も\n（おじさんの金玉嫌いになる、namazu@打倒！井村ファンド、肉彦）\n\n### その他\n- AIは音ゲー作りが苦手？という感想、Ben Wernerの作品紹介 https://x.com/benwerner/status/2138365748364054919\n- 好みの絵のLoRAはアーティスト学習系が多く手を出しにくいという悩み\n（hare、連鎖阻止、だって人間だもの）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 26
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-31",
   "time": "12:00",

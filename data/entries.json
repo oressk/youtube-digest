@@ -42,6 +42,15 @@
   "daily": true
  },
  {
+  "source": "deg-ai",
+  "date": "2026-12-31",
+  "time": "23:59",
+  "summary_md": "### AI任せ開発と人間の責任：PR・CI不要論\n- mainに直接マージさせる投稿をきっかけに、PR・CIをもう使わない派と人のチェックを残したい派で終日議論\n- 「human in the loopは製造物責任を人間が持つこと」「AIに100回確認させた方がマシ」の一方、「ノーチェック納品はまだセキュリティに穴が出る」との声\n（VWC、てつ、おじさんの金玉嫌いになる）\n\n### スキル／agents.mdは最小限に\n- リポジトリ単位のスキルは全部消したという報告、「ガチガチのハーネスも次のSOTAで無意味になる」、pstackの流儀の話\n（てつ、hexe、VWC）\n\n### AIで作る3Dモデル\n- プロンプト4回ほどで作った3Dモデルの共有から、トゥーン表現やBlender活用、メンバーの3DモデルをSketchfabで共有する流れに\n（おじさんの金玉嫌いになる、Toshico、肉彦）\n\n### Codexリセット期待とナーフ疑惑\n- 元日朝のCodex利用枠リセットがほぼ確定し「Claudeもリセットして」の声。GPT-6.3 Astraのナーフ疑惑やPersonalContextの影響も議論\n（おじさんの金玉嫌いになる、gorillapower、肉彦）\n\n### AIゲーム・物販で稼ぐ？2027年の抱負\n- AI製ゲームのSteam等での販売報告、「2日で作ったゲームがいちばん売れた」話、AI猫絵の物販、「本業以外で2000万円」などの抱負\n（akirattt、とうしBuybitcoin、だって人間だもの）\n\n---\n※コメント数は counts.jsonl の12/31分の合計（ボット除く、スレッド返信含む）。Discordは読み直していない。",
+  "title": "1日まとめ",
+  "comment_count": 811,
+  "daily": true
+ },
+ {
   "source": "deg-stock",
   "date": "2026-12-31",
   "time": "18:00",

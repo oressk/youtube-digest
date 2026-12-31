@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2026-12-31",
+  "time": "18:00",
+  "summary_md": "### 開発フローはAI前提へ：PR・CI/CD・GitHub不要論\n- potetoさんがmainに直接マージさせている投稿をきっかけに、PR・CIをもう使わない派と、人のチェックは残したい派で議論 https://x.com/masahirochaen/status/2138428185268387900\n- 「1%のできる人が全部作る」「大規模でもエンジニアは2人で足りる」という主張と、チーム規模や社内の説得が壁になるという声\n- trunk-based開発（https://trunkbaseddevelopment.com/ ）、worktree、feature flagの位置づけを整理。デプロイとリリースは分けて、リリース時にレビュー・QAをすれば十分という見方\n- 情報漏洩の多くはGitHub Actionsの環境変数からとして、個人アカウントの権限をなくしデプロイ時だけ期限付きで権限を出す運用を共有\n- 「AIに任せてノーチェックで納品」はまだ通用しない、セキュリティに穴が出る、という結論\n（VWC、てつ、おじさんの金玉嫌いになる）\n\n### Codexの利用枠リセットは明日らしい\n- Codex側（thsottiaux氏）の投稿で明日（元日）朝のリセットがほぼ確定 https://x.com/thsottiaux/status/2138488687654748540 / https://x.com/thsottiaux/status/2138509638547222619\n- 「ClaudeもCodexも使い切った」「Claudeもリセットしてほしい」との声。Grokは実際にClaudeを蒸留していたのかという話も\n（おじさんの金玉嫌いになる、gorillapower、NINO）\n\n### AI画像の物販とDEGパズルの更新\n- AIで描いた猫の絵を印刷して売る商売（https://www.threads.com/@s_082082 ）を調べると、196件で計677,800円・平均約3,458円で、割に合わないと結論\n- YOUさんのDEGパズルが3階建て＋外の喫煙所まで広がった https://deg-puzzle-986ba7.pages.dev/\n（だって人間だもの、YOU）\n\n### その他\n- 「思いつきレベルの仕事ならAIで一瞬でベースラインまで行ける。その先が人間の仕事」という意見、Cloud Runのようにゼロまで縮めるコンテナ基盤への移行、AIに今年のお礼、線の細いAI絵はどこで作っているのかという話\n（gorillapower、漆黒の目玉焼き）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 148
+ },
+ {
   "source": "deg-crypto",
   "date": "2026-12-31",
   "time": "16:20",

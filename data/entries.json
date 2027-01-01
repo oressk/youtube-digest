@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2027-01-01",
+  "time": "12:00",
+  "summary_md": "## Grok 5のベンチマークとフロンティアモデルの横並び\n- Artificial Analysisの指数でGrok 5が60点、Gemini 4 Neon (xhigh)と同水準との共有。「Grok5ええやん」「続々と追いついてる」\n- 新モデルごとにスコアが横並びでじわじわ上がるのは「談合」っぽい？→「蒸留では」との見方\n- 2027年予想：AGI誕生、「稼いできて」の一言で50万円、フィジカルAIの急進化\n- リンク: https://fxtwitter.com/ArtificialAnlys/status/2138740972381184323/ja 、https://x.com/thsottiaux/status/2138759663550452084\n（おじさんの金玉嫌いになる、TheCat小屋ずん前小屋ずん、hexe）\n\n## 利用枠のリセットと期限\n- 10時すぎにリセットが来て「今日もなのか」と盛り上がる。明日もあるのか予想合戦、「週枠50%は使っておくべき」\n- Claudeの2倍モード（3日まで）と週リミットリセットの関係、「枠2倍でなく消費量1/2と信じたい」\n- Codexで以前もらったクレジット（残り4000）の消滅を確認\n- 会社のClaudeアカウントを休み中どう使うかの思考実験\n（おぢおぢさん、肉彦、おじさんの金玉嫌いになる）\n\n## Gemini（Neon / Carbon）推しとGoogle覇権論\n- 「Geminiのモデルは圧倒的に良い」：Neonはコード特化で問題解決のコントロール力が高い、Carbonは大規模マイグレーション・リファクタリングや調査の蒸留力が強い。Vision系はAstra/Opusが上で適材適所\n- DeepSeekはコスパ重視の手足役か、Neonと比べると弱いかで意見が分かれる\n- Ultraプランの特典（Vertex AI $100、YouTube Premium、Drive 5TB、Colabクレジット）がお得。web・agy・APIで枠が別々なので、piで全部使い切るようルーティングする運用も\n- agyでNeonがHeliumにルーティングされる不具合の噂。Claude特有のAI語（Claudish）がGeminiにはほぼないという話も\n- リンク: https://fixupx.com/nrehiew_/status/2138493859990761579/ja\n（VWC、肉彦、てつ）\n\n## AI製3Dモデルのゲーム化とAIブラウザゲーム\n- DEG鯖フレンズの3Dモデル（ポリゴン削減済み・一部はまだ手直し中）をゲームに入れて公開する計画。公開方法を相談中\n- 「ツルハシ売り」としてゲーム販売サイトを作る側が儲かるのでは\n- AIで作られたミニゲームサイトの紹介：「ミニゲーム系はAIで花開いてる」、ブラウザゲーはどうやって収益化しているのか\n- リンク: https://x282665.com/games/log-rider/ 、https://x282665.com/\n（hare、おじさんの金玉嫌いになる、Albert）\n\n*対象: 1/1 04:34:03より後〜12:02:32（人間の投稿119件、1件ずつ数えた、BOT/APP 0件、スレッドなし）*",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 119
+ },
+ {
   "source": "deg-crypto",
   "date": "2027-01-01",
   "time": "08:20",

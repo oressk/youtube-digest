@@ -8,6 +8,14 @@
   "comment_count": 78
  },
  {
+  "source": "deg-ai",
+  "date": "2027-01-01",
+  "time": "18:00",
+  "summary_md": "### AI製ブラウザゲームで稼げるか\n- 毎日1本ゲームを公開する個人の話から、YouTube Playables（インタラクティブショート寄り）や GameSnacks（https://gamesnacks.com/ ）など配信先の話へ\n- 「ゲームを作るより、ブラウザゲー紹介のインフルエンサーになって案件を取る方がいい」という案も\n- 野球ゲー（https://oneswing-onelife.mcg-dev.jp/ ）をめぐって、ガチャ的なランダム性だけのゲームは続けて遊ばれず、収益化が難しいという指摘。「何で稼ぐかを先に設計すべき」vs「稼ぐことを先に考えるとつまらなくなる」\n- UE製の協力ステルスゲーム Thick as Thieves のオープンソース化（https://www.techpowerup.com/356294/co-op-stealth-game-thick-as-thieves ）\n（DEG、akirattt、hexe）\n\n### AIで動画・絵を作る：リファレンスとハーネス\n- BlenderでAI撮影用のStudioアプリを自作し、マネキン動画をリファレンスにしてから別モデルで見た目を被せる手法\n- ローカルの Muse Glimmer 1.5 30B Uncensored が強く、少ないRAMでも動くという評価。顔の同一性を保つのが大変なときはマスクで隠すのが手\n- 完全オートは難しいのでリファレンスを用意するのが効率的、という意見に対し、「ハーネス次第で音声指示だけでもかなり自動化できる」との反論\n（VWC、YOU、Gula）\n\n### hareさんのAIゲームをブラウザで公開\n- 「たけしちゃん」のゲームをChatGPTサイトで公開（https://fukusuzu-edo-akane.sansanta.chatgpt.site/?view=pc ）。ブラウザ版が重い、ファイルが大きすぎるなどの苦労。メンバーが遊んでスクショを共有\n- Google Flow にAPIがないことや、Flow Musicの月6000曲の枠は使い切れないという話も\n（hare、Gula、てつ）\n\n### T3などエージェントのデータ送信とプライバシー\n- 「T3はやめた方がいい、データを抜かれる」という警告に対し、CodexやClaudeも同じようにデータを送っているという指摘（関連ポスト https://x.com/ns123abc/status/2138694575711527142 ）。Plaudのインシデントも話題に\n- 気にするならすべてローカルで閉じるしかない、という結論\n（てつ、wz、DEG）\n\n※コメント数は12:03:20〜18:08:23の投稿を1件ずつ数えた（BOT/APPは0件、スレッドなし）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 352
+ },
+ {
   "source": "deg-crypto",
   "date": "2027-01-01",
   "time": "16:20",

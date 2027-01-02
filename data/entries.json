@@ -1,5 +1,13 @@
 [
  {
+  "source": "deg-ai",
+  "date": "2027-01-02",
+  "time": "12:10",
+  "summary_md": "**対象**: 1/2 04:32:21より後〜12:01:37（07:55〜12:01に投稿、人間95件、BOT/APP 0件、スレッドなし、1件ずつ数えた）\n\n### hareさんのAI製ゲーム（1週間で制作）\n- Opusで骨格→tripoで3D、ゲーム性を作り込んでAstraに丸投げ。画風はローカルのanima、アニメ化h3、音楽Gemini flow、深度neon、声irodori\n- 「1週間でこれはゲーム会社ヤバい」と驚きの声。課題は効果音のショボさ。トレーラー動画も公開\n- 出来が良いからこそ「遊べる」と「遊びたい」のギャップが出そう、ゲームデザインをAIが獲得するまであとnヶ月という感想も\n（hare、おじさんの金玉嫌いになる、hexe）\n\n### AI効果音・音声生成\n- 「AI開発者向けに効果音を付けるサイトはツルハシ売りになる」との発想\n- Codexの新しい音声生成（12/24追加、製品名・ドキュメントなしで気づかれていない）は電子音スロップよりはまし → https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/\n- Geminiサブスクで3.8 TTSは使えるのか、という質問も\n（Toshico、hare、BIGDANIEL）\n\n### 利用枠リセットとGrokの新機能\n- Antigravity・Geminiのリセットが来た\n- イーロンの投稿（https://x.com/elonmusk/status/2139127433043341772 ）の新機能はbetaがまだ来ず、Ultraユーザーは使えるらしいが情報が少ない\n（肉彦、てつ、Toshico）\n\n### ブラウザゲームで稼げるか\n- 「YouTubeはオワコン、時代はブラウザゲーム」とX投稿を共有。斬撃豆腐の人気（呪術廻戦の後押し説）、パクリゲーやキュレーションサイトで稼ぐ人も\n- 広告単価が上がっている？ リトライ広告の試算、審査待ちの間はadstirを使う手\n（だって人間だもの、Toshico、てつ）\n\n### その他\n- Hacker Newsのスレ（https://news.ycombinator.com/item?id=51147917 ）:「ソフトウェアはコード生成でなく問題解決」vs「MCPがアプリの代わりに」\n- 3Dモデリングを始めた報告から「揺れ」表現の話、AIを駆使した『白銀の城』の作り込みを評価\n（おじさんの金玉嫌いになる、VWC、juiCYMod🌪Dyson🌪）",
+  "title": "DEG鯖 AI総合",
+  "comment_count": 95
+ },
+ {
   "source": "deg-crypto",
   "date": "2027-01-02",
   "time": "08:20",
